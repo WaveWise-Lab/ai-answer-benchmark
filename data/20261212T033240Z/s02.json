@@ -1,0 +1,1807 @@
+{
+  "schema": "wavewise.ai-answer-benchmark.open.v1",
+  "stamp": "20261212T033240Z",
+  "generated_at": "2026-12-12T03:33:17Z",
+  "question_set": "geo12-us-en-purchase-v1.0",
+  "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
+  "industry": {
+    "id": "S02",
+    "name_en": "Enterprise application development services for US buyers",
+    "name_zh": "面向美国企业的应用软件开发服务"
+  },
+  "page_url": "https://wavewiseintelligence.com/benchmarks/s02",
+  "notice": "Fixed question set observation; not market share. Brand names and trademarks belong to their owners. Source: WaveWise AI answer benchmark (wavewiseintelligence.com/benchmarks), CC BY 4.0.",
+  "topics": [
+    {
+      "id": "buyer-profile",
+      "name_en": "Buyer profile",
+      "question_count": 4
+    },
+    {
+      "id": "application-type",
+      "name_en": "Application type",
+      "question_count": 4
+    },
+    {
+      "id": "integration-and-modernization",
+      "name_en": "Integration and modernization",
+      "question_count": 4
+    },
+    {
+      "id": "delivery-scope",
+      "name_en": "Delivery scope",
+      "question_count": 4
+    },
+    {
+      "id": "us-collaboration",
+      "name_en": "US collaboration",
+      "question_count": 4
+    },
+    {
+      "id": "quality-and-security",
+      "name_en": "Quality and security",
+      "question_count": 4
+    },
+    {
+      "id": "ownership-and-commercials",
+      "name_en": "Ownership and commercials",
+      "question_count": 4
+    },
+    {
+      "id": "support-and-specialization",
+      "name_en": "Support and specialization",
+      "question_count": 4
+    }
+  ],
+  "surfaces": [
+    {
+      "surface": "chatgpt",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "isoftstone",
+          "name": "iSoftStone (US business)",
+          "homepage": "https://www.isoftstoneinc.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/isoftstone",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 1516,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "beyondsoft",
+          "name": "Beyondsoft",
+          "homepage": "https://www.beyondsoft.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/beyondsoft",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 1516,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "chinasoft-international",
+          "name": "Chinasoft International",
+          "homepage": "https://www.chinasofti.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/chinasoft-international",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 1516,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "neusoft",
+          "name": "Neusoft",
+          "homepage": "https://www.neusoft.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/neusoft",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 1516,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "pactera",
+          "name": "Pactera",
+          "homepage": "https://www.pactera.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/pactera",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 1516,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "epam",
+          "name": "EPAM",
+          "homepage": "https://www.epam.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/epam",
+          "mention_rate": 0.3646,
+          "mention_count": 35,
+          "avg_position": 1,
+          "position_n": 35,
+          "citation_share": 0.029,
+          "owned_citations": 44,
+          "total_citations": 1516,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 2,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "globant",
+          "name": "Globant",
+          "homepage": "https://www.globant.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/globant",
+          "mention_rate": 0.1354,
+          "mention_count": 13,
+          "avg_position": 2,
+          "position_n": 13,
+          "citation_share": 0.0086,
+          "owned_citations": 13,
+          "total_citations": 1516,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 1,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "softtek",
+          "name": "Softtek",
+          "homepage": "https://www.softtek.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/softtek",
+          "mention_rate": 0.0104,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0.002,
+          "owned_citations": 3,
+          "total_citations": 1516,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "isoftstone",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "beyondsoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "chinasoft-international",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "neusoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pactera",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "epam",
+              "mention_rate": 0.375,
+              "avg_position": 1,
+              "position_n": 12,
+              "citation_share": 0.0385
+            },
+            {
+              "brand_id": "globant",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0.0142
+            },
+            {
+              "brand_id": "softtek",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-05",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "isoftstone",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "beyondsoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "chinasoft-international",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "neusoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pactera",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "epam",
+              "mention_rate": 0.375,
+              "avg_position": 1,
+              "position_n": 12,
+              "citation_share": 0.0259
+            },
+            {
+              "brand_id": "globant",
+              "mention_rate": 0.125,
+              "avg_position": null,
+              "position_n": 4,
+              "citation_share": 0.008
+            },
+            {
+              "brand_id": "softtek",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-08",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "isoftstone",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "beyondsoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "chinasoft-international",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "neusoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pactera",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "epam",
+              "mention_rate": 0.3438,
+              "avg_position": 1,
+              "position_n": 11,
+              "citation_share": 0.023
+            },
+            {
+              "brand_id": "globant",
+              "mention_rate": 0.125,
+              "avg_position": null,
+              "position_n": 4,
+              "citation_share": 0.0038
+            },
+            {
+              "brand_id": "softtek",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0058
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "gemini",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "isoftstone",
+          "name": "iSoftStone (US business)",
+          "homepage": "https://www.isoftstoneinc.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/isoftstone",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 305,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "beyondsoft",
+          "name": "Beyondsoft",
+          "homepage": "https://www.beyondsoft.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/beyondsoft",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 305,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "chinasoft-international",
+          "name": "Chinasoft International",
+          "homepage": "https://www.chinasofti.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/chinasoft-international",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 305,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "neusoft",
+          "name": "Neusoft",
+          "homepage": "https://www.neusoft.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/neusoft",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 305,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "pactera",
+          "name": "Pactera",
+          "homepage": "https://www.pactera.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/pactera",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 305,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "epam",
+          "name": "EPAM",
+          "homepage": "https://www.epam.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/epam",
+          "mention_rate": 0.7604,
+          "mention_count": 73,
+          "avg_position": 1.03,
+          "position_n": 73,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 305,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 8,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "globant",
+          "name": "Globant",
+          "homepage": "https://www.globant.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/globant",
+          "mention_rate": 0.2292,
+          "mention_count": 22,
+          "avg_position": 1.91,
+          "position_n": 22,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 305,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 2,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "softtek",
+          "name": "Softtek",
+          "homepage": "https://www.softtek.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/softtek",
+          "mention_rate": 0.0104,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 305,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "isoftstone",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "beyondsoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "chinasoft-international",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "neusoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pactera",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "epam",
+              "mention_rate": 0.8125,
+              "avg_position": 1.04,
+              "position_n": 26,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "globant",
+              "mention_rate": 0.2812,
+              "avg_position": null,
+              "position_n": 9,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "softtek",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "isoftstone",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "beyondsoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "chinasoft-international",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "neusoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pactera",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "epam",
+              "mention_rate": 0.6875,
+              "avg_position": 1.05,
+              "position_n": 22,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "globant",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "softtek",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-09",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "isoftstone",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "beyondsoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "chinasoft-international",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "neusoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pactera",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "epam",
+              "mention_rate": 0.7812,
+              "avg_position": 1,
+              "position_n": 25,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "globant",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "softtek",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "google_ai_mode",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "isoftstone",
+          "name": "iSoftStone (US business)",
+          "homepage": "https://www.isoftstoneinc.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/isoftstone",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 220,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "beyondsoft",
+          "name": "Beyondsoft",
+          "homepage": "https://www.beyondsoft.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/beyondsoft",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 220,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "chinasoft-international",
+          "name": "Chinasoft International",
+          "homepage": "https://www.chinasofti.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/chinasoft-international",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 220,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "neusoft",
+          "name": "Neusoft",
+          "homepage": "https://www.neusoft.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/neusoft",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 220,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "pactera",
+          "name": "Pactera",
+          "homepage": "https://www.pactera.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/pactera",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 220,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "epam",
+          "name": "EPAM",
+          "homepage": "https://www.epam.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/epam",
+          "mention_rate": 0.5938,
+          "mention_count": 57,
+          "avg_position": 1.04,
+          "position_n": 57,
+          "citation_share": 0.0273,
+          "owned_citations": 6,
+          "total_citations": 220,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 5,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "globant",
+          "name": "Globant",
+          "homepage": "https://www.globant.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/globant",
+          "mention_rate": 0.3125,
+          "mention_count": 30,
+          "avg_position": 1.77,
+          "position_n": 30,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 220,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 2,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "softtek",
+          "name": "Softtek",
+          "homepage": "https://www.softtek.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s02/softtek",
+          "mention_rate": 0.0104,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 220,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "application-type": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration-and-modernization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "delivery-scope": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-collaboration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-security": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "ownership-and-commercials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "support-and-specialization": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "isoftstone",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "beyondsoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "chinasoft-international",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "neusoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pactera",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "epam",
+              "mention_rate": 0.6562,
+              "avg_position": 1.05,
+              "position_n": 21,
+              "citation_share": 0.0149
+            },
+            {
+              "brand_id": "globant",
+              "mention_rate": 0.375,
+              "avg_position": 1.83,
+              "position_n": 12,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "softtek",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "isoftstone",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "beyondsoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "chinasoft-international",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "neusoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pactera",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "epam",
+              "mention_rate": 0.5,
+              "avg_position": 1,
+              "position_n": 16,
+              "citation_share": 0.0595
+            },
+            {
+              "brand_id": "globant",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "softtek",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-09",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "isoftstone",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "beyondsoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "chinasoft-international",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "neusoft",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pactera",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "epam",
+              "mention_rate": 0.625,
+              "avg_position": 1.05,
+              "position_n": 20,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "globant",
+              "mention_rate": 0.3438,
+              "avg_position": 1.82,
+              "position_n": 11,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "softtek",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

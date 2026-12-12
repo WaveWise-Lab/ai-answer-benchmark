@@ -1,0 +1,1807 @@
+{
+  "schema": "wavewise.ai-answer-benchmark.open.v1",
+  "stamp": "20261209T010945Z",
+  "generated_at": "2026-12-09T02:11:50Z",
+  "question_set": "geo12-us-en-purchase-v1.0",
+  "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
+  "industry": {
+    "id": "C05",
+    "name_en": "Personal desktop FDM 3D printers",
+    "name_zh": "个人/家庭桌面 FDM 3D 打印机"
+  },
+  "page_url": "https://wavewiseintelligence.com/benchmarks/c05",
+  "notice": "Fixed question set observation; not market share. Brand names and trademarks belong to their owners. Source: WaveWise AI answer benchmark (wavewiseintelligence.com/benchmarks), CC BY 4.0.",
+  "topics": [
+    {
+      "id": "category-choice",
+      "name_en": "Category choice",
+      "question_count": 4
+    },
+    {
+      "id": "budget",
+      "name_en": "Budget",
+      "question_count": 4
+    },
+    {
+      "id": "home-projects",
+      "name_en": "Home projects",
+      "question_count": 4
+    },
+    {
+      "id": "materials",
+      "name_en": "Materials",
+      "question_count": 4
+    },
+    {
+      "id": "filament-handling-and-multicolor",
+      "name_en": "Filament handling and multicolor",
+      "question_count": 4
+    },
+    {
+      "id": "space-and-operation",
+      "name_en": "Space and operation",
+      "question_count": 4
+    },
+    {
+      "id": "repair-and-ecosystem",
+      "name_en": "Repair and ecosystem",
+      "question_count": 4
+    },
+    {
+      "id": "software-and-controls",
+      "name_en": "Software and controls",
+      "question_count": 4
+    }
+  ],
+  "surfaces": [
+    {
+      "surface": "chatgpt",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "bambu-lab",
+          "name": "Bambu Lab",
+          "homepage": "https://www.bambulab.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/bambu-lab",
+          "mention_rate": 1,
+          "mention_count": 96,
+          "avg_position": 1.59,
+          "position_n": 96,
+          "citation_share": 0.0292,
+          "owned_citations": 18,
+          "total_citations": 617,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "creality",
+          "name": "Creality",
+          "homepage": "https://www.creality.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/creality",
+          "mention_rate": 1,
+          "mention_count": 96,
+          "avg_position": 3.36,
+          "position_n": 96,
+          "citation_share": 0.0227,
+          "owned_citations": 14,
+          "total_citations": 617,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "elegoo",
+          "name": "ELEGOO",
+          "homepage": "https://www.elegoo.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/elegoo",
+          "mention_rate": 0.7917,
+          "mention_count": 76,
+          "avg_position": 5.13,
+          "position_n": 76,
+          "citation_share": 0.0194,
+          "owned_citations": 12,
+          "total_citations": 617,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "anycubic",
+          "name": "Anycubic",
+          "homepage": "https://www.anycubic.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/anycubic",
+          "mention_rate": 0.8021,
+          "mention_count": 77,
+          "avg_position": 5.13,
+          "position_n": 77,
+          "citation_share": 0.0097,
+          "owned_citations": 6,
+          "total_citations": 617,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 11,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "flashforge",
+          "name": "Flashforge",
+          "homepage": "https://www.flashforge.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/flashforge",
+          "mention_rate": 0.8958,
+          "mention_count": 86,
+          "avg_position": 5.06,
+          "position_n": 86,
+          "citation_share": 0.0276,
+          "owned_citations": 17,
+          "total_citations": 617,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "qidi-tech",
+          "name": "QIDI Tech",
+          "homepage": "https://www.qidi3d.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/qidi-tech",
+          "mention_rate": 0.7292,
+          "mention_count": 70,
+          "avg_position": 4.26,
+          "position_n": 70,
+          "citation_share": 0.034,
+          "owned_citations": 21,
+          "total_citations": 617,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 10,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "sovol",
+          "name": "Sovol",
+          "homepage": "https://www.sovol3d.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/sovol",
+          "mention_rate": 0.375,
+          "mention_count": 36,
+          "avg_position": 6.5,
+          "position_n": 36,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 617,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 5,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "prusa-research",
+          "name": "Prusa Research",
+          "homepage": "https://www.prusa3d.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/prusa-research",
+          "mention_rate": 0.9688,
+          "mention_count": 93,
+          "avg_position": 2.41,
+          "position_n": 93,
+          "citation_share": 0.0438,
+          "owned_citations": 27,
+          "total_citations": 617,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bambu-lab",
+              "mention_rate": 1,
+              "avg_position": 1.56,
+              "position_n": 32,
+              "citation_share": 0.0441
+            },
+            {
+              "brand_id": "creality",
+              "mention_rate": 1,
+              "avg_position": 3.41,
+              "position_n": 32,
+              "citation_share": 0.0343
+            },
+            {
+              "brand_id": "elegoo",
+              "mention_rate": 0.7812,
+              "avg_position": 5.16,
+              "position_n": 25,
+              "citation_share": 0.0343
+            },
+            {
+              "brand_id": "anycubic",
+              "mention_rate": 0.8125,
+              "avg_position": 5.27,
+              "position_n": 26,
+              "citation_share": 0.0049
+            },
+            {
+              "brand_id": "flashforge",
+              "mention_rate": 0.8438,
+              "avg_position": 4.96,
+              "position_n": 27,
+              "citation_share": 0.0392
+            },
+            {
+              "brand_id": "qidi-tech",
+              "mention_rate": 0.7812,
+              "avg_position": 4.2,
+              "position_n": 25,
+              "citation_share": 0.0441
+            },
+            {
+              "brand_id": "sovol",
+              "mention_rate": 0.4062,
+              "avg_position": 6.54,
+              "position_n": 13,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "prusa-research",
+              "mention_rate": 0.9688,
+              "avg_position": 2.52,
+              "position_n": 31,
+              "citation_share": 0.0735
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bambu-lab",
+              "mention_rate": 1,
+              "avg_position": 1.62,
+              "position_n": 32,
+              "citation_share": 0.0152
+            },
+            {
+              "brand_id": "creality",
+              "mention_rate": 1,
+              "avg_position": 3.34,
+              "position_n": 32,
+              "citation_share": 0.0152
+            },
+            {
+              "brand_id": "elegoo",
+              "mention_rate": 0.7812,
+              "avg_position": 5.2,
+              "position_n": 25,
+              "citation_share": 0.0051
+            },
+            {
+              "brand_id": "anycubic",
+              "mention_rate": 0.875,
+              "avg_position": 5.04,
+              "position_n": 28,
+              "citation_share": 0.0051
+            },
+            {
+              "brand_id": "flashforge",
+              "mention_rate": 0.9375,
+              "avg_position": 5.03,
+              "position_n": 30,
+              "citation_share": 0.0202
+            },
+            {
+              "brand_id": "qidi-tech",
+              "mention_rate": 0.75,
+              "avg_position": 4.33,
+              "position_n": 24,
+              "citation_share": 0.0505
+            },
+            {
+              "brand_id": "sovol",
+              "mention_rate": 0.375,
+              "avg_position": 6.58,
+              "position_n": 12,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "prusa-research",
+              "mention_rate": 0.9688,
+              "avg_position": 2.45,
+              "position_n": 31,
+              "citation_share": 0.0354
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-08",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bambu-lab",
+              "mention_rate": 1,
+              "avg_position": 1.59,
+              "position_n": 32,
+              "citation_share": 0.0279
+            },
+            {
+              "brand_id": "creality",
+              "mention_rate": 1,
+              "avg_position": 3.34,
+              "position_n": 32,
+              "citation_share": 0.0186
+            },
+            {
+              "brand_id": "elegoo",
+              "mention_rate": 0.8125,
+              "avg_position": 5.04,
+              "position_n": 26,
+              "citation_share": 0.0186
+            },
+            {
+              "brand_id": "anycubic",
+              "mention_rate": 0.7188,
+              "avg_position": 5.09,
+              "position_n": 23,
+              "citation_share": 0.0186
+            },
+            {
+              "brand_id": "flashforge",
+              "mention_rate": 0.9062,
+              "avg_position": 5.17,
+              "position_n": 29,
+              "citation_share": 0.0233
+            },
+            {
+              "brand_id": "qidi-tech",
+              "mention_rate": 0.6562,
+              "avg_position": 4.24,
+              "position_n": 21,
+              "citation_share": 0.0093
+            },
+            {
+              "brand_id": "sovol",
+              "mention_rate": 0.3438,
+              "avg_position": 6.36,
+              "position_n": 11,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "prusa-research",
+              "mention_rate": 0.9688,
+              "avg_position": 2.26,
+              "position_n": 31,
+              "citation_share": 0.0233
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "gemini",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "bambu-lab",
+          "name": "Bambu Lab",
+          "homepage": "https://www.bambulab.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/bambu-lab",
+          "mention_rate": 1,
+          "mention_count": 96,
+          "avg_position": 1.68,
+          "position_n": 96,
+          "citation_share": 0.0036,
+          "owned_citations": 1,
+          "total_citations": 278,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "creality",
+          "name": "Creality",
+          "homepage": "https://www.creality.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/creality",
+          "mention_rate": 0.9479,
+          "mention_count": 91,
+          "avg_position": 3.49,
+          "position_n": 91,
+          "citation_share": 0.0216,
+          "owned_citations": 6,
+          "total_citations": 278,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "elegoo",
+          "name": "ELEGOO",
+          "homepage": "https://www.elegoo.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/elegoo",
+          "mention_rate": 0.6354,
+          "mention_count": 61,
+          "avg_position": 4.26,
+          "position_n": 61,
+          "citation_share": 0.0036,
+          "owned_citations": 1,
+          "total_citations": 278,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 10,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "anycubic",
+          "name": "Anycubic",
+          "homepage": "https://www.anycubic.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/anycubic",
+          "mention_rate": 0.3854,
+          "mention_count": 37,
+          "avg_position": 4.41,
+          "position_n": 37,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 278,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 6,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "flashforge",
+          "name": "Flashforge",
+          "homepage": "https://www.flashforge.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/flashforge",
+          "mention_rate": 0.5417,
+          "mention_count": 52,
+          "avg_position": 4.6,
+          "position_n": 52,
+          "citation_share": 0.0108,
+          "owned_citations": 3,
+          "total_citations": 278,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 9,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "qidi-tech",
+          "name": "QIDI Tech",
+          "homepage": "https://www.qidi3d.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/qidi-tech",
+          "mention_rate": 0.6042,
+          "mention_count": 58,
+          "avg_position": 3.93,
+          "position_n": 58,
+          "citation_share": 0.0036,
+          "owned_citations": 1,
+          "total_citations": 278,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 11,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "sovol",
+          "name": "Sovol",
+          "homepage": "https://www.sovol3d.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/sovol",
+          "mention_rate": 0.2396,
+          "mention_count": 23,
+          "avg_position": 4.74,
+          "position_n": 23,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 278,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 8,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "prusa-research",
+          "name": "Prusa Research",
+          "homepage": "https://www.prusa3d.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/prusa-research",
+          "mention_rate": 0.9583,
+          "mention_count": 92,
+          "avg_position": 2.03,
+          "position_n": 92,
+          "citation_share": 0.0216,
+          "owned_citations": 6,
+          "total_citations": 278,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bambu-lab",
+              "mention_rate": 1,
+              "avg_position": 1.5,
+              "position_n": 32,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "creality",
+              "mention_rate": 0.9375,
+              "avg_position": 3.47,
+              "position_n": 30,
+              "citation_share": 0.0368
+            },
+            {
+              "brand_id": "elegoo",
+              "mention_rate": 0.6875,
+              "avg_position": 4.45,
+              "position_n": 22,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "anycubic",
+              "mention_rate": 0.4688,
+              "avg_position": 4.53,
+              "position_n": 15,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "flashforge",
+              "mention_rate": 0.5625,
+              "avg_position": 4.61,
+              "position_n": 18,
+              "citation_share": 0.0147
+            },
+            {
+              "brand_id": "qidi-tech",
+              "mention_rate": 0.5938,
+              "avg_position": 4,
+              "position_n": 19,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "sovol",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "prusa-research",
+              "mention_rate": 0.9062,
+              "avg_position": 2,
+              "position_n": 29,
+              "citation_share": 0.0368
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-05",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bambu-lab",
+              "mention_rate": 1,
+              "avg_position": 1.66,
+              "position_n": 32,
+              "citation_share": 0.0071
+            },
+            {
+              "brand_id": "creality",
+              "mention_rate": 0.9688,
+              "avg_position": 3.55,
+              "position_n": 31,
+              "citation_share": 0.0071
+            },
+            {
+              "brand_id": "elegoo",
+              "mention_rate": 0.6562,
+              "avg_position": 4.29,
+              "position_n": 21,
+              "citation_share": 0.0071
+            },
+            {
+              "brand_id": "anycubic",
+              "mention_rate": 0.5,
+              "avg_position": 4.56,
+              "position_n": 16,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "flashforge",
+              "mention_rate": 0.5312,
+              "avg_position": 4.47,
+              "position_n": 17,
+              "citation_share": 0.0071
+            },
+            {
+              "brand_id": "qidi-tech",
+              "mention_rate": 0.5625,
+              "avg_position": 4.17,
+              "position_n": 18,
+              "citation_share": 0.0071
+            },
+            {
+              "brand_id": "sovol",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "prusa-research",
+              "mention_rate": 0.9688,
+              "avg_position": 2,
+              "position_n": 31,
+              "citation_share": 0.0071
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-08",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bambu-lab",
+              "mention_rate": 1,
+              "avg_position": 1.88,
+              "position_n": 32,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "creality",
+              "mention_rate": 0.9375,
+              "avg_position": 3.47,
+              "position_n": 30,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "elegoo",
+              "mention_rate": 0.5625,
+              "avg_position": 4,
+              "position_n": 18,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "anycubic",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "flashforge",
+              "mention_rate": 0.5312,
+              "avg_position": 4.71,
+              "position_n": 17,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "qidi-tech",
+              "mention_rate": 0.6562,
+              "avg_position": 3.67,
+              "position_n": 21,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "sovol",
+              "mention_rate": 0.2812,
+              "avg_position": null,
+              "position_n": 9,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "prusa-research",
+              "mention_rate": 1,
+              "avg_position": 2.09,
+              "position_n": 32,
+              "citation_share": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "google_ai_mode",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "bambu-lab",
+          "name": "Bambu Lab",
+          "homepage": "https://www.bambulab.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/bambu-lab",
+          "mention_rate": 0.9792,
+          "mention_count": 94,
+          "avg_position": 1.57,
+          "position_n": 94,
+          "citation_share": 0.0987,
+          "owned_citations": 23,
+          "total_citations": 233,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "creality",
+          "name": "Creality",
+          "homepage": "https://www.creality.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/creality",
+          "mention_rate": 0.9375,
+          "mention_count": 90,
+          "avg_position": 3.17,
+          "position_n": 90,
+          "citation_share": 0.03,
+          "owned_citations": 7,
+          "total_citations": 233,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "elegoo",
+          "name": "ELEGOO",
+          "homepage": "https://www.elegoo.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/elegoo",
+          "mention_rate": 0.5938,
+          "mention_count": 57,
+          "avg_position": 3.28,
+          "position_n": 57,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 233,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 7,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "anycubic",
+          "name": "Anycubic",
+          "homepage": "https://www.anycubic.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/anycubic",
+          "mention_rate": 0.2188,
+          "mention_count": 21,
+          "avg_position": 4.1,
+          "position_n": 21,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 233,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 4,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "flashforge",
+          "name": "Flashforge",
+          "homepage": "https://www.flashforge.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/flashforge",
+          "mention_rate": 0.1458,
+          "mention_count": 14,
+          "avg_position": 4.43,
+          "position_n": 14,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 233,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 2,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "qidi-tech",
+          "name": "QIDI Tech",
+          "homepage": "https://www.qidi3d.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/qidi-tech",
+          "mention_rate": 0.3021,
+          "mention_count": 29,
+          "avg_position": 3.69,
+          "position_n": 29,
+          "citation_share": 0.0086,
+          "owned_citations": 2,
+          "total_citations": 233,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 6,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "sovol",
+          "name": "Sovol",
+          "homepage": "https://www.sovol3d.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/sovol",
+          "mention_rate": 0.0625,
+          "mention_count": 6,
+          "avg_position": null,
+          "position_n": 6,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 233,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 1,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "prusa-research",
+          "name": "Prusa Research",
+          "homepage": "https://www.prusa3d.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c05/prusa-research",
+          "mention_rate": 0.8854,
+          "mention_count": 85,
+          "avg_position": 1.79,
+          "position_n": 85,
+          "citation_share": 0.0773,
+          "owned_citations": 18,
+          "total_citations": 233,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "home-projects": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "filament-handling-and-multicolor": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "space-and-operation": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "repair-and-ecosystem": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "software-and-controls": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-28",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bambu-lab",
+              "mention_rate": 1,
+              "avg_position": 1.62,
+              "position_n": 32,
+              "citation_share": 0.1163
+            },
+            {
+              "brand_id": "creality",
+              "mention_rate": 0.9375,
+              "avg_position": 3.1,
+              "position_n": 30,
+              "citation_share": 0.0116
+            },
+            {
+              "brand_id": "elegoo",
+              "mention_rate": 0.5625,
+              "avg_position": 3,
+              "position_n": 18,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "anycubic",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "flashforge",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "qidi-tech",
+              "mention_rate": 0.25,
+              "avg_position": null,
+              "position_n": 8,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "sovol",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "prusa-research",
+              "mention_rate": 0.875,
+              "avg_position": 1.86,
+              "position_n": 28,
+              "citation_share": 0.093
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bambu-lab",
+              "mention_rate": 1,
+              "avg_position": 1.56,
+              "position_n": 32,
+              "citation_share": 0.0658
+            },
+            {
+              "brand_id": "creality",
+              "mention_rate": 0.9688,
+              "avg_position": 3.26,
+              "position_n": 31,
+              "citation_share": 0.0395
+            },
+            {
+              "brand_id": "elegoo",
+              "mention_rate": 0.5938,
+              "avg_position": 3.47,
+              "position_n": 19,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "anycubic",
+              "mention_rate": 0.25,
+              "avg_position": null,
+              "position_n": 8,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "flashforge",
+              "mention_rate": 0.125,
+              "avg_position": null,
+              "position_n": 4,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "qidi-tech",
+              "mention_rate": 0.3438,
+              "avg_position": 3.82,
+              "position_n": 11,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "sovol",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "prusa-research",
+              "mention_rate": 0.9062,
+              "avg_position": 1.69,
+              "position_n": 29,
+              "citation_share": 0.0658
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-08",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bambu-lab",
+              "mention_rate": 0.9375,
+              "avg_position": 1.53,
+              "position_n": 30,
+              "citation_share": 0.1127
+            },
+            {
+              "brand_id": "creality",
+              "mention_rate": 0.9062,
+              "avg_position": 3.14,
+              "position_n": 29,
+              "citation_share": 0.0423
+            },
+            {
+              "brand_id": "elegoo",
+              "mention_rate": 0.625,
+              "avg_position": 3.35,
+              "position_n": 20,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "anycubic",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "flashforge",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "qidi-tech",
+              "mention_rate": 0.3125,
+              "avg_position": 3.3,
+              "position_n": 10,
+              "citation_share": 0.0282
+            },
+            {
+              "brand_id": "sovol",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "prusa-research",
+              "mention_rate": 0.875,
+              "avg_position": 1.82,
+              "position_n": 28,
+              "citation_share": 0.0704
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

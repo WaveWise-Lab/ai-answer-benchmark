@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/WaveWise-Lab/ai-answer-benchmark/schema/open-snapshot.v1.schema.json",
+  "title": "WaveWise AI answer benchmark: one industry, one weekly batch (open data v1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "stamp",
+    "generated_at",
+    "question_set",
+    "question_set_sha256",
+    "industry",
+    "page_url",
+    "notice",
+    "topics",
+    "surfaces"
+  ],
+  "properties": {
+    "schema": { "const": "wavewise.ai-answer-benchmark.open.v1" },
+    "stamp": { "type": "string", "description": "Batch id, YYYYMMDDTHHMMSSZ (UTC)." },
+    "generated_at": { "type": "string", "description": "When the batch was computed (UTC)." },
+    "question_set": { "type": "string" },
+    "question_set_sha256": {
+      "type": "string",
+      "description": "Hash of the frozen question set; the question texts are not published."
+    },
+    "industry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name_en", "name_zh"],
+      "properties": {
+        "id": { "type": "string" },
+        "name_en": { "type": "string" },
+        "name_zh": { "type": "string" }
+      }
+    },
+    "page_url": { "type": "string", "description": "The industry's page on the official site." },
+    "notice": { "type": "string" },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name_en", "question_count"],
+        "properties": {
+          "id": { "type": "string" },
+          "name_en": { "type": "string" },
+          "question_count": { "type": "integer" }
+        }
+      }
+    },
+    "surfaces": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["surface", "status", "window", "valid_answers", "brands", "series"],
+        "properties": {
+          "surface": { "type": "string", "enum": ["chatgpt", "gemini", "google_ai_mode"] },
+          "status": { "type": "string", "enum": ["ok", "insufficient"] },
+          "window": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["weeks_requested", "weeks_used", "first_week", "last_week"],
+            "properties": {
+              "weeks_requested": { "type": "integer" },
+              "weeks_used": { "type": "integer" },
+              "first_week": { "type": ["string", "null"] },
+              "last_week": { "type": ["string", "null"] }
+            }
+          },
+          "valid_answers": { "type": "integer" },
+          "brands": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "brand_id",
+                "name",
+                "homepage",
+                "page_url",
+                "mention_rate",
+                "mention_count",
+                "avg_position",
+                "position_n",
+                "citation_share",
+                "owned_citations",
+                "total_citations",
+                "by_topic"
+              ],
+              "properties": {
+                "brand_id": { "type": "string" },
+                "name": { "type": "string" },
+                "homepage": { "type": "string" },
+                "page_url": { "type": "string" },
+                "mention_rate": { "type": ["number", "null"] },
+                "mention_count": { "type": "integer" },
+                "avg_position": {
+                  "type": ["number", "null"],
+                  "description": "null when position_n < 10, as on the official page."
+                },
+                "position_n": { "type": "integer" },
+                "citation_share": { "type": ["number", "null"] },
+                "owned_citations": { "type": "integer" },
+                "total_citations": { "type": "integer" },
+                "by_topic": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["mention_count", "valid_answers"],
+                    "properties": {
+                      "mention_count": { "type": "integer" },
+                      "valid_answers": { "type": "integer" }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "series": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["week", "collected_from", "collected_to", "valid_answers", "brands"],
+              "properties": {
+                "week": { "type": "string" },
+                "collected_from": { "type": "string" },
+                "collected_to": { "type": "string" },
+                "valid_answers": { "type": "integer" },
+                "brands": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "brand_id",
+                      "mention_rate",
+                      "avg_position",
+                      "position_n",
+                      "citation_share"
+                    ],
+                    "properties": {
+                      "brand_id": { "type": "string" },
+                      "mention_rate": { "type": ["number", "null"] },
+                      "avg_position": { "type": ["number", "null"] },
+                      "position_n": { "type": "integer" },
+                      "citation_share": { "type": ["number", "null"] }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

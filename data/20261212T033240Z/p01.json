@@ -1,0 +1,1743 @@
+{
+  "schema": "wavewise.ai-answer-benchmark.open.v1",
+  "stamp": "20261212T033240Z",
+  "generated_at": "2026-12-12T03:33:17Z",
+  "question_set": "geo12-us-en-purchase-v1.0",
+  "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
+  "industry": {
+    "id": "P01",
+    "name_en": "Sheet-metal fiber laser cutting machines",
+    "name_zh": "金属板材光纤激光切割机"
+  },
+  "page_url": "https://wavewiseintelligence.com/benchmarks/p01",
+  "notice": "Fixed question set observation; not market share. Brand names and trademarks belong to their owners. Source: WaveWise AI answer benchmark (wavewiseintelligence.com/benchmarks), CC BY 4.0.",
+  "topics": [
+    {
+      "id": "procurement-profile",
+      "name_en": "Procurement profile",
+      "question_count": 4
+    },
+    {
+      "id": "materials",
+      "name_en": "Materials",
+      "question_count": 4
+    },
+    {
+      "id": "capacity",
+      "name_en": "Capacity",
+      "question_count": 4
+    },
+    {
+      "id": "quality-and-workflow",
+      "name_en": "Quality and workflow",
+      "question_count": 4
+    },
+    {
+      "id": "automation",
+      "name_en": "Automation",
+      "question_count": 4
+    },
+    {
+      "id": "us-service",
+      "name_en": "US service",
+      "question_count": 4
+    },
+    {
+      "id": "ownership-cost",
+      "name_en": "Ownership cost",
+      "question_count": 4
+    },
+    {
+      "id": "supplier-evaluation",
+      "name_en": "Supplier evaluation",
+      "question_count": 4
+    }
+  ],
+  "surfaces": [
+    {
+      "surface": "chatgpt",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "bodor",
+          "name": "Bodor",
+          "homepage": "https://www.bodor.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/bodor",
+          "mention_rate": 0.6667,
+          "mention_count": 64,
+          "avg_position": 6.98,
+          "position_n": 64,
+          "citation_share": 0.0425,
+          "owned_citations": 67,
+          "total_citations": 1575,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 9,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "hsg-laser",
+          "name": "HSG Laser",
+          "homepage": "https://www.hsglaser.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/hsg-laser",
+          "mention_rate": 0.625,
+          "mention_count": 60,
+          "avg_position": 7.93,
+          "position_n": 60,
+          "citation_share": 0.0286,
+          "owned_citations": 45,
+          "total_citations": 1575,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 6,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "senfeng",
+          "name": "SENFENG",
+          "homepage": "https://www.senfenglaserusa.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/senfeng",
+          "mention_rate": 0.1771,
+          "mention_count": 17,
+          "avg_position": 6.71,
+          "position_n": 17,
+          "citation_share": 0.0159,
+          "owned_citations": 25,
+          "total_citations": 1575,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 3,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "hg-laser",
+          "name": "HG Laser",
+          "homepage": "https://www.hglaser.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/hg-laser",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 1575,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "hans-laser",
+          "name": "Han's Laser",
+          "homepage": "https://www.hanslaser.net",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/hans-laser",
+          "mention_rate": 0.2917,
+          "mention_count": 28,
+          "avg_position": 9,
+          "position_n": 28,
+          "citation_share": 0.007,
+          "owned_citations": 11,
+          "total_citations": 1575,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 6,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "trumpf",
+          "name": "TRUMPF",
+          "homepage": "https://www.trumpf.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/trumpf",
+          "mention_rate": 0.9688,
+          "mention_count": 93,
+          "avg_position": 1.71,
+          "position_n": 93,
+          "citation_share": 0.1137,
+          "owned_citations": 179,
+          "total_citations": 1575,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "bystronic",
+          "name": "Bystronic",
+          "homepage": "https://www.bystronic.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/bystronic",
+          "mention_rate": 0.9688,
+          "mention_count": 93,
+          "avg_position": 2.66,
+          "position_n": 93,
+          "citation_share": 0.1105,
+          "owned_citations": 174,
+          "total_citations": 1575,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 11,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "amada",
+          "name": "AMADA",
+          "homepage": "https://www.amada.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/amada",
+          "mention_rate": 0.9062,
+          "mention_count": 87,
+          "avg_position": 3.02,
+          "position_n": 87,
+          "citation_share": 0.0775,
+          "owned_citations": 122,
+          "total_citations": 1575,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 9,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bodor",
+              "mention_rate": 0.625,
+              "avg_position": 7.4,
+              "position_n": 20,
+              "citation_share": 0.0427
+            },
+            {
+              "brand_id": "hsg-laser",
+              "mention_rate": 0.625,
+              "avg_position": 8.2,
+              "position_n": 20,
+              "citation_share": 0.0334
+            },
+            {
+              "brand_id": "senfeng",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0074
+            },
+            {
+              "brand_id": "hg-laser",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hans-laser",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0.0056
+            },
+            {
+              "brand_id": "trumpf",
+              "mention_rate": 0.9688,
+              "avg_position": 1.74,
+              "position_n": 31,
+              "citation_share": 0.1076
+            },
+            {
+              "brand_id": "bystronic",
+              "mention_rate": 0.9688,
+              "avg_position": 2.58,
+              "position_n": 31,
+              "citation_share": 0.0983
+            },
+            {
+              "brand_id": "amada",
+              "mention_rate": 0.9062,
+              "avg_position": 2.76,
+              "position_n": 29,
+              "citation_share": 0.0835
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bodor",
+              "mention_rate": 0.75,
+              "avg_position": 6.58,
+              "position_n": 24,
+              "citation_share": 0.0432
+            },
+            {
+              "brand_id": "hsg-laser",
+              "mention_rate": 0.625,
+              "avg_position": 7.5,
+              "position_n": 20,
+              "citation_share": 0.0207
+            },
+            {
+              "brand_id": "senfeng",
+              "mention_rate": 0.2812,
+              "avg_position": null,
+              "position_n": 9,
+              "citation_share": 0.0188
+            },
+            {
+              "brand_id": "hg-laser",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hans-laser",
+              "mention_rate": 0.3125,
+              "avg_position": 8.3,
+              "position_n": 10,
+              "citation_share": 0.0056
+            },
+            {
+              "brand_id": "trumpf",
+              "mention_rate": 0.9688,
+              "avg_position": 1.77,
+              "position_n": 31,
+              "citation_share": 0.1184
+            },
+            {
+              "brand_id": "bystronic",
+              "mention_rate": 1,
+              "avg_position": 2.75,
+              "position_n": 32,
+              "citation_share": 0.1241
+            },
+            {
+              "brand_id": "amada",
+              "mention_rate": 0.9062,
+              "avg_position": 3,
+              "position_n": 29,
+              "citation_share": 0.0808
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-09",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bodor",
+              "mention_rate": 0.625,
+              "avg_position": 7.05,
+              "position_n": 20,
+              "citation_share": 0.0417
+            },
+            {
+              "brand_id": "hsg-laser",
+              "mention_rate": 0.625,
+              "avg_position": 8.1,
+              "position_n": 20,
+              "citation_share": 0.0317
+            },
+            {
+              "brand_id": "senfeng",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0.0218
+            },
+            {
+              "brand_id": "hg-laser",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hans-laser",
+              "mention_rate": 0.3438,
+              "avg_position": 9.91,
+              "position_n": 11,
+              "citation_share": 0.0099
+            },
+            {
+              "brand_id": "trumpf",
+              "mention_rate": 0.9688,
+              "avg_position": 1.61,
+              "position_n": 31,
+              "citation_share": 0.1151
+            },
+            {
+              "brand_id": "bystronic",
+              "mention_rate": 0.9375,
+              "avg_position": 2.63,
+              "position_n": 30,
+              "citation_share": 0.1091
+            },
+            {
+              "brand_id": "amada",
+              "mention_rate": 0.9062,
+              "avg_position": 3.31,
+              "position_n": 29,
+              "citation_share": 0.0675
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "gemini",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 2,
+        "first_week": "2026-11-23",
+        "last_week": "2026-11-30"
+      },
+      "valid_answers": 64,
+      "brands": [
+        {
+          "brand_id": "bodor",
+          "name": "Bodor",
+          "homepage": "https://www.bodor.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/bodor",
+          "mention_rate": 0.8125,
+          "mention_count": 52,
+          "avg_position": 6.94,
+          "position_n": 52,
+          "citation_share": 0.0091,
+          "owned_citations": 3,
+          "total_citations": 331,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "materials": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "capacity": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "quality-and-workflow": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "automation": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "us-service": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "ownership-cost": {
+              "mention_count": 3,
+              "valid_answers": 8
+            },
+            "supplier-evaluation": {
+              "mention_count": 6,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "hsg-laser",
+          "name": "HSG Laser",
+          "homepage": "https://www.hsglaser.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/hsg-laser",
+          "mention_rate": 0.7188,
+          "mention_count": 46,
+          "avg_position": 7.7,
+          "position_n": 46,
+          "citation_share": 0.006,
+          "owned_citations": 2,
+          "total_citations": 331,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 6,
+              "valid_answers": 8
+            },
+            "materials": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "capacity": {
+              "mention_count": 6,
+              "valid_answers": 8
+            },
+            "quality-and-workflow": {
+              "mention_count": 6,
+              "valid_answers": 8
+            },
+            "automation": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "us-service": {
+              "mention_count": 6,
+              "valid_answers": 8
+            },
+            "ownership-cost": {
+              "mention_count": 3,
+              "valid_answers": 8
+            },
+            "supplier-evaluation": {
+              "mention_count": 5,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "senfeng",
+          "name": "SENFENG",
+          "homepage": "https://www.senfenglaserusa.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/senfeng",
+          "mention_rate": 0.2344,
+          "mention_count": 15,
+          "avg_position": 8.27,
+          "position_n": 15,
+          "citation_share": 0.0242,
+          "owned_citations": 8,
+          "total_citations": 331,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "materials": {
+              "mention_count": 5,
+              "valid_answers": 8
+            },
+            "capacity": {
+              "mention_count": 2,
+              "valid_answers": 8
+            },
+            "quality-and-workflow": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "automation": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "us-service": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "ownership-cost": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "supplier-evaluation": {
+              "mention_count": 3,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "hg-laser",
+          "name": "HG Laser",
+          "homepage": "https://www.hglaser.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/hg-laser",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 331,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "materials": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "capacity": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "quality-and-workflow": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "automation": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "us-service": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "ownership-cost": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "supplier-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "hans-laser",
+          "name": "Han's Laser",
+          "homepage": "https://www.hanslaser.net",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/hans-laser",
+          "mention_rate": 0.1719,
+          "mention_count": 11,
+          "avg_position": 8.45,
+          "position_n": 11,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 331,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 2,
+              "valid_answers": 8
+            },
+            "materials": {
+              "mention_count": 2,
+              "valid_answers": 8
+            },
+            "capacity": {
+              "mention_count": 2,
+              "valid_answers": 8
+            },
+            "quality-and-workflow": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "automation": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "us-service": {
+              "mention_count": 2,
+              "valid_answers": 8
+            },
+            "ownership-cost": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "supplier-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "trumpf",
+          "name": "TRUMPF",
+          "homepage": "https://www.trumpf.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/trumpf",
+          "mention_rate": 0.9844,
+          "mention_count": 63,
+          "avg_position": 1.52,
+          "position_n": 63,
+          "citation_share": 0.0272,
+          "owned_citations": 9,
+          "total_citations": 331,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "materials": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "capacity": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "quality-and-workflow": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "automation": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "us-service": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "ownership-cost": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "supplier-evaluation": {
+              "mention_count": 8,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "bystronic",
+          "name": "Bystronic",
+          "homepage": "https://www.bystronic.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/bystronic",
+          "mention_rate": 0.9844,
+          "mention_count": 63,
+          "avg_position": 2.7,
+          "position_n": 63,
+          "citation_share": 0.0332,
+          "owned_citations": 11,
+          "total_citations": 331,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "materials": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "capacity": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "quality-and-workflow": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "automation": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "us-service": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "ownership-cost": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "supplier-evaluation": {
+              "mention_count": 8,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "amada",
+          "name": "AMADA",
+          "homepage": "https://www.amada.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/amada",
+          "mention_rate": 0.9844,
+          "mention_count": 63,
+          "avg_position": 2.95,
+          "position_n": 63,
+          "citation_share": 0.0272,
+          "owned_citations": 9,
+          "total_citations": 331,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "materials": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "capacity": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "quality-and-workflow": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "automation": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "us-service": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "ownership-cost": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "supplier-evaluation": {
+              "mention_count": 8,
+              "valid_answers": 8
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bodor",
+              "mention_rate": 0.8125,
+              "avg_position": 7,
+              "position_n": 26,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hsg-laser",
+              "mention_rate": 0.7188,
+              "avg_position": 7.61,
+              "position_n": 23,
+              "citation_share": 0.005
+            },
+            {
+              "brand_id": "senfeng",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0.005
+            },
+            {
+              "brand_id": "hg-laser",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hans-laser",
+              "mention_rate": 0.125,
+              "avg_position": null,
+              "position_n": 4,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "trumpf",
+              "mention_rate": 0.9688,
+              "avg_position": 1.52,
+              "position_n": 31,
+              "citation_share": 0.0201
+            },
+            {
+              "brand_id": "bystronic",
+              "mention_rate": 0.9688,
+              "avg_position": 2.61,
+              "position_n": 31,
+              "citation_share": 0.0452
+            },
+            {
+              "brand_id": "amada",
+              "mention_rate": 0.9688,
+              "avg_position": 2.9,
+              "position_n": 31,
+              "citation_share": 0.0302
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bodor",
+              "mention_rate": 0.8125,
+              "avg_position": 6.88,
+              "position_n": 26,
+              "citation_share": 0.0227
+            },
+            {
+              "brand_id": "hsg-laser",
+              "mention_rate": 0.7188,
+              "avg_position": 7.78,
+              "position_n": 23,
+              "citation_share": 0.0076
+            },
+            {
+              "brand_id": "senfeng",
+              "mention_rate": 0.2812,
+              "avg_position": null,
+              "position_n": 9,
+              "citation_share": 0.053
+            },
+            {
+              "brand_id": "hg-laser",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hans-laser",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "trumpf",
+              "mention_rate": 1,
+              "avg_position": 1.53,
+              "position_n": 32,
+              "citation_share": 0.0379
+            },
+            {
+              "brand_id": "bystronic",
+              "mention_rate": 1,
+              "avg_position": 2.78,
+              "position_n": 32,
+              "citation_share": 0.0152
+            },
+            {
+              "brand_id": "amada",
+              "mention_rate": 1,
+              "avg_position": 3,
+              "position_n": 32,
+              "citation_share": 0.0227
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "google_ai_mode",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "bodor",
+          "name": "Bodor",
+          "homepage": "https://www.bodor.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/bodor",
+          "mention_rate": 0.4062,
+          "mention_count": 39,
+          "avg_position": 4.77,
+          "position_n": 39,
+          "citation_share": 0.0221,
+          "owned_citations": 6,
+          "total_citations": 271,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "hsg-laser",
+          "name": "HSG Laser",
+          "homepage": "https://www.hsglaser.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/hsg-laser",
+          "mention_rate": 0.0833,
+          "mention_count": 8,
+          "avg_position": null,
+          "position_n": 8,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 271,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "senfeng",
+          "name": "SENFENG",
+          "homepage": "https://www.senfenglaserusa.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/senfeng",
+          "mention_rate": 0.1771,
+          "mention_count": 17,
+          "avg_position": 5.47,
+          "position_n": 17,
+          "citation_share": 0.0074,
+          "owned_citations": 2,
+          "total_citations": 271,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "hg-laser",
+          "name": "HG Laser",
+          "homepage": "https://www.hglaser.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/hg-laser",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 271,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "hans-laser",
+          "name": "Han's Laser",
+          "homepage": "https://www.hanslaser.net",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/hans-laser",
+          "mention_rate": 0.0729,
+          "mention_count": 7,
+          "avg_position": null,
+          "position_n": 7,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 271,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "trumpf",
+          "name": "TRUMPF",
+          "homepage": "https://www.trumpf.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/trumpf",
+          "mention_rate": 0.9062,
+          "mention_count": 87,
+          "avg_position": 1.51,
+          "position_n": 87,
+          "citation_share": 0.1218,
+          "owned_citations": 33,
+          "total_citations": 271,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 7,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "bystronic",
+          "name": "Bystronic",
+          "homepage": "https://www.bystronic.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/bystronic",
+          "mention_rate": 0.8333,
+          "mention_count": 80,
+          "avg_position": 2.56,
+          "position_n": 80,
+          "citation_share": 0.0664,
+          "owned_citations": 18,
+          "total_citations": 271,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 7,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "amada",
+          "name": "AMADA",
+          "homepage": "https://www.amada.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p01/amada",
+          "mention_rate": 0.9271,
+          "mention_count": 89,
+          "avg_position": 2.48,
+          "position_n": 89,
+          "citation_share": 0.1218,
+          "owned_citations": 33,
+          "total_citations": 271,
+          "by_topic": {
+            "procurement-profile": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "materials": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "capacity": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "quality-and-workflow": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "automation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-service": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "ownership-cost": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "supplier-evaluation": {
+              "mention_count": 9,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-28",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bodor",
+              "mention_rate": 0.4062,
+              "avg_position": 4.46,
+              "position_n": 13,
+              "citation_share": 0.0357
+            },
+            {
+              "brand_id": "hsg-laser",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "senfeng",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0.0119
+            },
+            {
+              "brand_id": "hg-laser",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hans-laser",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "trumpf",
+              "mention_rate": 0.9688,
+              "avg_position": 1.68,
+              "position_n": 31,
+              "citation_share": 0.1429
+            },
+            {
+              "brand_id": "bystronic",
+              "mention_rate": 0.8438,
+              "avg_position": 2.63,
+              "position_n": 27,
+              "citation_share": 0.0833
+            },
+            {
+              "brand_id": "amada",
+              "mention_rate": 0.875,
+              "avg_position": 2.57,
+              "position_n": 28,
+              "citation_share": 0.0952
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-05",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bodor",
+              "mention_rate": 0.4375,
+              "avg_position": 4.64,
+              "position_n": 14,
+              "citation_share": 0.0225
+            },
+            {
+              "brand_id": "hsg-laser",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "senfeng",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.0112
+            },
+            {
+              "brand_id": "hg-laser",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hans-laser",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "trumpf",
+              "mention_rate": 0.875,
+              "avg_position": 1.5,
+              "position_n": 28,
+              "citation_share": 0.1236
+            },
+            {
+              "brand_id": "bystronic",
+              "mention_rate": 0.75,
+              "avg_position": 2.5,
+              "position_n": 24,
+              "citation_share": 0.0562
+            },
+            {
+              "brand_id": "amada",
+              "mention_rate": 0.9375,
+              "avg_position": 2.47,
+              "position_n": 30,
+              "citation_share": 0.1348
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-09",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "bodor",
+              "mention_rate": 0.375,
+              "avg_position": 5.25,
+              "position_n": 12,
+              "citation_share": 0.0102
+            },
+            {
+              "brand_id": "hsg-laser",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "senfeng",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hg-laser",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hans-laser",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "trumpf",
+              "mention_rate": 0.875,
+              "avg_position": 1.32,
+              "position_n": 28,
+              "citation_share": 0.102
+            },
+            {
+              "brand_id": "bystronic",
+              "mention_rate": 0.9062,
+              "avg_position": 2.55,
+              "position_n": 29,
+              "citation_share": 0.0612
+            },
+            {
+              "brand_id": "amada",
+              "mention_rate": 0.9688,
+              "avg_position": 2.42,
+              "position_n": 31,
+              "citation_share": 0.1327
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

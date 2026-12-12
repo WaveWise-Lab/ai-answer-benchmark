@@ -1,0 +1,1807 @@
+{
+  "schema": "wavewise.ai-answer-benchmark.open.v1",
+  "stamp": "20261209T010945Z",
+  "generated_at": "2026-12-09T02:11:50Z",
+  "question_set": "geo12-us-en-purchase-v1.0",
+  "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
+  "industry": {
+    "id": "P02",
+    "name_en": "Collaborative robot arms",
+    "name_zh": "协作机械臂"
+  },
+  "page_url": "https://wavewiseintelligence.com/benchmarks/p02",
+  "notice": "Fixed question set observation; not market share. Brand names and trademarks belong to their owners. Source: WaveWise AI answer benchmark (wavewiseintelligence.com/benchmarks), CC BY 4.0.",
+  "topics": [
+    {
+      "id": "buyer-profile",
+      "name_en": "Buyer profile",
+      "question_count": 4
+    },
+    {
+      "id": "applications",
+      "name_en": "Applications",
+      "question_count": 4
+    },
+    {
+      "id": "payload-and-reach",
+      "name_en": "Payload and reach",
+      "question_count": 4
+    },
+    {
+      "id": "deployment",
+      "name_en": "Deployment",
+      "question_count": 4
+    },
+    {
+      "id": "integration",
+      "name_en": "Integration",
+      "question_count": 4
+    },
+    {
+      "id": "safety-and-documentation",
+      "name_en": "Safety and documentation",
+      "question_count": 4
+    },
+    {
+      "id": "us-support",
+      "name_en": "US support",
+      "question_count": 4
+    },
+    {
+      "id": "commercial-evaluation",
+      "name_en": "Commercial evaluation",
+      "question_count": 4
+    }
+  ],
+  "surfaces": [
+    {
+      "surface": "chatgpt",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "dobot",
+          "name": "DOBOT",
+          "homepage": "https://www.dobot-robots.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/dobot",
+          "mention_rate": 0.6667,
+          "mention_count": 64,
+          "avg_position": 7.84,
+          "position_n": 64,
+          "citation_share": 0.0124,
+          "owned_citations": 21,
+          "total_citations": 1699,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 8,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "jaka",
+          "name": "JAKA",
+          "homepage": "https://www.jaka.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/jaka",
+          "mention_rate": 0.1562,
+          "mention_count": 15,
+          "avg_position": 9.13,
+          "position_n": 15,
+          "citation_share": 0.0012,
+          "owned_citations": 2,
+          "total_citations": 1699,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "aubo",
+          "name": "AUBO",
+          "homepage": "https://www.aubo-usa.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/aubo",
+          "mention_rate": 0.5938,
+          "mention_count": 57,
+          "avg_position": 7.14,
+          "position_n": 57,
+          "citation_share": 0.0124,
+          "owned_citations": 21,
+          "total_citations": 1699,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 9,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "elite-robots",
+          "name": "Elite Robots",
+          "homepage": "https://www.eliterobots.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/elite-robots",
+          "mention_rate": 0.2604,
+          "mention_count": 25,
+          "avg_position": 7.92,
+          "position_n": 25,
+          "citation_share": 0.0088,
+          "owned_citations": 15,
+          "total_citations": 1699,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 2,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "fairino",
+          "name": "FAIRINO",
+          "homepage": "https://www.fairino.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/fairino",
+          "mention_rate": 0.0208,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 1699,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "universal-robots",
+          "name": "Universal Robots",
+          "homepage": "https://www.universal-robots.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/universal-robots",
+          "mention_rate": 1,
+          "mention_count": 96,
+          "avg_position": 1.44,
+          "position_n": 96,
+          "citation_share": 0.1177,
+          "owned_citations": 200,
+          "total_citations": 1699,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "abb-robotics",
+          "name": "ABB Robotics",
+          "homepage": "https://www.abb.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/abb-robotics",
+          "mention_rate": 0.8958,
+          "mention_count": 86,
+          "avg_position": 2.99,
+          "position_n": 86,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 1699,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "fanuc",
+          "name": "FANUC",
+          "homepage": "https://www.fanucamerica.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/fanuc",
+          "mention_rate": 0.9896,
+          "mention_count": 95,
+          "avg_position": 2.22,
+          "position_n": 95,
+          "citation_share": 0.1236,
+          "owned_citations": 210,
+          "total_citations": 1699,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "dobot",
+              "mention_rate": 0.5938,
+              "avg_position": 7.32,
+              "position_n": 19,
+              "citation_share": 0.0146
+            },
+            {
+              "brand_id": "jaka",
+              "mention_rate": 0.125,
+              "avg_position": null,
+              "position_n": 4,
+              "citation_share": 0.0032
+            },
+            {
+              "brand_id": "aubo",
+              "mention_rate": 0.5,
+              "avg_position": 7,
+              "position_n": 16,
+              "citation_share": 0.0097
+            },
+            {
+              "brand_id": "elite-robots",
+              "mention_rate": 0.25,
+              "avg_position": null,
+              "position_n": 8,
+              "citation_share": 0.0113
+            },
+            {
+              "brand_id": "fairino",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "universal-robots",
+              "mention_rate": 1,
+              "avg_position": 1.56,
+              "position_n": 32,
+              "citation_share": 0.1135
+            },
+            {
+              "brand_id": "abb-robotics",
+              "mention_rate": 0.9062,
+              "avg_position": 2.9,
+              "position_n": 29,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fanuc",
+              "mention_rate": 1,
+              "avg_position": 2.22,
+              "position_n": 32,
+              "citation_share": 0.1297
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "dobot",
+              "mention_rate": 0.7188,
+              "avg_position": 8.65,
+              "position_n": 23,
+              "citation_share": 0.0109
+            },
+            {
+              "brand_id": "jaka",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "aubo",
+              "mention_rate": 0.625,
+              "avg_position": 7.75,
+              "position_n": 20,
+              "citation_share": 0.0127
+            },
+            {
+              "brand_id": "elite-robots",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0.0018
+            },
+            {
+              "brand_id": "fairino",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "universal-robots",
+              "mention_rate": 1,
+              "avg_position": 1.44,
+              "position_n": 32,
+              "citation_share": 0.1286
+            },
+            {
+              "brand_id": "abb-robotics",
+              "mention_rate": 0.9062,
+              "avg_position": 3,
+              "position_n": 29,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fanuc",
+              "mention_rate": 1,
+              "avg_position": 2.12,
+              "position_n": 32,
+              "citation_share": 0.1141
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-08",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "dobot",
+              "mention_rate": 0.6875,
+              "avg_position": 7.45,
+              "position_n": 22,
+              "citation_share": 0.0113
+            },
+            {
+              "brand_id": "jaka",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "aubo",
+              "mention_rate": 0.6562,
+              "avg_position": 6.67,
+              "position_n": 21,
+              "citation_share": 0.0151
+            },
+            {
+              "brand_id": "elite-robots",
+              "mention_rate": 0.3438,
+              "avg_position": 7.64,
+              "position_n": 11,
+              "citation_share": 0.0132
+            },
+            {
+              "brand_id": "fairino",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "universal-robots",
+              "mention_rate": 1,
+              "avg_position": 1.31,
+              "position_n": 32,
+              "citation_share": 0.1113
+            },
+            {
+              "brand_id": "abb-robotics",
+              "mention_rate": 0.875,
+              "avg_position": 3.07,
+              "position_n": 28,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fanuc",
+              "mention_rate": 0.9688,
+              "avg_position": 2.32,
+              "position_n": 31,
+              "citation_share": 0.1264
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "gemini",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "dobot",
+          "name": "DOBOT",
+          "homepage": "https://www.dobot-robots.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/dobot",
+          "mention_rate": 0.0312,
+          "mention_count": 3,
+          "avg_position": null,
+          "position_n": 3,
+          "citation_share": 0.003,
+          "owned_citations": 1,
+          "total_citations": 332,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "jaka",
+          "name": "JAKA",
+          "homepage": "https://www.jaka.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/jaka",
+          "mention_rate": 0.0104,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0.003,
+          "owned_citations": 1,
+          "total_citations": 332,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "aubo",
+          "name": "AUBO",
+          "homepage": "https://www.aubo-usa.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/aubo",
+          "mention_rate": 0.0208,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 332,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 2,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "elite-robots",
+          "name": "Elite Robots",
+          "homepage": "https://www.eliterobots.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/elite-robots",
+          "mention_rate": 0.0208,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0.0392,
+          "owned_citations": 13,
+          "total_citations": 332,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "fairino",
+          "name": "FAIRINO",
+          "homepage": "https://www.fairino.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/fairino",
+          "mention_rate": 0.0312,
+          "mention_count": 3,
+          "avg_position": null,
+          "position_n": 3,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 332,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "universal-robots",
+          "name": "Universal Robots",
+          "homepage": "https://www.universal-robots.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/universal-robots",
+          "mention_rate": 1,
+          "mention_count": 96,
+          "avg_position": 1.16,
+          "position_n": 96,
+          "citation_share": 0.0723,
+          "owned_citations": 24,
+          "total_citations": 332,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "abb-robotics",
+          "name": "ABB Robotics",
+          "homepage": "https://www.abb.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/abb-robotics",
+          "mention_rate": 0.9583,
+          "mention_count": 92,
+          "avg_position": 3.65,
+          "position_n": 92,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 332,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 11,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "fanuc",
+          "name": "FANUC",
+          "homepage": "https://www.fanucamerica.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/fanuc",
+          "mention_rate": 0.9896,
+          "mention_count": 95,
+          "avg_position": 2.06,
+          "position_n": 95,
+          "citation_share": 0.0512,
+          "owned_citations": 17,
+          "total_citations": 332,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "dobot",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "jaka",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.009
+            },
+            {
+              "brand_id": "aubo",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "elite-robots",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.027
+            },
+            {
+              "brand_id": "fairino",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "universal-robots",
+              "mention_rate": 1,
+              "avg_position": 1.12,
+              "position_n": 32,
+              "citation_share": 0.036
+            },
+            {
+              "brand_id": "abb-robotics",
+              "mention_rate": 0.9688,
+              "avg_position": 3.84,
+              "position_n": 31,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fanuc",
+              "mention_rate": 0.9688,
+              "avg_position": 2.03,
+              "position_n": 31,
+              "citation_share": 0.0631
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "dobot",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0056
+            },
+            {
+              "brand_id": "jaka",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "aubo",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "elite-robots",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0.0559
+            },
+            {
+              "brand_id": "fairino",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "universal-robots",
+              "mention_rate": 1,
+              "avg_position": 1.22,
+              "position_n": 32,
+              "citation_share": 0.095
+            },
+            {
+              "brand_id": "abb-robotics",
+              "mention_rate": 0.9375,
+              "avg_position": 3.43,
+              "position_n": 30,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fanuc",
+              "mention_rate": 1,
+              "avg_position": 2.12,
+              "position_n": 32,
+              "citation_share": 0.0503
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-08",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "dobot",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "jaka",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "aubo",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "elite-robots",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fairino",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "universal-robots",
+              "mention_rate": 1,
+              "avg_position": 1.12,
+              "position_n": 32,
+              "citation_share": 0.0714
+            },
+            {
+              "brand_id": "abb-robotics",
+              "mention_rate": 0.9688,
+              "avg_position": 3.68,
+              "position_n": 31,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fanuc",
+              "mention_rate": 1,
+              "avg_position": 2.03,
+              "position_n": 32,
+              "citation_share": 0.0238
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "google_ai_mode",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "dobot",
+          "name": "DOBOT",
+          "homepage": "https://www.dobot-robots.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/dobot",
+          "mention_rate": 0.0208,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 216,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "jaka",
+          "name": "JAKA",
+          "homepage": "https://www.jaka.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/jaka",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 216,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "aubo",
+          "name": "AUBO",
+          "homepage": "https://www.aubo-usa.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/aubo",
+          "mention_rate": 0.0208,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0.0046,
+          "owned_citations": 1,
+          "total_citations": 216,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "elite-robots",
+          "name": "Elite Robots",
+          "homepage": "https://www.eliterobots.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/elite-robots",
+          "mention_rate": 0.0625,
+          "mention_count": 6,
+          "avg_position": null,
+          "position_n": 6,
+          "citation_share": 0.0417,
+          "owned_citations": 9,
+          "total_citations": 216,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "fairino",
+          "name": "FAIRINO",
+          "homepage": "https://www.fairino.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/fairino",
+          "mention_rate": 0.0104,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 216,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 1,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "universal-robots",
+          "name": "Universal Robots",
+          "homepage": "https://www.universal-robots.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/universal-robots",
+          "mention_rate": 1,
+          "mention_count": 96,
+          "avg_position": 1.04,
+          "position_n": 96,
+          "citation_share": 0.1481,
+          "owned_citations": 32,
+          "total_citations": 216,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "abb-robotics",
+          "name": "ABB Robotics",
+          "homepage": "https://www.abb.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/abb-robotics",
+          "mention_rate": 0.8958,
+          "mention_count": 86,
+          "avg_position": 3.59,
+          "position_n": 86,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 216,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "fanuc",
+          "name": "FANUC",
+          "homepage": "https://www.fanucamerica.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/p02/fanuc",
+          "mention_rate": 1,
+          "mention_count": 96,
+          "avg_position": 2.14,
+          "position_n": 96,
+          "citation_share": 0.1296,
+          "owned_citations": 28,
+          "total_citations": 216,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "applications": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "payload-and-reach": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "deployment": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "integration": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "safety-and-documentation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "us-support": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "commercial-evaluation": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "dobot",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "jaka",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "aubo",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "elite-robots",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.0469
+            },
+            {
+              "brand_id": "fairino",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "universal-robots",
+              "mention_rate": 1,
+              "avg_position": 1.03,
+              "position_n": 32,
+              "citation_share": 0.1406
+            },
+            {
+              "brand_id": "abb-robotics",
+              "mention_rate": 0.9062,
+              "avg_position": 3.69,
+              "position_n": 29,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fanuc",
+              "mention_rate": 1,
+              "avg_position": 2.22,
+              "position_n": 32,
+              "citation_share": 0.0938
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "dobot",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "jaka",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "aubo",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0125
+            },
+            {
+              "brand_id": "elite-robots",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0375
+            },
+            {
+              "brand_id": "fairino",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "universal-robots",
+              "mention_rate": 1,
+              "avg_position": 1.03,
+              "position_n": 32,
+              "citation_share": 0.1625
+            },
+            {
+              "brand_id": "abb-robotics",
+              "mention_rate": 0.875,
+              "avg_position": 3.39,
+              "position_n": 28,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fanuc",
+              "mention_rate": 1,
+              "avg_position": 2.06,
+              "position_n": 32,
+              "citation_share": 0.1625
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-08",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "dobot",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "jaka",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "aubo",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "elite-robots",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0417
+            },
+            {
+              "brand_id": "fairino",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "universal-robots",
+              "mention_rate": 1,
+              "avg_position": 1.06,
+              "position_n": 32,
+              "citation_share": 0.1389
+            },
+            {
+              "brand_id": "abb-robotics",
+              "mention_rate": 0.9062,
+              "avg_position": 3.69,
+              "position_n": 29,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "fanuc",
+              "mention_rate": 1,
+              "avg_position": 2.12,
+              "position_n": 32,
+              "citation_share": 0.125
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

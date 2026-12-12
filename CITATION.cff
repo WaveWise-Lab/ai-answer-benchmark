@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "WaveWise AI answer benchmark"
+type: dataset
+authors:
+  - name: "WaveWise"
+license: CC-BY-4.0
+url: "https://wavewiseintelligence.com/benchmarks"
+repository: "https://github.com/WaveWise-Lab/ai-answer-benchmark"
+keywords:
+  - AI search
+  - generative engine optimization
+  - brand visibility
+  - ChatGPT
+  - Gemini
+  - Google AI Mode

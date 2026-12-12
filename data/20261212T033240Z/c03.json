@@ -1,0 +1,1743 @@
+{
+  "schema": "wavewise.ai-answer-benchmark.open.v1",
+  "stamp": "20261212T033240Z",
+  "generated_at": "2026-12-12T03:33:17Z",
+  "question_set": "geo12-us-en-purchase-v1.0",
+  "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
+  "industry": {
+    "id": "C03",
+    "name_en": "USB-C GaN wall chargers",
+    "name_zh": "USB-C GaN 墙充"
+  },
+  "page_url": "https://wavewiseintelligence.com/benchmarks/c03",
+  "notice": "Fixed question set observation; not market share. Brand names and trademarks belong to their owners. Source: WaveWise AI answer benchmark (wavewiseintelligence.com/benchmarks), CC BY 4.0.",
+  "topics": [
+    {
+      "id": "category-choice",
+      "name_en": "Category choice",
+      "question_count": 4
+    },
+    {
+      "id": "power-level",
+      "name_en": "Power level",
+      "question_count": 4
+    },
+    {
+      "id": "multi-device",
+      "name_en": "Multi device",
+      "question_count": 4
+    },
+    {
+      "id": "budget",
+      "name_en": "Budget",
+      "question_count": 4
+    },
+    {
+      "id": "travel",
+      "name_en": "Travel",
+      "question_count": 4
+    },
+    {
+      "id": "compatibility",
+      "name_en": "Compatibility",
+      "question_count": 4
+    },
+    {
+      "id": "physical-use",
+      "name_en": "Physical use",
+      "question_count": 4
+    },
+    {
+      "id": "safety-and-service",
+      "name_en": "Safety and service",
+      "question_count": 4
+    }
+  ],
+  "surfaces": [
+    {
+      "surface": "chatgpt",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "anker",
+          "name": "Anker",
+          "homepage": "https://www.anker.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/anker",
+          "mention_rate": 0.9583,
+          "mention_count": 92,
+          "avg_position": 1.4,
+          "position_n": 92,
+          "citation_share": 0.0694,
+          "owned_citations": 50,
+          "total_citations": 720,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "ugreen",
+          "name": "UGREEN",
+          "homepage": "https://www.ugreen.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/ugreen",
+          "mention_rate": 0.9792,
+          "mention_count": 94,
+          "avg_position": 2.48,
+          "position_n": 94,
+          "citation_share": 0.0722,
+          "owned_citations": 52,
+          "total_citations": 720,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "baseus",
+          "name": "Baseus",
+          "homepage": "https://www.baseus.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/baseus",
+          "mention_rate": 0.8854,
+          "mention_count": 85,
+          "avg_position": 3.95,
+          "position_n": 85,
+          "citation_share": 0.0306,
+          "owned_citations": 22,
+          "total_citations": 720,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 10,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "aohi",
+          "name": "AOHI",
+          "homepage": "https://www.iaohi.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/aohi",
+          "mention_rate": 0.0625,
+          "mention_count": 6,
+          "avg_position": null,
+          "position_n": 6,
+          "citation_share": 0.0028,
+          "owned_citations": 2,
+          "total_citations": 720,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "ravpower",
+          "name": "RAVPower",
+          "homepage": "https://www.ravpower.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/ravpower",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 720,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "satechi",
+          "name": "Satechi",
+          "homepage": "https://www.satechi.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/satechi",
+          "mention_rate": 0.875,
+          "mention_count": 84,
+          "avg_position": 4.12,
+          "position_n": 84,
+          "citation_share": 0.0847,
+          "owned_citations": 61,
+          "total_citations": 720,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 11,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "belkin",
+          "name": "Belkin",
+          "homepage": "https://www.belkin.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/belkin",
+          "mention_rate": 0.9271,
+          "mention_count": 89,
+          "avg_position": 3.45,
+          "position_n": 89,
+          "citation_share": 0.0903,
+          "owned_citations": 65,
+          "total_citations": 720,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 11,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "spigen",
+          "name": "Spigen",
+          "homepage": "https://www.spigen.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/spigen",
+          "mention_rate": 0.3333,
+          "mention_count": 32,
+          "avg_position": 5.81,
+          "position_n": 32,
+          "citation_share": 0.0056,
+          "owned_citations": 4,
+          "total_citations": 720,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 4,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "anker",
+              "mention_rate": 0.9375,
+              "avg_position": 1.4,
+              "position_n": 30,
+              "citation_share": 0.0717
+            },
+            {
+              "brand_id": "ugreen",
+              "mention_rate": 0.9375,
+              "avg_position": 2.5,
+              "position_n": 30,
+              "citation_share": 0.0897
+            },
+            {
+              "brand_id": "baseus",
+              "mention_rate": 0.8438,
+              "avg_position": 4.19,
+              "position_n": 27,
+              "citation_share": 0.0404
+            },
+            {
+              "brand_id": "aohi",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.0045
+            },
+            {
+              "brand_id": "ravpower",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "satechi",
+              "mention_rate": 0.875,
+              "avg_position": 3.96,
+              "position_n": 28,
+              "citation_share": 0.0987
+            },
+            {
+              "brand_id": "belkin",
+              "mention_rate": 0.9062,
+              "avg_position": 3.31,
+              "position_n": 29,
+              "citation_share": 0.0987
+            },
+            {
+              "brand_id": "spigen",
+              "mention_rate": 0.375,
+              "avg_position": 5.92,
+              "position_n": 12,
+              "citation_share": 0.0045
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "anker",
+              "mention_rate": 0.9688,
+              "avg_position": 1.42,
+              "position_n": 31,
+              "citation_share": 0.0726
+            },
+            {
+              "brand_id": "ugreen",
+              "mention_rate": 1,
+              "avg_position": 2.56,
+              "position_n": 32,
+              "citation_share": 0.0645
+            },
+            {
+              "brand_id": "baseus",
+              "mention_rate": 0.9062,
+              "avg_position": 3.76,
+              "position_n": 29,
+              "citation_share": 0.0323
+            },
+            {
+              "brand_id": "aohi",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.004
+            },
+            {
+              "brand_id": "ravpower",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "satechi",
+              "mention_rate": 0.9062,
+              "avg_position": 4.14,
+              "position_n": 29,
+              "citation_share": 0.0726
+            },
+            {
+              "brand_id": "belkin",
+              "mention_rate": 0.9062,
+              "avg_position": 3.55,
+              "position_n": 29,
+              "citation_share": 0.0766
+            },
+            {
+              "brand_id": "spigen",
+              "mention_rate": 0.3438,
+              "avg_position": 6,
+              "position_n": 11,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-09",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "anker",
+              "mention_rate": 0.9688,
+              "avg_position": 1.39,
+              "position_n": 31,
+              "citation_share": 0.0643
+            },
+            {
+              "brand_id": "ugreen",
+              "mention_rate": 1,
+              "avg_position": 2.38,
+              "position_n": 32,
+              "citation_share": 0.0643
+            },
+            {
+              "brand_id": "baseus",
+              "mention_rate": 0.9062,
+              "avg_position": 3.93,
+              "position_n": 29,
+              "citation_share": 0.0201
+            },
+            {
+              "brand_id": "aohi",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "ravpower",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "satechi",
+              "mention_rate": 0.8438,
+              "avg_position": 4.26,
+              "position_n": 27,
+              "citation_share": 0.0843
+            },
+            {
+              "brand_id": "belkin",
+              "mention_rate": 0.9688,
+              "avg_position": 3.48,
+              "position_n": 31,
+              "citation_share": 0.0964
+            },
+            {
+              "brand_id": "spigen",
+              "mention_rate": 0.2812,
+              "avg_position": null,
+              "position_n": 9,
+              "citation_share": 0.012
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "gemini",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 2,
+        "first_week": "2026-11-23",
+        "last_week": "2026-11-30"
+      },
+      "valid_answers": 64,
+      "brands": [
+        {
+          "brand_id": "anker",
+          "name": "Anker",
+          "homepage": "https://www.anker.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/anker",
+          "mention_rate": 1,
+          "mention_count": 64,
+          "avg_position": 1.41,
+          "position_n": 64,
+          "citation_share": 0.0315,
+          "owned_citations": 8,
+          "total_citations": 254,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "power-level": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "multi-device": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "budget": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "travel": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "compatibility": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "physical-use": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "safety-and-service": {
+              "mention_count": 8,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "ugreen",
+          "name": "UGREEN",
+          "homepage": "https://www.ugreen.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/ugreen",
+          "mention_rate": 1,
+          "mention_count": 64,
+          "avg_position": 2.61,
+          "position_n": 64,
+          "citation_share": 0.0039,
+          "owned_citations": 1,
+          "total_citations": 254,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "power-level": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "multi-device": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "budget": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "travel": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "compatibility": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "physical-use": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "safety-and-service": {
+              "mention_count": 8,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "baseus",
+          "name": "Baseus",
+          "homepage": "https://www.baseus.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/baseus",
+          "mention_rate": 0.875,
+          "mention_count": 56,
+          "avg_position": 4.36,
+          "position_n": 56,
+          "citation_share": 0.0276,
+          "owned_citations": 7,
+          "total_citations": 254,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "power-level": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "multi-device": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "budget": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "travel": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "compatibility": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "physical-use": {
+              "mention_count": 6,
+              "valid_answers": 8
+            },
+            "safety-and-service": {
+              "mention_count": 6,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "aohi",
+          "name": "AOHI",
+          "homepage": "https://www.iaohi.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/aohi",
+          "mention_rate": 0.0625,
+          "mention_count": 4,
+          "avg_position": null,
+          "position_n": 4,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 254,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "power-level": {
+              "mention_count": 2,
+              "valid_answers": 8
+            },
+            "multi-device": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "budget": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "travel": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "compatibility": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "physical-use": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "safety-and-service": {
+              "mention_count": 0,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "ravpower",
+          "name": "RAVPower",
+          "homepage": "https://www.ravpower.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/ravpower",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 254,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "power-level": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "multi-device": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "budget": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "travel": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "compatibility": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "physical-use": {
+              "mention_count": 0,
+              "valid_answers": 8
+            },
+            "safety-and-service": {
+              "mention_count": 0,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "satechi",
+          "name": "Satechi",
+          "homepage": "https://www.satechi.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/satechi",
+          "mention_rate": 0.7969,
+          "mention_count": 51,
+          "avg_position": 4.41,
+          "position_n": 51,
+          "citation_share": 0.0236,
+          "owned_citations": 6,
+          "total_citations": 254,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "power-level": {
+              "mention_count": 4,
+              "valid_answers": 8
+            },
+            "multi-device": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "budget": {
+              "mention_count": 4,
+              "valid_answers": 8
+            },
+            "travel": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "compatibility": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "physical-use": {
+              "mention_count": 6,
+              "valid_answers": 8
+            },
+            "safety-and-service": {
+              "mention_count": 6,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "belkin",
+          "name": "Belkin",
+          "homepage": "https://www.belkin.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/belkin",
+          "mention_rate": 0.8281,
+          "mention_count": 53,
+          "avg_position": 4.02,
+          "position_n": 53,
+          "citation_share": 0.0197,
+          "owned_citations": 5,
+          "total_citations": 254,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "power-level": {
+              "mention_count": 6,
+              "valid_answers": 8
+            },
+            "multi-device": {
+              "mention_count": 6,
+              "valid_answers": 8
+            },
+            "budget": {
+              "mention_count": 5,
+              "valid_answers": 8
+            },
+            "travel": {
+              "mention_count": 7,
+              "valid_answers": 8
+            },
+            "compatibility": {
+              "mention_count": 8,
+              "valid_answers": 8
+            },
+            "physical-use": {
+              "mention_count": 6,
+              "valid_answers": 8
+            },
+            "safety-and-service": {
+              "mention_count": 7,
+              "valid_answers": 8
+            }
+          }
+        },
+        {
+          "brand_id": "spigen",
+          "name": "Spigen",
+          "homepage": "https://www.spigen.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/spigen",
+          "mention_rate": 0.3438,
+          "mention_count": 22,
+          "avg_position": 6.5,
+          "position_n": 22,
+          "citation_share": 0.0039,
+          "owned_citations": 1,
+          "total_citations": 254,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 4,
+              "valid_answers": 8
+            },
+            "power-level": {
+              "mention_count": 2,
+              "valid_answers": 8
+            },
+            "multi-device": {
+              "mention_count": 1,
+              "valid_answers": 8
+            },
+            "budget": {
+              "mention_count": 4,
+              "valid_answers": 8
+            },
+            "travel": {
+              "mention_count": 2,
+              "valid_answers": 8
+            },
+            "compatibility": {
+              "mention_count": 3,
+              "valid_answers": 8
+            },
+            "physical-use": {
+              "mention_count": 2,
+              "valid_answers": 8
+            },
+            "safety-and-service": {
+              "mention_count": 4,
+              "valid_answers": 8
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "anker",
+              "mention_rate": 1,
+              "avg_position": 1.5,
+              "position_n": 32,
+              "citation_share": 0.0439
+            },
+            {
+              "brand_id": "ugreen",
+              "mention_rate": 1,
+              "avg_position": 2.75,
+              "position_n": 32,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "baseus",
+              "mention_rate": 0.875,
+              "avg_position": 4.54,
+              "position_n": 28,
+              "citation_share": 0.0088
+            },
+            {
+              "brand_id": "aohi",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "ravpower",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "satechi",
+              "mention_rate": 0.8125,
+              "avg_position": 4.35,
+              "position_n": 26,
+              "citation_share": 0.0351
+            },
+            {
+              "brand_id": "belkin",
+              "mention_rate": 0.8125,
+              "avg_position": 3.85,
+              "position_n": 26,
+              "citation_share": 0.0175
+            },
+            {
+              "brand_id": "spigen",
+              "mention_rate": 0.3438,
+              "avg_position": 6.36,
+              "position_n": 11,
+              "citation_share": 0.0088
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "anker",
+              "mention_rate": 1,
+              "avg_position": 1.31,
+              "position_n": 32,
+              "citation_share": 0.0214
+            },
+            {
+              "brand_id": "ugreen",
+              "mention_rate": 1,
+              "avg_position": 2.47,
+              "position_n": 32,
+              "citation_share": 0.0071
+            },
+            {
+              "brand_id": "baseus",
+              "mention_rate": 0.875,
+              "avg_position": 4.18,
+              "position_n": 28,
+              "citation_share": 0.0429
+            },
+            {
+              "brand_id": "aohi",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "ravpower",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "satechi",
+              "mention_rate": 0.7812,
+              "avg_position": 4.48,
+              "position_n": 25,
+              "citation_share": 0.0143
+            },
+            {
+              "brand_id": "belkin",
+              "mention_rate": 0.8438,
+              "avg_position": 4.19,
+              "position_n": 27,
+              "citation_share": 0.0214
+            },
+            {
+              "brand_id": "spigen",
+              "mention_rate": 0.3438,
+              "avg_position": 6.64,
+              "position_n": 11,
+              "citation_share": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "google_ai_mode",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 3,
+        "first_week": "2026-11-23",
+        "last_week": "2026-12-07"
+      },
+      "valid_answers": 96,
+      "brands": [
+        {
+          "brand_id": "anker",
+          "name": "Anker",
+          "homepage": "https://www.anker.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/anker",
+          "mention_rate": 0.9792,
+          "mention_count": 94,
+          "avg_position": 1.18,
+          "position_n": 94,
+          "citation_share": 0.2014,
+          "owned_citations": 59,
+          "total_citations": 293,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 12,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "ugreen",
+          "name": "UGREEN",
+          "homepage": "https://www.ugreen.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/ugreen",
+          "mention_rate": 0.8646,
+          "mention_count": 83,
+          "avg_position": 2.36,
+          "position_n": 83,
+          "citation_share": 0.0887,
+          "owned_citations": 26,
+          "total_citations": 293,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 11,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 10,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 12,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 9,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 10,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "baseus",
+          "name": "Baseus",
+          "homepage": "https://www.baseus.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/baseus",
+          "mention_rate": 0.4271,
+          "mention_count": 41,
+          "avg_position": 3.66,
+          "position_n": 41,
+          "citation_share": 0.0068,
+          "owned_citations": 2,
+          "total_citations": 293,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 6,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 3,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "aohi",
+          "name": "AOHI",
+          "homepage": "https://www.iaohi.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/aohi",
+          "mention_rate": 0.0312,
+          "mention_count": 3,
+          "avg_position": null,
+          "position_n": 3,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 293,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "ravpower",
+          "name": "RAVPower",
+          "homepage": "https://www.ravpower.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/ravpower",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 293,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 0,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "satechi",
+          "name": "Satechi",
+          "homepage": "https://www.satechi.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/satechi",
+          "mention_rate": 0.3854,
+          "mention_count": 37,
+          "avg_position": 3.97,
+          "position_n": 37,
+          "citation_share": 0.0034,
+          "owned_citations": 1,
+          "total_citations": 293,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 5,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "belkin",
+          "name": "Belkin",
+          "homepage": "https://www.belkin.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/belkin",
+          "mention_rate": 0.5312,
+          "mention_count": 51,
+          "avg_position": 3.31,
+          "position_n": 51,
+          "citation_share": 0.0205,
+          "owned_citations": 6,
+          "total_citations": 293,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 5,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 8,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 7,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 8,
+              "valid_answers": 12
+            }
+          }
+        },
+        {
+          "brand_id": "spigen",
+          "name": "Spigen",
+          "homepage": "https://www.spigen.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/c03/spigen",
+          "mention_rate": 0.1771,
+          "mention_count": 17,
+          "avg_position": 4.06,
+          "position_n": 17,
+          "citation_share": 0.0102,
+          "owned_citations": 3,
+          "total_citations": 293,
+          "by_topic": {
+            "category-choice": {
+              "mention_count": 3,
+              "valid_answers": 12
+            },
+            "power-level": {
+              "mention_count": 2,
+              "valid_answers": 12
+            },
+            "multi-device": {
+              "mention_count": 0,
+              "valid_answers": 12
+            },
+            "budget": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "travel": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "compatibility": {
+              "mention_count": 1,
+              "valid_answers": 12
+            },
+            "physical-use": {
+              "mention_count": 4,
+              "valid_answers": 12
+            },
+            "safety-and-service": {
+              "mention_count": 2,
+              "valid_answers": 12
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-11-23",
+          "collected_from": "2026-11-27",
+          "collected_to": "2026-11-27",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "anker",
+              "mention_rate": 0.9688,
+              "avg_position": 1.26,
+              "position_n": 31,
+              "citation_share": 0.2308
+            },
+            {
+              "brand_id": "ugreen",
+              "mention_rate": 0.8125,
+              "avg_position": 2.42,
+              "position_n": 26,
+              "citation_share": 0.0865
+            },
+            {
+              "brand_id": "baseus",
+              "mention_rate": 0.4375,
+              "avg_position": 3.79,
+              "position_n": 14,
+              "citation_share": 0.0192
+            },
+            {
+              "brand_id": "aohi",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "ravpower",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "satechi",
+              "mention_rate": 0.3125,
+              "avg_position": 4.1,
+              "position_n": 10,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "belkin",
+              "mention_rate": 0.4375,
+              "avg_position": 3.07,
+              "position_n": 14,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "spigen",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-11-30",
+          "collected_from": "2026-12-01",
+          "collected_to": "2026-12-01",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "anker",
+              "mention_rate": 1,
+              "avg_position": 1.22,
+              "position_n": 32,
+              "citation_share": 0.1895
+            },
+            {
+              "brand_id": "ugreen",
+              "mention_rate": 0.9688,
+              "avg_position": 2.23,
+              "position_n": 31,
+              "citation_share": 0.0947
+            },
+            {
+              "brand_id": "baseus",
+              "mention_rate": 0.4375,
+              "avg_position": 3.36,
+              "position_n": 14,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "aohi",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "ravpower",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "satechi",
+              "mention_rate": 0.4375,
+              "avg_position": 4,
+              "position_n": 14,
+              "citation_share": 0.0105
+            },
+            {
+              "brand_id": "belkin",
+              "mention_rate": 0.5312,
+              "avg_position": 3.29,
+              "position_n": 17,
+              "citation_share": 0.0421
+            },
+            {
+              "brand_id": "spigen",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-07",
+          "collected_from": "2026-12-08",
+          "collected_to": "2026-12-08",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "anker",
+              "mention_rate": 0.9688,
+              "avg_position": 1.06,
+              "position_n": 31,
+              "citation_share": 0.1809
+            },
+            {
+              "brand_id": "ugreen",
+              "mention_rate": 0.8125,
+              "avg_position": 2.46,
+              "position_n": 26,
+              "citation_share": 0.0851
+            },
+            {
+              "brand_id": "baseus",
+              "mention_rate": 0.4062,
+              "avg_position": 3.85,
+              "position_n": 13,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "aohi",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "ravpower",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "satechi",
+              "mention_rate": 0.4062,
+              "avg_position": 3.85,
+              "position_n": 13,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "belkin",
+              "mention_rate": 0.625,
+              "avg_position": 3.5,
+              "position_n": 20,
+              "citation_share": 0.0213
+            },
+            {
+              "brand_id": "spigen",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0.0319
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
