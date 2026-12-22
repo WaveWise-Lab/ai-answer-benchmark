@@ -1,7 +1,7 @@
 {
   "schema": "wavewise.ai-answer-benchmark.open.v1",
-  "stamp": "20261212T033240Z",
-  "generated_at": "2026-12-12T03:33:17Z",
+  "stamp": "20261222T030002Z",
+  "generated_at": "2026-12-22T08:37:41Z",
   "question_set": "geo12-us-en-purchase-v1.0",
   "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
   "industry": {
@@ -59,56 +59,56 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 3,
+        "weeks_used": 4,
         "first_week": "2026-11-23",
-        "last_week": "2026-12-07"
+        "last_week": "2026-12-14"
       },
-      "valid_answers": 96,
+      "valid_answers": 128,
       "brands": [
         {
           "brand_id": "pudu-robotics",
           "name": "Pudu Robotics",
           "homepage": "https://www.pudurobotics.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/pudu-robotics",
-          "mention_rate": 0.8125,
-          "mention_count": 78,
-          "avg_position": 3.97,
-          "position_n": 78,
-          "citation_share": 0.0675,
-          "owned_citations": 96,
-          "total_citations": 1423,
+          "mention_rate": 0.8359,
+          "mention_count": 107,
+          "avg_position": 4.1,
+          "position_n": 107,
+          "citation_share": 0.0638,
+          "owned_citations": 121,
+          "total_citations": 1898,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             }
           }
         },
@@ -117,45 +117,45 @@
           "name": "Gausium",
           "homepage": "https://www.gausium.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/gausium",
-          "mention_rate": 0.9167,
-          "mention_count": 88,
-          "avg_position": 2.84,
-          "position_n": 88,
-          "citation_share": 0.0696,
-          "owned_citations": 99,
-          "total_citations": 1423,
+          "mention_rate": 0.9297,
+          "mention_count": 119,
+          "avg_position": 2.8,
+          "position_n": 119,
+          "citation_share": 0.0743,
+          "owned_citations": 141,
+          "total_citations": 1898,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             }
           }
         },
@@ -165,44 +165,44 @@
           "homepage": "https://www.keenon.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/keenon",
           "mention_rate": 0.1875,
-          "mention_count": 18,
-          "avg_position": 7,
-          "position_n": 18,
-          "citation_share": 0.0021,
-          "owned_citations": 3,
-          "total_citations": 1423,
+          "mention_count": 24,
+          "avg_position": 6.54,
+          "position_n": 24,
+          "citation_share": 0.0026,
+          "owned_citations": 5,
+          "total_citations": 1898,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 6,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 5,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             },
             "daily-operations": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "management-and-evidence": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "service-and-training": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "commercial-evaluation": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             }
           }
         },
@@ -211,45 +211,45 @@
           "name": "LionsBot",
           "homepage": "https://www.lionsbot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/lionsbot",
-          "mention_rate": 0.7812,
-          "mention_count": 75,
+          "mention_rate": 0.7969,
+          "mention_count": 102,
           "avg_position": 4.68,
-          "position_n": 75,
-          "citation_share": 0.0836,
-          "owned_citations": 119,
-          "total_citations": 1423,
+          "position_n": 102,
+          "citation_share": 0.0827,
+          "owned_citations": 157,
+          "total_citations": 1898,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             }
           }
         },
@@ -258,45 +258,45 @@
           "name": "Tennant",
           "homepage": "https://www.tennantco.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/tennant",
-          "mention_rate": 0.9271,
-          "mention_count": 89,
-          "avg_position": 2.35,
-          "position_n": 89,
-          "citation_share": 0.1167,
-          "owned_citations": 166,
-          "total_citations": 1423,
+          "mention_rate": 0.9297,
+          "mention_count": 119,
+          "avg_position": 2.3,
+          "position_n": 119,
+          "citation_share": 0.1185,
+          "owned_citations": 225,
+          "total_citations": 1898,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             }
           }
         },
@@ -306,44 +306,44 @@
           "homepage": "https://www.nilfisk.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/nilfisk",
           "mention_rate": 0.6562,
-          "mention_count": 63,
-          "avg_position": 5.43,
-          "position_n": 63,
-          "citation_share": 0.0513,
-          "owned_citations": 73,
-          "total_citations": 1423,
+          "mention_count": 84,
+          "avg_position": 5.36,
+          "position_n": 84,
+          "citation_share": 0.0511,
+          "owned_citations": 97,
+          "total_citations": 1898,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 6,
+              "valid_answers": 16
             }
           }
         },
@@ -352,45 +352,45 @@
           "name": "Kärcher",
           "homepage": "https://www.karcher.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/karcher",
-          "mention_rate": 0.8021,
-          "mention_count": 77,
-          "avg_position": 3.74,
-          "position_n": 77,
-          "citation_share": 0.0105,
-          "owned_citations": 15,
-          "total_citations": 1423,
+          "mention_rate": 0.7891,
+          "mention_count": 101,
+          "avg_position": 3.77,
+          "position_n": 101,
+          "citation_share": 0.0095,
+          "owned_citations": 18,
+          "total_citations": 1898,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             }
           }
         },
@@ -399,45 +399,45 @@
           "name": "Avidbots",
           "homepage": "https://www.avidbots.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/avidbots",
-          "mention_rate": 0.8542,
-          "mention_count": 82,
-          "avg_position": 2.82,
-          "position_n": 82,
-          "citation_share": 0.1286,
-          "owned_citations": 183,
-          "total_citations": 1423,
+          "mention_rate": 0.8516,
+          "mention_count": 109,
+          "avg_position": 2.89,
+          "position_n": 109,
+          "citation_share": 0.1201,
+          "owned_citations": 228,
+          "total_citations": 1898,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             }
           }
         }
@@ -634,6 +634,70 @@
               "citation_share": 0.1202
             }
           ]
+        },
+        {
+          "week": "2026-12-14",
+          "collected_from": "2026-12-15",
+          "collected_to": "2026-12-15",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "pudu-robotics",
+              "mention_rate": 0.9062,
+              "avg_position": 4.45,
+              "position_n": 29,
+              "citation_share": 0.0526
+            },
+            {
+              "brand_id": "gausium",
+              "mention_rate": 0.9688,
+              "avg_position": 2.68,
+              "position_n": 31,
+              "citation_share": 0.0884
+            },
+            {
+              "brand_id": "keenon",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0.0042
+            },
+            {
+              "brand_id": "lionsbot",
+              "mention_rate": 0.8438,
+              "avg_position": 4.67,
+              "position_n": 27,
+              "citation_share": 0.08
+            },
+            {
+              "brand_id": "tennant",
+              "mention_rate": 0.9375,
+              "avg_position": 2.17,
+              "position_n": 30,
+              "citation_share": 0.1242
+            },
+            {
+              "brand_id": "nilfisk",
+              "mention_rate": 0.6562,
+              "avg_position": 5.14,
+              "position_n": 21,
+              "citation_share": 0.0505
+            },
+            {
+              "brand_id": "karcher",
+              "mention_rate": 0.75,
+              "avg_position": 3.88,
+              "position_n": 24,
+              "citation_share": 0.0063
+            },
+            {
+              "brand_id": "avidbots",
+              "mention_rate": 0.8438,
+              "avg_position": 3.11,
+              "position_n": 27,
+              "citation_share": 0.0947
+            }
+          ]
         }
       ]
     },
@@ -642,56 +706,56 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 2,
+        "weeks_used": 3,
         "first_week": "2026-11-23",
-        "last_week": "2026-12-07"
+        "last_week": "2026-12-14"
       },
-      "valid_answers": 64,
+      "valid_answers": 96,
       "brands": [
         {
           "brand_id": "pudu-robotics",
           "name": "Pudu Robotics",
           "homepage": "https://www.pudurobotics.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/pudu-robotics",
-          "mention_rate": 0.6719,
-          "mention_count": 43,
-          "avg_position": 4.02,
-          "position_n": 43,
-          "citation_share": 0.0414,
-          "owned_citations": 7,
-          "total_citations": 169,
+          "mention_rate": 0.7083,
+          "mention_count": 68,
+          "avg_position": 3.96,
+          "position_n": 68,
+          "citation_share": 0.0243,
+          "owned_citations": 9,
+          "total_citations": 370,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "facility-types": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 8,
+              "valid_answers": 12
             },
             "floor-and-task": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "layout-and-traffic": {
-              "mention_count": 6,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "daily-operations": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "management-and-evidence": {
-              "mention_count": 2,
-              "valid_answers": 8
+              "mention_count": 5,
+              "valid_answers": 12
             },
             "service-and-training": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "commercial-evaluation": {
-              "mention_count": 6,
-              "valid_answers": 8
+              "mention_count": 8,
+              "valid_answers": 12
             }
           }
         },
@@ -700,45 +764,45 @@
           "name": "Gausium",
           "homepage": "https://www.gausium.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/gausium",
-          "mention_rate": 0.9375,
-          "mention_count": 60,
-          "avg_position": 2.58,
-          "position_n": 60,
-          "citation_share": 0.0473,
-          "owned_citations": 8,
-          "total_citations": 169,
+          "mention_rate": 0.9583,
+          "mention_count": 92,
+          "avg_position": 2.72,
+          "position_n": 92,
+          "citation_share": 0.0541,
+          "owned_citations": 20,
+          "total_citations": 370,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "facility-types": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "floor-and-task": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "layout-and-traffic": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "daily-operations": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "management-and-evidence": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "service-and-training": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "commercial-evaluation": {
-              "mention_count": 6,
-              "valid_answers": 8
+              "mention_count": 10,
+              "valid_answers": 12
             }
           }
         },
@@ -747,45 +811,45 @@
           "name": "KEENON",
           "homepage": "https://www.keenon.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/keenon",
-          "mention_rate": 0.0312,
-          "mention_count": 2,
+          "mention_rate": 0.0417,
+          "mention_count": 4,
           "avg_position": null,
-          "position_n": 2,
+          "position_n": 4,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 169,
+          "total_citations": 370,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 8
+              "valid_answers": 12
             },
             "facility-types": {
               "mention_count": 0,
-              "valid_answers": 8
+              "valid_answers": 12
             },
             "floor-and-task": {
-              "mention_count": 0,
-              "valid_answers": 8
+              "mention_count": 1,
+              "valid_answers": 12
             },
             "layout-and-traffic": {
               "mention_count": 0,
-              "valid_answers": 8
+              "valid_answers": 12
             },
             "daily-operations": {
               "mention_count": 0,
-              "valid_answers": 8
+              "valid_answers": 12
             },
             "management-and-evidence": {
               "mention_count": 0,
-              "valid_answers": 8
+              "valid_answers": 12
             },
             "service-and-training": {
-              "mention_count": 0,
-              "valid_answers": 8
+              "mention_count": 1,
+              "valid_answers": 12
             },
             "commercial-evaluation": {
               "mention_count": 2,
-              "valid_answers": 8
+              "valid_answers": 12
             }
           }
         },
@@ -795,44 +859,44 @@
           "homepage": "https://www.lionsbot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/lionsbot",
           "mention_rate": 0.2188,
-          "mention_count": 14,
-          "avg_position": 5,
-          "position_n": 14,
-          "citation_share": 0.0237,
-          "owned_citations": 4,
-          "total_citations": 169,
+          "mention_count": 21,
+          "avg_position": 4.71,
+          "position_n": 21,
+          "citation_share": 0.0216,
+          "owned_citations": 8,
+          "total_citations": 370,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 1,
-              "valid_answers": 8
+              "valid_answers": 12
             },
             "facility-types": {
-              "mention_count": 2,
-              "valid_answers": 8
+              "mention_count": 4,
+              "valid_answers": 12
             },
             "floor-and-task": {
-              "mention_count": 4,
-              "valid_answers": 8
+              "mention_count": 6,
+              "valid_answers": 12
             },
             "layout-and-traffic": {
               "mention_count": 1,
-              "valid_answers": 8
+              "valid_answers": 12
             },
             "daily-operations": {
-              "mention_count": 1,
-              "valid_answers": 8
+              "mention_count": 2,
+              "valid_answers": 12
             },
             "management-and-evidence": {
-              "mention_count": 2,
-              "valid_answers": 8
+              "mention_count": 3,
+              "valid_answers": 12
             },
             "service-and-training": {
               "mention_count": 1,
-              "valid_answers": 8
+              "valid_answers": 12
             },
             "commercial-evaluation": {
-              "mention_count": 2,
-              "valid_answers": 8
+              "mention_count": 3,
+              "valid_answers": 12
             }
           }
         },
@@ -841,45 +905,45 @@
           "name": "Tennant",
           "homepage": "https://www.tennantco.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/tennant",
-          "mention_rate": 0.9375,
-          "mention_count": 60,
-          "avg_position": 1.88,
-          "position_n": 60,
-          "citation_share": 0.0651,
-          "owned_citations": 11,
-          "total_citations": 169,
+          "mention_rate": 0.9479,
+          "mention_count": 91,
+          "avg_position": 1.95,
+          "position_n": 91,
+          "citation_share": 0.0676,
+          "owned_citations": 25,
+          "total_citations": 370,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "facility-types": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "floor-and-task": {
-              "mention_count": 6,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "layout-and-traffic": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "daily-operations": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "management-and-evidence": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "service-and-training": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "commercial-evaluation": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 11,
+              "valid_answers": 12
             }
           }
         },
@@ -888,45 +952,45 @@
           "name": "Nilfisk",
           "homepage": "https://www.nilfisk.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/nilfisk",
-          "mention_rate": 0.7344,
-          "mention_count": 47,
-          "avg_position": 3.11,
-          "position_n": 47,
-          "citation_share": 0.0178,
-          "owned_citations": 3,
-          "total_citations": 169,
+          "mention_rate": 0.7604,
+          "mention_count": 73,
+          "avg_position": 3.27,
+          "position_n": 73,
+          "citation_share": 0.0108,
+          "owned_citations": 4,
+          "total_citations": 370,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 10,
+              "valid_answers": 12
             },
             "facility-types": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "floor-and-task": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 7,
+              "valid_answers": 12
             },
             "layout-and-traffic": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 8,
+              "valid_answers": 12
             },
             "daily-operations": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 8,
+              "valid_answers": 12
             },
             "management-and-evidence": {
-              "mention_count": 6,
-              "valid_answers": 8
+              "mention_count": 10,
+              "valid_answers": 12
             },
             "service-and-training": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "commercial-evaluation": {
-              "mention_count": 4,
-              "valid_answers": 8
+              "mention_count": 8,
+              "valid_answers": 12
             }
           }
         },
@@ -935,45 +999,45 @@
           "name": "Kärcher",
           "homepage": "https://www.karcher.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/karcher",
-          "mention_rate": 0.6719,
-          "mention_count": 43,
-          "avg_position": 3.77,
-          "position_n": 43,
-          "citation_share": 0.0296,
-          "owned_citations": 5,
-          "total_citations": 169,
+          "mention_rate": 0.7396,
+          "mention_count": 71,
+          "avg_position": 3.82,
+          "position_n": 71,
+          "citation_share": 0.0297,
+          "owned_citations": 11,
+          "total_citations": 370,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "facility-types": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "floor-and-task": {
-              "mention_count": 6,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "layout-and-traffic": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "daily-operations": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 8,
+              "valid_answers": 12
             },
             "management-and-evidence": {
-              "mention_count": 5,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "service-and-training": {
-              "mention_count": 6,
-              "valid_answers": 8
+              "mention_count": 10,
+              "valid_answers": 12
             },
             "commercial-evaluation": {
-              "mention_count": 4,
-              "valid_answers": 8
+              "mention_count": 8,
+              "valid_answers": 12
             }
           }
         },
@@ -982,45 +1046,45 @@
           "name": "Avidbots",
           "homepage": "https://www.avidbots.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/avidbots",
-          "mention_rate": 0.7969,
-          "mention_count": 51,
-          "avg_position": 3.55,
-          "position_n": 51,
-          "citation_share": 0.0828,
-          "owned_citations": 14,
-          "total_citations": 169,
+          "mention_rate": 0.7917,
+          "mention_count": 76,
+          "avg_position": 3.53,
+          "position_n": 76,
+          "citation_share": 0.0892,
+          "owned_citations": 33,
+          "total_citations": 370,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 6,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "facility-types": {
-              "mention_count": 6,
-              "valid_answers": 8
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "floor-and-task": {
-              "mention_count": 3,
-              "valid_answers": 8
+              "mention_count": 4,
+              "valid_answers": 12
             },
             "layout-and-traffic": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 10,
+              "valid_answers": 12
             },
             "daily-operations": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 10,
+              "valid_answers": 12
             },
             "management-and-evidence": {
-              "mention_count": 8,
-              "valid_answers": 8
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "service-and-training": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "commercial-evaluation": {
-              "mention_count": 7,
-              "valid_answers": 8
+              "mention_count": 11,
+              "valid_answers": 12
             }
           }
         }
@@ -1153,6 +1217,70 @@
               "citation_share": 0.0926
             }
           ]
+        },
+        {
+          "week": "2026-12-14",
+          "collected_from": "2026-12-15",
+          "collected_to": "2026-12-16",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "pudu-robotics",
+              "mention_rate": 0.7812,
+              "avg_position": 3.84,
+              "position_n": 25,
+              "citation_share": 0.01
+            },
+            {
+              "brand_id": "gausium",
+              "mention_rate": 1,
+              "avg_position": 2.97,
+              "position_n": 32,
+              "citation_share": 0.0597
+            },
+            {
+              "brand_id": "keenon",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "lionsbot",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0.0199
+            },
+            {
+              "brand_id": "tennant",
+              "mention_rate": 0.9688,
+              "avg_position": 2.06,
+              "position_n": 31,
+              "citation_share": 0.0697
+            },
+            {
+              "brand_id": "nilfisk",
+              "mention_rate": 0.8125,
+              "avg_position": 3.58,
+              "position_n": 26,
+              "citation_share": 0.005
+            },
+            {
+              "brand_id": "karcher",
+              "mention_rate": 0.875,
+              "avg_position": 3.89,
+              "position_n": 28,
+              "citation_share": 0.0299
+            },
+            {
+              "brand_id": "avidbots",
+              "mention_rate": 0.7812,
+              "avg_position": 3.48,
+              "position_n": 25,
+              "citation_share": 0.0945
+            }
+          ]
         }
       ]
     },
@@ -1161,56 +1289,56 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 3,
+        "weeks_used": 4,
         "first_week": "2026-11-23",
-        "last_week": "2026-12-07"
+        "last_week": "2026-12-14"
       },
-      "valid_answers": 96,
+      "valid_answers": 128,
       "brands": [
         {
           "brand_id": "pudu-robotics",
           "name": "Pudu Robotics",
           "homepage": "https://www.pudurobotics.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/pudu-robotics",
-          "mention_rate": 0.2604,
-          "mention_count": 25,
-          "avg_position": 2.96,
-          "position_n": 25,
-          "citation_share": 0.0217,
-          "owned_citations": 8,
-          "total_citations": 368,
+          "mention_rate": 0.3125,
+          "mention_count": 40,
+          "avg_position": 2.8,
+          "position_n": 40,
+          "citation_share": 0.0333,
+          "owned_citations": 17,
+          "total_citations": 510,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 3,
-              "valid_answers": 12
+              "mention_count": 6,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 4,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 4,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 6,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 1,
-              "valid_answers": 12
+              "mention_count": 3,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             }
           }
         },
@@ -1219,45 +1347,45 @@
           "name": "Gausium",
           "homepage": "https://www.gausium.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/gausium",
-          "mention_rate": 0.5208,
-          "mention_count": 50,
-          "avg_position": 1.88,
-          "position_n": 50,
-          "citation_share": 0.0652,
-          "owned_citations": 24,
-          "total_citations": 368,
+          "mention_rate": 0.5,
+          "mention_count": 64,
+          "avg_position": 2.05,
+          "position_n": 64,
+          "citation_share": 0.0627,
+          "owned_citations": 32,
+          "total_citations": 510,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "service-and-training": {
               "mention_count": 4,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             }
           }
         },
@@ -1266,45 +1394,45 @@
           "name": "KEENON",
           "homepage": "https://www.keenon.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/keenon",
-          "mention_rate": 0.0104,
-          "mention_count": 1,
+          "mention_rate": 0.0156,
+          "mention_count": 2,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 368,
+          "position_n": 2,
+          "citation_share": 0.002,
+          "owned_citations": 1,
+          "total_citations": 510,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "facility-types": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "floor-and-task": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "layout-and-traffic": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             },
             "management-and-evidence": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "service-and-training": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "commercial-evaluation": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             }
           }
         },
@@ -1313,45 +1441,45 @@
           "name": "LionsBot",
           "homepage": "https://www.lionsbot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/lionsbot",
-          "mention_rate": 0.0938,
-          "mention_count": 9,
-          "avg_position": null,
-          "position_n": 9,
-          "citation_share": 0.0027,
-          "owned_citations": 1,
-          "total_citations": 368,
+          "mention_rate": 0.0859,
+          "mention_count": 11,
+          "avg_position": 3.82,
+          "position_n": 11,
+          "citation_share": 0.0039,
+          "owned_citations": 2,
+          "total_citations": 510,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 12
+              "mention_count": 2,
+              "valid_answers": 16
             },
             "facility-types": {
               "mention_count": 2,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 3,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "daily-operations": {
               "mention_count": 2,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "management-and-evidence": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "service-and-training": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "commercial-evaluation": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             }
           }
         },
@@ -1360,45 +1488,45 @@
           "name": "Tennant",
           "homepage": "https://www.tennantco.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/tennant",
-          "mention_rate": 0.9062,
-          "mention_count": 87,
-          "avg_position": 1.75,
-          "position_n": 87,
-          "citation_share": 0.212,
-          "owned_citations": 78,
-          "total_citations": 368,
+          "mention_rate": 0.8906,
+          "mention_count": 114,
+          "avg_position": 1.77,
+          "position_n": 114,
+          "citation_share": 0.2,
+          "owned_citations": 102,
+          "total_citations": 510,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             }
           }
         },
@@ -1407,45 +1535,45 @@
           "name": "Nilfisk",
           "homepage": "https://www.nilfisk.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/nilfisk",
-          "mention_rate": 0.5104,
-          "mention_count": 49,
-          "avg_position": 3.12,
-          "position_n": 49,
-          "citation_share": 0.0245,
-          "owned_citations": 9,
-          "total_citations": 368,
+          "mention_rate": 0.4766,
+          "mention_count": 61,
+          "avg_position": 3.1,
+          "position_n": 61,
+          "citation_share": 0.0353,
+          "owned_citations": 18,
+          "total_citations": 510,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 5,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 3,
-              "valid_answers": 12
+              "mention_count": 4,
+              "valid_answers": 16
             },
             "management-and-evidence": {
               "mention_count": 4,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             }
           }
         },
@@ -1454,45 +1582,45 @@
           "name": "Kärcher",
           "homepage": "https://www.karcher.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/karcher",
-          "mention_rate": 0.2396,
-          "mention_count": 23,
-          "avg_position": 2.87,
-          "position_n": 23,
-          "citation_share": 0.019,
-          "owned_citations": 7,
-          "total_citations": 368,
+          "mention_rate": 0.2188,
+          "mention_count": 28,
+          "avg_position": 2.75,
+          "position_n": 28,
+          "citation_share": 0.0196,
+          "owned_citations": 10,
+          "total_citations": 510,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 3,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "facility-types": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
               "mention_count": 3,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 3,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 1,
-              "valid_answers": 12
+              "mention_count": 2,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 5,
+              "valid_answers": 16
             }
           }
         },
@@ -1501,45 +1629,45 @@
           "name": "Avidbots",
           "homepage": "https://www.avidbots.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/p04/avidbots",
-          "mention_rate": 0.6042,
-          "mention_count": 58,
-          "avg_position": 1.93,
-          "position_n": 58,
-          "citation_share": 0.125,
-          "owned_citations": 46,
-          "total_citations": 368,
+          "mention_rate": 0.6172,
+          "mention_count": 79,
+          "avg_position": 1.86,
+          "position_n": 79,
+          "citation_share": 0.1255,
+          "owned_citations": 64,
+          "total_citations": 510,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "facility-types": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "floor-and-task": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 5,
+              "valid_answers": 16
             },
             "layout-and-traffic": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "daily-operations": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "management-and-evidence": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "service-and-training": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             },
             "commercial-evaluation": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             }
           }
         }
@@ -1734,6 +1862,70 @@
               "avg_position": 2.37,
               "position_n": 19,
               "citation_share": 0.1161
+            }
+          ]
+        },
+        {
+          "week": "2026-12-14",
+          "collected_from": "2026-12-15",
+          "collected_to": "2026-12-16",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "pudu-robotics",
+              "mention_rate": 0.4688,
+              "avg_position": 2.53,
+              "position_n": 15,
+              "citation_share": 0.0634
+            },
+            {
+              "brand_id": "gausium",
+              "mention_rate": 0.4375,
+              "avg_position": 2.64,
+              "position_n": 14,
+              "citation_share": 0.0563
+            },
+            {
+              "brand_id": "keenon",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.007
+            },
+            {
+              "brand_id": "lionsbot",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.007
+            },
+            {
+              "brand_id": "tennant",
+              "mention_rate": 0.8438,
+              "avg_position": 1.85,
+              "position_n": 27,
+              "citation_share": 0.169
+            },
+            {
+              "brand_id": "nilfisk",
+              "mention_rate": 0.375,
+              "avg_position": 3,
+              "position_n": 12,
+              "citation_share": 0.0634
+            },
+            {
+              "brand_id": "karcher",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0.0211
+            },
+            {
+              "brand_id": "avidbots",
+              "mention_rate": 0.6562,
+              "avg_position": 1.67,
+              "position_n": 21,
+              "citation_share": 0.1268
             }
           ]
         }

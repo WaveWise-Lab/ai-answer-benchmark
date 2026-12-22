@@ -1,0 +1,76 @@
+{
+  "schema": "wavewise.ai-answer-benchmark.open.v1",
+  "stamp": "20261222T030002Z",
+  "generated_at": "2026-12-22T08:37:41Z",
+  "site_commit": "1c1c0ff745b83c9c66d65d36ece0da8cefe9a995",
+  "question_set": "geo12-us-en-purchase-v1.0",
+  "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
+  "license": "CC-BY-4.0",
+  "files": [
+    {
+      "name": "c01.json",
+      "bytes": 63356,
+      "sha256": "1a7f88f52b49b853cca52bc932f6a7eae1453d4f8c30a2799cb3045c5a2ddd0a"
+    },
+    {
+      "name": "c02.json",
+      "bytes": 63885,
+      "sha256": "adc78f98a8f849e0b8e5459959c839c88b8af3965712e43b2f90a88943519aa4"
+    },
+    {
+      "name": "c03.json",
+      "bytes": 61259,
+      "sha256": "fa40a07d4fcacc40822bc9d22e6f4574c9cdc51e9959cd89be75ef0ead446746"
+    },
+    {
+      "name": "c04.json",
+      "bytes": 62069,
+      "sha256": "ee5b68cc8ef168d9a6c80a9859fc3e90c543ffd2b08d0fc2d9fca99bd7b8f39f"
+    },
+    {
+      "name": "c05.json",
+      "bytes": 64865,
+      "sha256": "43acaeaa7e6a8ee9a8ae1b111273ae249714882ab1a325b204e474645e5f3dc6"
+    },
+    {
+      "name": "c06.json",
+      "bytes": 61263,
+      "sha256": "ff8d81e13ecf01dfefa4cadfe6f4398adcfc5e088599d92d28624f3220fa7357"
+    },
+    {
+      "name": "p01.json",
+      "bytes": 58213,
+      "sha256": "5edca30a8ca6eeea707d73756bf9460f5731e6093423ce0f91eb1ef4069be323"
+    },
+    {
+      "name": "p02.json",
+      "bytes": 58501,
+      "sha256": "ef98b682eeb04e8057909e9faf3f0c7610fd373d33500e1f8c53cf68c442c674"
+    },
+    {
+      "name": "p03.json",
+      "bytes": 55677,
+      "sha256": "6d98120ad46ba1848749503ddba9857b5d0495c6665e3a028e7abddc7ec59d9e"
+    },
+    {
+      "name": "p04.json",
+      "bytes": 57522,
+      "sha256": "e620f8681bd821115a74360779e723a565378d4070751cb7ec7e2a5df04210df"
+    },
+    {
+      "name": "s01.json",
+      "bytes": 58705,
+      "sha256": "6b10d9121625a26d06dd62e2220a21563b931d996ec91d5c1fefba0609007330"
+    },
+    {
+      "name": "s02.json",
+      "bytes": 59225,
+      "sha256": "725d2617b5ba4cf112466007b1dded05b3b527586543d1d6d92ff049af530511"
+    },
+    {
+      "name": "brands.csv",
+      "bytes": 57700,
+      "sha256": "0c76d1accb5cce961f81972c9b2b27eb9a56f5b16df25c5f0d6d487b72b3124c"
+    }
+  ]
+}

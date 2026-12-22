@@ -1,7 +1,7 @@
 {
   "schema": "wavewise.ai-answer-benchmark.open.v1",
-  "stamp": "20261212T033240Z",
-  "generated_at": "2026-12-12T03:33:17Z",
+  "stamp": "20261222T030002Z",
+  "generated_at": "2026-12-22T08:37:41Z",
   "question_set": "geo12-us-en-purchase-v1.0",
   "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
   "industry": {
@@ -59,56 +59,56 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 3,
-        "first_week": "2026-11-23",
-        "last_week": "2026-12-07"
+        "weeks_used": 4,
+        "first_week": "2026-11-30",
+        "last_week": "2026-12-21"
       },
-      "valid_answers": 96,
+      "valid_answers": 128,
       "brands": [
         {
           "brand_id": "ecoflow",
           "name": "EcoFlow",
           "homepage": "https://www.ecoflow.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/ecoflow",
-          "mention_rate": 1,
-          "mention_count": 96,
-          "avg_position": 1.72,
-          "position_n": 96,
-          "citation_share": 0.0722,
-          "owned_citations": 47,
-          "total_citations": 651,
+          "mention_rate": 0.9922,
+          "mention_count": 127,
+          "avg_position": 1.69,
+          "position_n": 127,
+          "citation_share": 0.0759,
+          "owned_citations": 66,
+          "total_citations": 869,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             }
           }
         },
@@ -117,45 +117,45 @@
           "name": "Jackery",
           "homepage": "https://www.jackery.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/jackery",
-          "mention_rate": 0.9896,
-          "mention_count": 95,
-          "avg_position": 2.92,
-          "position_n": 95,
-          "citation_share": 0.0614,
-          "owned_citations": 40,
-          "total_citations": 651,
+          "mention_rate": 0.9844,
+          "mention_count": 126,
+          "avg_position": 2.89,
+          "position_n": 126,
+          "citation_share": 0.0541,
+          "owned_citations": 47,
+          "total_citations": 869,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             }
           }
         },
@@ -165,44 +165,44 @@
           "homepage": "https://www.bluettipower.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/bluetti",
           "mention_rate": 1,
-          "mention_count": 96,
-          "avg_position": 2.71,
-          "position_n": 96,
-          "citation_share": 0.0906,
-          "owned_citations": 59,
-          "total_citations": 651,
+          "mention_count": 128,
+          "avg_position": 2.75,
+          "position_n": 128,
+          "citation_share": 0.0909,
+          "owned_citations": 79,
+          "total_citations": 869,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             }
           }
         },
@@ -212,44 +212,44 @@
           "homepage": "https://www.ankersolix.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/anker-solix",
           "mention_rate": 1,
-          "mention_count": 96,
-          "avg_position": 2.83,
-          "position_n": 96,
-          "citation_share": 0.0476,
-          "owned_citations": 31,
-          "total_citations": 651,
+          "mention_count": 128,
+          "avg_position": 2.88,
+          "position_n": 128,
+          "citation_share": 0.038,
+          "owned_citations": 33,
+          "total_citations": 869,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             }
           }
         },
@@ -258,45 +258,45 @@
           "name": "DJI Power",
           "homepage": "https://www.dji.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/dji-power",
-          "mention_rate": 0.2917,
-          "mention_count": 28,
-          "avg_position": 6.57,
-          "position_n": 28,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 651,
+          "mention_rate": 0.3203,
+          "mention_count": 41,
+          "avg_position": 6.34,
+          "position_n": 41,
+          "citation_share": 0.0012,
+          "owned_citations": 1,
+          "total_citations": 869,
           "by_topic": {
             "category-choice": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             },
             "budget": {
               "mention_count": 3,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 3,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 6,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 1,
-              "valid_answers": 12
+              "mention_count": 2,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 3,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             },
             "support-and-usability": {
               "mention_count": 2,
-              "valid_answers": 12
+              "valid_answers": 16
             }
           }
         },
@@ -305,45 +305,45 @@
           "name": "PECRON",
           "homepage": "https://www.pecron.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/pecron",
-          "mention_rate": 0.5104,
-          "mention_count": 49,
-          "avg_position": 5.45,
-          "position_n": 49,
-          "citation_share": 0.0031,
-          "owned_citations": 2,
-          "total_citations": 651,
+          "mention_rate": 0.4766,
+          "mention_count": 61,
+          "avg_position": 5.57,
+          "position_n": 61,
+          "citation_share": 0.0092,
+          "owned_citations": 8,
+          "total_citations": 869,
           "by_topic": {
             "category-choice": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 3,
-              "valid_answers": 12
+              "mention_count": 2,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 3,
-              "valid_answers": 12
+              "mention_count": 5,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             }
           }
         },
@@ -353,44 +353,44 @@
           "homepage": "https://www.goalzero.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/goal-zero",
           "mention_rate": 0.6562,
-          "mention_count": 63,
-          "avg_position": 5.44,
-          "position_n": 63,
-          "citation_share": 0.0292,
-          "owned_citations": 19,
-          "total_citations": 651,
+          "mention_count": 84,
+          "avg_position": 5.39,
+          "position_n": 84,
+          "citation_share": 0.0322,
+          "owned_citations": 28,
+          "total_citations": 869,
           "by_topic": {
             "category-choice": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             }
           }
         },
@@ -399,45 +399,45 @@
           "name": "Renogy",
           "homepage": "https://www.renogy.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/renogy",
-          "mention_rate": 0.0417,
-          "mention_count": 4,
+          "mention_rate": 0.0469,
+          "mention_count": 6,
           "avg_position": null,
-          "position_n": 4,
+          "position_n": 6,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 651,
+          "total_citations": 869,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "budget": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "outdoor-use": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "appliance-backup": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "carrying-and-space": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 4,
+              "valid_answers": 16
             },
             "battery-and-cost": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "support-and-usability": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             }
           }
         }
@@ -634,6 +634,134 @@
               "citation_share": 0
             }
           ]
+        },
+        {
+          "week": "2026-12-14",
+          "collected_from": "2026-12-15",
+          "collected_to": "2026-12-15",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "ecoflow",
+              "mention_rate": 0.9688,
+              "avg_position": 1.52,
+              "position_n": 31,
+              "citation_share": 0.0794
+            },
+            {
+              "brand_id": "jackery",
+              "mention_rate": 0.9688,
+              "avg_position": 2.87,
+              "position_n": 31,
+              "citation_share": 0.0607
+            },
+            {
+              "brand_id": "bluetti",
+              "mention_rate": 1,
+              "avg_position": 2.78,
+              "position_n": 32,
+              "citation_share": 0.0888
+            },
+            {
+              "brand_id": "anker-solix",
+              "mention_rate": 1,
+              "avg_position": 3,
+              "position_n": 32,
+              "citation_share": 0.0421
+            },
+            {
+              "brand_id": "dji-power",
+              "mention_rate": 0.3438,
+              "avg_position": 6.27,
+              "position_n": 11,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pecron",
+              "mention_rate": 0.4688,
+              "avg_position": 5.93,
+              "position_n": 15,
+              "citation_share": 0.0093
+            },
+            {
+              "brand_id": "goal-zero",
+              "mention_rate": 0.6875,
+              "avg_position": 5.14,
+              "position_n": 22,
+              "citation_share": 0.0561
+            },
+            {
+              "brand_id": "renogy",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-21",
+          "collected_from": "2026-12-22",
+          "collected_to": "2026-12-22",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "ecoflow",
+              "mention_rate": 1,
+              "avg_position": 1.81,
+              "position_n": 32,
+              "citation_share": 0.0762
+            },
+            {
+              "brand_id": "jackery",
+              "mention_rate": 1,
+              "avg_position": 2.84,
+              "position_n": 32,
+              "citation_share": 0.0476
+            },
+            {
+              "brand_id": "bluetti",
+              "mention_rate": 1,
+              "avg_position": 2.84,
+              "position_n": 32,
+              "citation_share": 0.0762
+            },
+            {
+              "brand_id": "anker-solix",
+              "mention_rate": 1,
+              "avg_position": 2.75,
+              "position_n": 32,
+              "citation_share": 0.0286
+            },
+            {
+              "brand_id": "dji-power",
+              "mention_rate": 0.2812,
+              "avg_position": null,
+              "position_n": 9,
+              "citation_share": 0.0048
+            },
+            {
+              "brand_id": "pecron",
+              "mention_rate": 0.4688,
+              "avg_position": 5.67,
+              "position_n": 15,
+              "citation_share": 0.019
+            },
+            {
+              "brand_id": "goal-zero",
+              "mention_rate": 0.625,
+              "avg_position": 5.3,
+              "position_n": 20,
+              "citation_share": 0.0286
+            },
+            {
+              "brand_id": "renogy",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            }
+          ]
         }
       ]
     },
@@ -642,56 +770,56 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 3,
-        "first_week": "2026-11-23",
-        "last_week": "2026-12-07"
+        "weeks_used": 4,
+        "first_week": "2026-11-30",
+        "last_week": "2026-12-21"
       },
-      "valid_answers": 96,
+      "valid_answers": 128,
       "brands": [
         {
           "brand_id": "ecoflow",
           "name": "EcoFlow",
           "homepage": "https://www.ecoflow.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/ecoflow",
-          "mention_rate": 0.9792,
-          "mention_count": 94,
-          "avg_position": 2,
-          "position_n": 94,
-          "citation_share": 0.0354,
-          "owned_citations": 12,
-          "total_citations": 339,
+          "mention_rate": 0.9922,
+          "mention_count": 127,
+          "avg_position": 2.12,
+          "position_n": 127,
+          "citation_share": 0.0245,
+          "owned_citations": 15,
+          "total_citations": 611,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             }
           }
         },
@@ -701,44 +829,44 @@
           "homepage": "https://www.jackery.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/jackery",
           "mention_rate": 1,
-          "mention_count": 96,
-          "avg_position": 3.36,
-          "position_n": 96,
-          "citation_share": 0.0088,
-          "owned_citations": 3,
-          "total_citations": 339,
+          "mention_count": 128,
+          "avg_position": 3.41,
+          "position_n": 128,
+          "citation_share": 0.0082,
+          "owned_citations": 5,
+          "total_citations": 611,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             }
           }
         },
@@ -748,44 +876,44 @@
           "homepage": "https://www.bluettipower.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/bluetti",
           "mention_rate": 1,
-          "mention_count": 96,
-          "avg_position": 3.17,
-          "position_n": 96,
-          "citation_share": 0.0265,
-          "owned_citations": 9,
-          "total_citations": 339,
+          "mention_count": 128,
+          "avg_position": 3.26,
+          "position_n": 128,
+          "citation_share": 0.0196,
+          "owned_citations": 12,
+          "total_citations": 611,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             }
           }
         },
@@ -795,44 +923,44 @@
           "homepage": "https://www.ankersolix.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/anker-solix",
           "mention_rate": 1,
-          "mention_count": 96,
-          "avg_position": 2.71,
-          "position_n": 96,
-          "citation_share": 0.0206,
-          "owned_citations": 7,
-          "total_citations": 339,
+          "mention_count": 128,
+          "avg_position": 2.57,
+          "position_n": 128,
+          "citation_share": 0.0229,
+          "owned_citations": 14,
+          "total_citations": 611,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             }
           }
         },
@@ -841,45 +969,45 @@
           "name": "DJI Power",
           "homepage": "https://www.dji.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/dji-power",
-          "mention_rate": 0.2292,
-          "mention_count": 22,
-          "avg_position": 5.09,
-          "position_n": 22,
-          "citation_share": 0.0029,
-          "owned_citations": 1,
-          "total_citations": 339,
+          "mention_rate": 0.2969,
+          "mention_count": 38,
+          "avg_position": 5.16,
+          "position_n": 38,
+          "citation_share": 0.0033,
+          "owned_citations": 2,
+          "total_citations": 611,
           "by_topic": {
             "category-choice": {
-              "mention_count": 1,
-              "valid_answers": 12
+              "mention_count": 3,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 1,
-              "valid_answers": 12
+              "mention_count": 3,
+              "valid_answers": 16
             },
             "appliance-backup": {
               "mention_count": 2,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 3,
-              "valid_answers": 12
+              "mention_count": 6,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 5,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 3,
+              "valid_answers": 16
             }
           }
         },
@@ -888,45 +1016,45 @@
           "name": "PECRON",
           "homepage": "https://www.pecron.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/pecron",
-          "mention_rate": 0.4271,
-          "mention_count": 41,
-          "avg_position": 5.56,
-          "position_n": 41,
+          "mention_rate": 0.3984,
+          "mention_count": 51,
+          "avg_position": 5.82,
+          "position_n": 51,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 339,
+          "total_citations": 611,
           "by_topic": {
             "category-choice": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "budget": {
               "mention_count": 8,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "outdoor-use": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 9,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 1,
-              "valid_answers": 12
+              "mention_count": 2,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 5,
-              "valid_answers": 12
+              "mention_count": 7,
+              "valid_answers": 16
             }
           }
         },
@@ -936,44 +1064,44 @@
           "homepage": "https://www.goalzero.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/goal-zero",
           "mention_rate": 0.4688,
-          "mention_count": 45,
-          "avg_position": 5.31,
-          "position_n": 45,
-          "citation_share": 0.0088,
-          "owned_citations": 3,
-          "total_citations": 339,
+          "mention_count": 60,
+          "avg_position": 5.15,
+          "position_n": 60,
+          "citation_share": 0.0164,
+          "owned_citations": 10,
+          "total_citations": 611,
           "by_topic": {
             "category-choice": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             },
             "budget": {
               "mention_count": 3,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 3,
-              "valid_answers": 12
+              "mention_count": 2,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 4,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 8,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 9,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             }
           }
         },
@@ -982,45 +1110,45 @@
           "name": "Renogy",
           "homepage": "https://www.renogy.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/renogy",
-          "mention_rate": 0.0521,
-          "mention_count": 5,
+          "mention_rate": 0.0469,
+          "mention_count": 6,
           "avg_position": null,
-          "position_n": 5,
+          "position_n": 6,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 339,
+          "total_citations": 611,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "budget": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "outdoor-use": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "appliance-backup": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "carrying-and-space": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 3,
-              "valid_answers": 12
+              "mention_count": 4,
+              "valid_answers": 16
             },
             "battery-and-cost": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "support-and-usability": {
               "mention_count": 1,
-              "valid_answers": 12
+              "valid_answers": 16
             }
           }
         }
@@ -1217,6 +1345,134 @@
               "citation_share": 0
             }
           ]
+        },
+        {
+          "week": "2026-12-14",
+          "collected_from": "2026-12-15",
+          "collected_to": "2026-12-15",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "ecoflow",
+              "mention_rate": 1,
+              "avg_position": 1.91,
+              "position_n": 32,
+              "citation_share": 0.0062
+            },
+            {
+              "brand_id": "jackery",
+              "mention_rate": 1,
+              "avg_position": 3.25,
+              "position_n": 32,
+              "citation_share": 0.0123
+            },
+            {
+              "brand_id": "bluetti",
+              "mention_rate": 1,
+              "avg_position": 3.41,
+              "position_n": 32,
+              "citation_share": 0.0185
+            },
+            {
+              "brand_id": "anker-solix",
+              "mention_rate": 1,
+              "avg_position": 2.5,
+              "position_n": 32,
+              "citation_share": 0.0247
+            },
+            {
+              "brand_id": "dji-power",
+              "mention_rate": 0.4062,
+              "avg_position": 5.23,
+              "position_n": 13,
+              "citation_share": 0.0062
+            },
+            {
+              "brand_id": "pecron",
+              "mention_rate": 0.3438,
+              "avg_position": 6.27,
+              "position_n": 11,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "goal-zero",
+              "mention_rate": 0.5,
+              "avg_position": 5.06,
+              "position_n": 16,
+              "citation_share": 0.0247
+            },
+            {
+              "brand_id": "renogy",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-21",
+          "collected_from": "2026-12-22",
+          "collected_to": "2026-12-22",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "ecoflow",
+              "mention_rate": 1,
+              "avg_position": 2.22,
+              "position_n": 32,
+              "citation_share": 0.0171
+            },
+            {
+              "brand_id": "jackery",
+              "mention_rate": 1,
+              "avg_position": 3.56,
+              "position_n": 32,
+              "citation_share": 0.0114
+            },
+            {
+              "brand_id": "bluetti",
+              "mention_rate": 1,
+              "avg_position": 3.22,
+              "position_n": 32,
+              "citation_share": 0.0114
+            },
+            {
+              "brand_id": "anker-solix",
+              "mention_rate": 1,
+              "avg_position": 2.53,
+              "position_n": 32,
+              "citation_share": 0.04
+            },
+            {
+              "brand_id": "dji-power",
+              "mention_rate": 0.2812,
+              "avg_position": null,
+              "position_n": 9,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pecron",
+              "mention_rate": 0.4688,
+              "avg_position": 5.8,
+              "position_n": 15,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "goal-zero",
+              "mention_rate": 0.4062,
+              "avg_position": 5.08,
+              "position_n": 13,
+              "citation_share": 0.0171
+            },
+            {
+              "brand_id": "renogy",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            }
+          ]
         }
       ]
     },
@@ -1225,56 +1481,56 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 3,
-        "first_week": "2026-11-23",
-        "last_week": "2026-12-07"
+        "weeks_used": 4,
+        "first_week": "2026-11-30",
+        "last_week": "2026-12-21"
       },
-      "valid_answers": 96,
+      "valid_answers": 128,
       "brands": [
         {
           "brand_id": "ecoflow",
           "name": "EcoFlow",
           "homepage": "https://www.ecoflow.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/ecoflow",
-          "mention_rate": 0.9688,
-          "mention_count": 93,
-          "avg_position": 2.38,
-          "position_n": 93,
-          "citation_share": 0.1106,
-          "owned_citations": 24,
-          "total_citations": 217,
+          "mention_rate": 0.9766,
+          "mention_count": 125,
+          "avg_position": 2.25,
+          "position_n": 125,
+          "citation_share": 0.1,
+          "owned_citations": 32,
+          "total_citations": 320,
           "by_topic": {
             "category-choice": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             }
           }
         },
@@ -1283,45 +1539,45 @@
           "name": "Jackery",
           "homepage": "https://www.jackery.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/jackery",
-          "mention_rate": 0.9167,
-          "mention_count": 88,
-          "avg_position": 3.32,
-          "position_n": 88,
-          "citation_share": 0.0369,
-          "owned_citations": 8,
-          "total_citations": 217,
+          "mention_rate": 0.9375,
+          "mention_count": 120,
+          "avg_position": 2.89,
+          "position_n": 120,
+          "citation_share": 0.0375,
+          "owned_citations": 12,
+          "total_citations": 320,
           "by_topic": {
             "category-choice": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             }
           }
         },
@@ -1330,45 +1586,45 @@
           "name": "BLUETTI",
           "homepage": "https://www.bluettipower.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/bluetti",
-          "mention_rate": 0.7604,
-          "mention_count": 73,
-          "avg_position": 3.79,
-          "position_n": 73,
-          "citation_share": 0.0415,
-          "owned_citations": 9,
-          "total_citations": 217,
+          "mention_rate": 0.8359,
+          "mention_count": 107,
+          "avg_position": 3.5,
+          "position_n": 107,
+          "citation_share": 0.0531,
+          "owned_citations": 17,
+          "total_citations": 320,
           "by_topic": {
             "category-choice": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 12,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 11,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 8,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 6,
-              "valid_answers": 12
+              "mention_count": 10,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 14,
+              "valid_answers": 16
             }
           }
         },
@@ -1377,45 +1633,45 @@
           "name": "Anker SOLIX",
           "homepage": "https://www.ankersolix.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/anker-solix",
-          "mention_rate": 0.9792,
-          "mention_count": 94,
-          "avg_position": 3.03,
-          "position_n": 94,
-          "citation_share": 0.0092,
-          "owned_citations": 2,
-          "total_citations": 217,
+          "mention_rate": 0.9375,
+          "mention_count": 120,
+          "avg_position": 2.88,
+          "position_n": 120,
+          "citation_share": 0.0187,
+          "owned_citations": 6,
+          "total_citations": 320,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 15,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 12,
-              "valid_answers": 12
+              "mention_count": 16,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 10,
-              "valid_answers": 12
+              "mention_count": 13,
+              "valid_answers": 16
             }
           }
         },
@@ -1424,45 +1680,45 @@
           "name": "DJI Power",
           "homepage": "https://www.dji.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/dji-power",
-          "mention_rate": 0.0312,
-          "mention_count": 3,
+          "mention_rate": 0.0625,
+          "mention_count": 8,
           "avg_position": null,
-          "position_n": 3,
-          "citation_share": 0.0046,
-          "owned_citations": 1,
-          "total_citations": 217,
+          "position_n": 8,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 320,
           "by_topic": {
             "category-choice": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             },
             "outdoor-use": {
               "mention_count": 3,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "appliance-backup": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "carrying-and-space": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             }
           }
         },
@@ -1471,45 +1727,45 @@
           "name": "PECRON",
           "homepage": "https://www.pecron.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/pecron",
-          "mention_rate": 0.0417,
-          "mention_count": 4,
-          "avg_position": null,
-          "position_n": 4,
+          "mention_rate": 0.0781,
+          "mention_count": 10,
+          "avg_position": 4.8,
+          "position_n": 10,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 217,
+          "total_citations": 320,
           "by_topic": {
             "category-choice": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 2,
+              "valid_answers": 16
             },
             "outdoor-use": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "appliance-backup": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "carrying-and-space": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 0,
-              "valid_answers": 12
+              "mention_count": 1,
+              "valid_answers": 16
             },
             "battery-and-cost": {
-              "mention_count": 1,
-              "valid_answers": 12
+              "mention_count": 3,
+              "valid_answers": 16
             },
             "support-and-usability": {
               "mention_count": 3,
-              "valid_answers": 12
+              "valid_answers": 16
             }
           }
         },
@@ -1518,45 +1774,45 @@
           "name": "Goal Zero",
           "homepage": "https://www.goalzero.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/goal-zero",
-          "mention_rate": 0.3021,
-          "mention_count": 29,
-          "avg_position": 4.69,
-          "position_n": 29,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 217,
+          "mention_rate": 0.3359,
+          "mention_count": 43,
+          "avg_position": 4.93,
+          "position_n": 43,
+          "citation_share": 0.0031,
+          "owned_citations": 1,
+          "total_citations": 320,
           "by_topic": {
             "category-choice": {
-              "mention_count": 7,
-              "valid_answers": 12
+              "mention_count": 11,
+              "valid_answers": 16
             },
             "budget": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 5,
+              "valid_answers": 16
             },
             "outdoor-use": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 6,
+              "valid_answers": 16
             },
             "appliance-backup": {
-              "mention_count": 2,
-              "valid_answers": 12
+              "mention_count": 5,
+              "valid_answers": 16
             },
             "carrying-and-space": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 5,
+              "valid_answers": 16
             },
             "charging": {
-              "mention_count": 4,
-              "valid_answers": 12
+              "mention_count": 6,
+              "valid_answers": 16
             },
             "battery-and-cost": {
               "mention_count": 3,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "support-and-usability": {
-              "mention_count": 3,
-              "valid_answers": 12
+              "mention_count": 2,
+              "valid_answers": 16
             }
           }
         },
@@ -1565,45 +1821,45 @@
           "name": "Renogy",
           "homepage": "https://www.renogy.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c02/renogy",
-          "mention_rate": 0.0208,
+          "mention_rate": 0.0156,
           "mention_count": 2,
           "avg_position": null,
           "position_n": 2,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 217,
+          "total_citations": 320,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "budget": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "outdoor-use": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "appliance-backup": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "carrying-and-space": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "charging": {
               "mention_count": 2,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "battery-and-cost": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             },
             "support-and-usability": {
               "mention_count": 0,
-              "valid_answers": 12
+              "valid_answers": 16
             }
           }
         }
@@ -1797,6 +2053,134 @@
               "mention_rate": 0,
               "avg_position": null,
               "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-14",
+          "collected_from": "2026-12-15",
+          "collected_to": "2026-12-15",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "ecoflow",
+              "mention_rate": 1,
+              "avg_position": 2.12,
+              "position_n": 32,
+              "citation_share": 0.0778
+            },
+            {
+              "brand_id": "jackery",
+              "mention_rate": 0.9688,
+              "avg_position": 2.42,
+              "position_n": 31,
+              "citation_share": 0.0444
+            },
+            {
+              "brand_id": "bluetti",
+              "mention_rate": 0.9062,
+              "avg_position": 3.34,
+              "position_n": 29,
+              "citation_share": 0.0778
+            },
+            {
+              "brand_id": "anker-solix",
+              "mention_rate": 0.875,
+              "avg_position": 3.04,
+              "position_n": 28,
+              "citation_share": 0.0444
+            },
+            {
+              "brand_id": "dji-power",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pecron",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "goal-zero",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0.0111
+            },
+            {
+              "brand_id": "renogy",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-21",
+          "collected_from": "2026-12-22",
+          "collected_to": "2026-12-22",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "ecoflow",
+              "mention_rate": 1,
+              "avg_position": 2.19,
+              "position_n": 32,
+              "citation_share": 0.1034
+            },
+            {
+              "brand_id": "jackery",
+              "mention_rate": 0.9688,
+              "avg_position": 2.77,
+              "position_n": 31,
+              "citation_share": 0.0345
+            },
+            {
+              "brand_id": "bluetti",
+              "mention_rate": 0.9062,
+              "avg_position": 3.31,
+              "position_n": 29,
+              "citation_share": 0.046
+            },
+            {
+              "brand_id": "anker-solix",
+              "mention_rate": 0.9375,
+              "avg_position": 2.37,
+              "position_n": 30,
+              "citation_share": 0.0115
+            },
+            {
+              "brand_id": "dji-power",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "pecron",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "goal-zero",
+              "mention_rate": 0.4062,
+              "avg_position": 5.23,
+              "position_n": 13,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "renogy",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
               "citation_share": 0
             }
           ]
