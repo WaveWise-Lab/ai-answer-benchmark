@@ -4,6 +4,7 @@ One line per published batch. Corrections are listed here and published as a new
 
 | Batch | Published on the official site | Notes |
 | --- | --- | --- |
+| 20261230T030001Z | 2026-12-30 | Weekly update. |
 | 20261229T030001Z | 2026-12-30 | Weekly update. |
 | 20261222T030002Z | 2026-12-22 | Weekly update. |
 | 20261212T033240Z | 2026-12-12 | Weekly update. |

@@ -1,7 +1,7 @@
 {
   "schema": "wavewise.ai-answer-benchmark.open.v1",
-  "stamp": "20261229T030001Z",
-  "generated_at": "2026-12-25T15:09:32Z",
+  "stamp": "20261230T030001Z",
+  "generated_at": "2026-12-30T05:06:00Z",
   "question_set": "geo-saas2-us-en-purchase-v1.1",
   "question_set_sha256": "7b0ebd713e9fe6ac6e994ce403c9c1b7e6e0c6bfdfe312efb15f84e8d46abe19",
   "industry": {
@@ -59,11 +59,11 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 1,
+        "weeks_used": 2,
         "first_week": "2026-12-21",
-        "last_week": "2026-12-21"
+        "last_week": "2026-12-28"
       },
-      "valid_answers": 32,
+      "valid_answers": 64,
       "brands": [
         {
           "brand_id": "hubspot",
@@ -71,44 +71,44 @@
           "homepage": "https://www.hubspot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/hubspot",
           "mention_rate": 1,
-          "mention_count": 32,
-          "avg_position": 2.38,
-          "position_n": 32,
-          "citation_share": 0.1584,
-          "owned_citations": 73,
-          "total_citations": 461,
+          "mention_count": 64,
+          "avg_position": 2.34,
+          "position_n": 64,
+          "citation_share": 0.1644,
+          "owned_citations": 159,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             }
           }
         },
@@ -117,45 +117,45 @@
           "name": "Salesforce",
           "homepage": "https://www.salesforce.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/salesforce",
-          "mention_rate": 0.7812,
-          "mention_count": 25,
-          "avg_position": 4.8,
-          "position_n": 25,
-          "citation_share": 0.0911,
-          "owned_citations": 42,
-          "total_citations": 461,
+          "mention_rate": 0.7656,
+          "mention_count": 49,
+          "avg_position": 4.94,
+          "position_n": 49,
+          "citation_share": 0.0869,
+          "owned_citations": 84,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             }
           }
         },
@@ -164,45 +164,45 @@
           "name": "Pipedrive",
           "homepage": "https://www.pipedrive.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/pipedrive",
-          "mention_rate": 0.9062,
-          "mention_count": 29,
-          "avg_position": 3.1,
-          "position_n": 29,
-          "citation_share": 0.128,
-          "owned_citations": 59,
-          "total_citations": 461,
+          "mention_rate": 0.8906,
+          "mention_count": 57,
+          "avg_position": 3.04,
+          "position_n": 57,
+          "citation_share": 0.1324,
+          "owned_citations": 128,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             }
           }
         },
@@ -211,45 +211,45 @@
           "name": "Zoho CRM",
           "homepage": "https://www.zoho.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/zoho-crm",
-          "mention_rate": 0.9688,
-          "mention_count": 31,
-          "avg_position": 2.23,
-          "position_n": 31,
-          "citation_share": 0.1909,
-          "owned_citations": 88,
-          "total_citations": 461,
+          "mention_rate": 0.9844,
+          "mention_count": 63,
+          "avg_position": 2.35,
+          "position_n": 63,
+          "citation_share": 0.1975,
+          "owned_citations": 191,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             }
           }
         },
@@ -258,45 +258,45 @@
           "name": "Freshsales",
           "homepage": "https://www.freshworks.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/freshsales",
-          "mention_rate": 0.8438,
-          "mention_count": 27,
-          "avg_position": 3.85,
-          "position_n": 27,
-          "citation_share": 0.1085,
-          "owned_citations": 50,
-          "total_citations": 461,
+          "mention_rate": 0.8594,
+          "mention_count": 55,
+          "avg_position": 3.87,
+          "position_n": 55,
+          "citation_share": 0.1065,
+          "owned_citations": 103,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             }
           }
         },
@@ -306,44 +306,44 @@
           "homepage": "https://www.monday.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/monday-crm",
           "mention_rate": 0.375,
-          "mention_count": 12,
-          "avg_position": 5.42,
-          "position_n": 12,
-          "citation_share": 0.0434,
-          "owned_citations": 20,
-          "total_citations": 461,
+          "mention_count": 24,
+          "avg_position": 5.62,
+          "position_n": 24,
+          "citation_share": 0.0383,
+          "owned_citations": 37,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             }
           }
         },
@@ -353,44 +353,44 @@
           "homepage": "https://www.insightly.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/insightly",
           "mention_rate": 0.1875,
-          "mention_count": 6,
-          "avg_position": null,
-          "position_n": 6,
-          "citation_share": 0.013,
-          "owned_citations": 6,
-          "total_citations": 461,
+          "mention_count": 12,
+          "avg_position": 5.42,
+          "position_n": 12,
+          "citation_share": 0.0145,
+          "owned_citations": 14,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             }
           }
         },
@@ -399,45 +399,45 @@
           "name": "Keap",
           "homepage": "https://www.keap.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/keap",
-          "mention_rate": 0,
-          "mention_count": 0,
+          "mention_rate": 0.0156,
+          "mention_count": 1,
           "avg_position": null,
-          "position_n": 0,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 461,
+          "position_n": 1,
+          "citation_share": 0.0021,
+          "owned_citations": 2,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -447,44 +447,44 @@
           "homepage": "https://www.close.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/close-crm",
           "mention_rate": 0.1562,
-          "mention_count": 5,
-          "avg_position": null,
-          "position_n": 5,
-          "citation_share": 0.0304,
-          "owned_citations": 14,
-          "total_citations": 461,
+          "mention_count": 10,
+          "avg_position": 4.6,
+          "position_n": 10,
+          "citation_share": 0.0259,
+          "owned_citations": 25,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -493,45 +493,45 @@
           "name": "Copper",
           "homepage": "https://www.copper.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/copper-crm",
-          "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_rate": 0.0469,
+          "mention_count": 3,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0.0043,
-          "owned_citations": 2,
-          "total_citations": 461,
+          "position_n": 3,
+          "citation_share": 0.0041,
+          "owned_citations": 4,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -541,44 +541,44 @@
           "homepage": "https://www.nutshell.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/nutshell-crm",
           "mention_rate": 0.0625,
-          "mention_count": 2,
+          "mention_count": 4,
           "avg_position": null,
-          "position_n": 2,
-          "citation_share": 0.0087,
-          "owned_citations": 4,
-          "total_citations": 461,
+          "position_n": 4,
+          "citation_share": 0.0072,
+          "owned_citations": 7,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -588,44 +588,44 @@
           "homepage": "https://www.lessannoyingcrm.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/less-annoying-crm",
           "mention_rate": 0.125,
-          "mention_count": 4,
+          "mention_count": 8,
           "avg_position": null,
-          "position_n": 4,
-          "citation_share": 0.0152,
-          "owned_citations": 7,
-          "total_citations": 461,
+          "position_n": 8,
+          "citation_share": 0.0186,
+          "owned_citations": 18,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -634,45 +634,45 @@
           "name": "Capsule CRM",
           "homepage": "https://www.capsulecrm.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/capsule-crm",
-          "mention_rate": 0.125,
-          "mention_count": 4,
+          "mention_rate": 0.1406,
+          "mention_count": 9,
           "avg_position": null,
-          "position_n": 4,
-          "citation_share": 0.0087,
-          "owned_citations": 4,
-          "total_citations": 461,
+          "position_n": 9,
+          "citation_share": 0.0093,
+          "owned_citations": 9,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -681,45 +681,45 @@
           "name": "Attio",
           "homepage": "https://www.attio.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/attio",
-          "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_rate": 0.0625,
+          "mention_count": 4,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0.0022,
-          "owned_citations": 1,
-          "total_citations": 461,
+          "position_n": 4,
+          "citation_share": 0.0041,
+          "owned_citations": 4,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             }
           }
         },
@@ -728,45 +728,45 @@
           "name": "OnePageCRM",
           "homepage": "https://www.onepagecrm.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/onepagecrm",
-          "mention_rate": 0,
-          "mention_count": 0,
+          "mention_rate": 0.0156,
+          "mention_count": 1,
           "avg_position": null,
-          "position_n": 0,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 461,
+          "position_n": 1,
+          "citation_share": 0.001,
+          "owned_citations": 1,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -776,44 +776,44 @@
           "homepage": "https://www.salesflare.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/salesflare",
           "mention_rate": 0.0938,
-          "mention_count": 3,
+          "mention_count": 6,
           "avg_position": null,
-          "position_n": 3,
-          "citation_share": 0.0174,
-          "owned_citations": 8,
-          "total_citations": 461,
+          "position_n": 6,
+          "citation_share": 0.0114,
+          "owned_citations": 11,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -822,45 +822,45 @@
           "name": "Bigin by Zoho",
           "homepage": "https://www.bigin.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/bigin",
-          "mention_rate": 0.2812,
-          "mention_count": 9,
-          "avg_position": null,
-          "position_n": 9,
-          "citation_share": 0.0065,
-          "owned_citations": 3,
-          "total_citations": 461,
+          "mention_rate": 0.2656,
+          "mention_count": 17,
+          "avg_position": 4.29,
+          "position_n": 17,
+          "citation_share": 0.0083,
+          "owned_citations": 8,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -869,45 +869,45 @@
           "name": "Bitrix24",
           "homepage": "https://www.bitrix24.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/bitrix24",
-          "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_rate": 0.0469,
+          "mention_count": 3,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0.0022,
-          "owned_citations": 1,
-          "total_citations": 461,
+          "position_n": 3,
+          "citation_share": 0.0031,
+          "owned_citations": 3,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -917,44 +917,44 @@
           "homepage": "https://www.streak.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/streak-crm",
           "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_count": 2,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0.0043,
-          "owned_citations": 2,
-          "total_citations": 461,
+          "position_n": 2,
+          "citation_share": 0.0031,
+          "owned_citations": 3,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -969,39 +969,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 461,
+          "total_citations": 967,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         }
@@ -1154,6 +1154,154 @@
               "citation_share": 0
             }
           ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-30",
+          "collected_to": "2026-12-30",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "hubspot",
+              "mention_rate": 1,
+              "avg_position": 2.31,
+              "position_n": 32,
+              "citation_share": 0.17
+            },
+            {
+              "brand_id": "salesforce",
+              "mention_rate": 0.75,
+              "avg_position": 5.08,
+              "position_n": 24,
+              "citation_share": 0.083
+            },
+            {
+              "brand_id": "pipedrive",
+              "mention_rate": 0.875,
+              "avg_position": 2.96,
+              "position_n": 28,
+              "citation_share": 0.1364
+            },
+            {
+              "brand_id": "zoho-crm",
+              "mention_rate": 1,
+              "avg_position": 2.47,
+              "position_n": 32,
+              "citation_share": 0.2036
+            },
+            {
+              "brand_id": "freshsales",
+              "mention_rate": 0.875,
+              "avg_position": 3.89,
+              "position_n": 28,
+              "citation_share": 0.1047
+            },
+            {
+              "brand_id": "monday-crm",
+              "mention_rate": 0.375,
+              "avg_position": 5.83,
+              "position_n": 12,
+              "citation_share": 0.0336
+            },
+            {
+              "brand_id": "insightly",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0.0158
+            },
+            {
+              "brand_id": "keap",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.004
+            },
+            {
+              "brand_id": "close-crm",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0.0217
+            },
+            {
+              "brand_id": "copper-crm",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.004
+            },
+            {
+              "brand_id": "nutshell-crm",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0059
+            },
+            {
+              "brand_id": "less-annoying-crm",
+              "mention_rate": 0.125,
+              "avg_position": null,
+              "position_n": 4,
+              "citation_share": 0.0217
+            },
+            {
+              "brand_id": "capsule-crm",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0.0099
+            },
+            {
+              "brand_id": "attio",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.0059
+            },
+            {
+              "brand_id": "onepagecrm",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.002
+            },
+            {
+              "brand_id": "salesflare",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.0059
+            },
+            {
+              "brand_id": "bigin",
+              "mention_rate": 0.25,
+              "avg_position": null,
+              "position_n": 8,
+              "citation_share": 0.0099
+            },
+            {
+              "brand_id": "bitrix24",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.004
+            },
+            {
+              "brand_id": "streak-crm",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.002
+            },
+            {
+              "brand_id": "folk-crm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
         }
       ]
     },
@@ -1162,11 +1310,11 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 1,
+        "weeks_used": 2,
         "first_week": "2026-12-21",
-        "last_week": "2026-12-21"
+        "last_week": "2026-12-28"
       },
-      "valid_answers": 32,
+      "valid_answers": 64,
       "brands": [
         {
           "brand_id": "hubspot",
@@ -1174,44 +1322,44 @@
           "homepage": "https://www.hubspot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/hubspot",
           "mention_rate": 1,
-          "mention_count": 32,
-          "avg_position": 1.88,
-          "position_n": 32,
-          "citation_share": 0.0456,
-          "owned_citations": 13,
-          "total_citations": 285,
+          "mention_count": 64,
+          "avg_position": 1.94,
+          "position_n": 64,
+          "citation_share": 0.0408,
+          "owned_citations": 22,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             }
           }
         },
@@ -1221,44 +1369,44 @@
           "homepage": "https://www.salesforce.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/salesforce",
           "mention_rate": 0.3438,
-          "mention_count": 11,
-          "avg_position": 4.45,
-          "position_n": 11,
-          "citation_share": 0.014,
-          "owned_citations": 4,
-          "total_citations": 285,
+          "mention_count": 22,
+          "avg_position": 4.55,
+          "position_n": 22,
+          "citation_share": 0.0093,
+          "owned_citations": 5,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 2,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             }
           }
         },
@@ -1268,44 +1416,44 @@
           "homepage": "https://www.pipedrive.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/pipedrive",
           "mention_rate": 0.9375,
-          "mention_count": 30,
-          "avg_position": 2.07,
-          "position_n": 30,
-          "citation_share": 0.0211,
-          "owned_citations": 6,
-          "total_citations": 285,
+          "mention_count": 60,
+          "avg_position": 2.08,
+          "position_n": 60,
+          "citation_share": 0.0353,
+          "owned_citations": 19,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             }
           }
         },
@@ -1314,45 +1462,45 @@
           "name": "Zoho CRM",
           "homepage": "https://www.zoho.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/zoho-crm",
-          "mention_rate": 0.9062,
-          "mention_count": 29,
-          "avg_position": 2.76,
-          "position_n": 29,
-          "citation_share": 0.0105,
-          "owned_citations": 3,
-          "total_citations": 285,
+          "mention_rate": 0.9531,
+          "mention_count": 61,
+          "avg_position": 2.77,
+          "position_n": 61,
+          "citation_share": 0.0167,
+          "owned_citations": 9,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             }
           }
         },
@@ -1361,45 +1509,45 @@
           "name": "Freshsales",
           "homepage": "https://www.freshworks.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/freshsales",
-          "mention_rate": 0.5938,
-          "mention_count": 19,
-          "avg_position": 4.26,
-          "position_n": 19,
-          "citation_share": 0.0035,
+          "mention_rate": 0.6406,
+          "mention_count": 41,
+          "avg_position": 4.22,
+          "position_n": 41,
+          "citation_share": 0.0019,
           "owned_citations": 1,
-          "total_citations": 285,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             }
           }
         },
@@ -1408,45 +1556,45 @@
           "name": "monday CRM",
           "homepage": "https://www.monday.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/monday-crm",
-          "mention_rate": 0.3438,
-          "mention_count": 11,
-          "avg_position": 4.36,
-          "position_n": 11,
+          "mention_rate": 0.3594,
+          "mention_count": 23,
+          "avg_position": 4.52,
+          "position_n": 23,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 285,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             }
           }
         },
@@ -1455,45 +1603,45 @@
           "name": "Insightly",
           "homepage": "https://www.insightly.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/insightly",
-          "mention_rate": 0.0625,
-          "mention_count": 2,
+          "mention_rate": 0.0781,
+          "mention_count": 5,
           "avg_position": null,
-          "position_n": 2,
+          "position_n": 5,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 285,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             }
           }
         },
@@ -1502,45 +1650,45 @@
           "name": "Keap",
           "homepage": "https://www.keap.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/keap",
-          "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_rate": 0.0469,
+          "mention_count": 3,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0.0035,
+          "position_n": 3,
+          "citation_share": 0.0019,
           "owned_citations": 1,
-          "total_citations": 285,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             }
           }
         },
@@ -1549,45 +1697,45 @@
           "name": "Close",
           "homepage": "https://www.close.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/close-crm",
-          "mention_rate": 0,
-          "mention_count": 0,
+          "mention_rate": 0.0156,
+          "mention_count": 1,
           "avg_position": null,
-          "position_n": 0,
-          "citation_share": 0.0281,
-          "owned_citations": 8,
-          "total_citations": 285,
+          "position_n": 1,
+          "citation_share": 0.0241,
+          "owned_citations": 13,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -1600,41 +1748,41 @@
           "mention_count": 0,
           "avg_position": null,
           "position_n": 0,
-          "citation_share": 0.0386,
-          "owned_citations": 11,
-          "total_citations": 285,
+          "citation_share": 0.0241,
+          "owned_citations": 13,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -1643,45 +1791,45 @@
           "name": "Nutshell",
           "homepage": "https://www.nutshell.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/nutshell-crm",
-          "mention_rate": 0,
-          "mention_count": 0,
+          "mention_rate": 0.0156,
+          "mention_count": 1,
           "avg_position": null,
-          "position_n": 0,
-          "citation_share": 0.007,
-          "owned_citations": 2,
-          "total_citations": 285,
+          "position_n": 1,
+          "citation_share": 0.013,
+          "owned_citations": 7,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -1690,45 +1838,45 @@
           "name": "Less Annoying CRM",
           "homepage": "https://www.lessannoyingcrm.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/less-annoying-crm",
-          "mention_rate": 0.0938,
-          "mention_count": 3,
+          "mention_rate": 0.125,
+          "mention_count": 8,
           "avg_position": null,
-          "position_n": 3,
+          "position_n": 8,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 285,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             }
           }
         },
@@ -1738,44 +1886,44 @@
           "homepage": "https://www.capsulecrm.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/capsule-crm",
           "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_count": 2,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 285,
+          "position_n": 2,
+          "citation_share": 0.0037,
+          "owned_citations": 2,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -1785,44 +1933,44 @@
           "homepage": "https://www.attio.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/attio",
           "mention_rate": 0.125,
-          "mention_count": 4,
+          "mention_count": 8,
           "avg_position": null,
-          "position_n": 4,
+          "position_n": 8,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 285,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -1831,45 +1979,45 @@
           "name": "OnePageCRM",
           "homepage": "https://www.onepagecrm.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/onepagecrm",
-          "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_rate": 0.0469,
+          "mention_count": 3,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 285,
+          "position_n": 3,
+          "citation_share": 0.0037,
+          "owned_citations": 2,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -1878,45 +2026,45 @@
           "name": "Salesflare",
           "homepage": "https://www.salesflare.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/salesflare",
-          "mention_rate": 0.0938,
-          "mention_count": 3,
+          "mention_rate": 0.0781,
+          "mention_count": 5,
           "avg_position": null,
-          "position_n": 3,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 285,
+          "position_n": 5,
+          "citation_share": 0.0019,
+          "owned_citations": 1,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 2,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -1925,45 +2073,45 @@
           "name": "Bigin by Zoho",
           "homepage": "https://www.bigin.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/bigin",
-          "mention_rate": 0.1562,
-          "mention_count": 5,
+          "mention_rate": 0.1094,
+          "mention_count": 7,
           "avg_position": null,
-          "position_n": 5,
-          "citation_share": 0.007,
-          "owned_citations": 2,
-          "total_citations": 285,
+          "position_n": 7,
+          "citation_share": 0.0074,
+          "owned_citations": 4,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 2,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -1973,44 +2121,44 @@
           "homepage": "https://www.bitrix24.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/bitrix24",
           "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_count": 2,
           "avg_position": null,
-          "position_n": 1,
+          "position_n": 2,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 285,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2023,41 +2171,41 @@
           "mention_count": 0,
           "avg_position": null,
           "position_n": 0,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 285,
+          "citation_share": 0.0019,
+          "owned_citations": 1,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2072,39 +2220,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 285,
+          "total_citations": 539,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         }
@@ -2257,6 +2405,154 @@
               "citation_share": 0
             }
           ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-30",
+          "collected_to": "2026-12-30",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "hubspot",
+              "mention_rate": 1,
+              "avg_position": 2,
+              "position_n": 32,
+              "citation_share": 0.0354
+            },
+            {
+              "brand_id": "salesforce",
+              "mention_rate": 0.3438,
+              "avg_position": 4.64,
+              "position_n": 11,
+              "citation_share": 0.0039
+            },
+            {
+              "brand_id": "pipedrive",
+              "mention_rate": 0.9375,
+              "avg_position": 2.1,
+              "position_n": 30,
+              "citation_share": 0.0512
+            },
+            {
+              "brand_id": "zoho-crm",
+              "mention_rate": 1,
+              "avg_position": 2.78,
+              "position_n": 32,
+              "citation_share": 0.0236
+            },
+            {
+              "brand_id": "freshsales",
+              "mention_rate": 0.6875,
+              "avg_position": 4.18,
+              "position_n": 22,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "monday-crm",
+              "mention_rate": 0.375,
+              "avg_position": 4.67,
+              "position_n": 12,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "insightly",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "keap",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "close-crm",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0197
+            },
+            {
+              "brand_id": "copper-crm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0.0079
+            },
+            {
+              "brand_id": "nutshell-crm",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0197
+            },
+            {
+              "brand_id": "less-annoying-crm",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "capsule-crm",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0079
+            },
+            {
+              "brand_id": "attio",
+              "mention_rate": 0.125,
+              "avg_position": null,
+              "position_n": 4,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "onepagecrm",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0079
+            },
+            {
+              "brand_id": "salesflare",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0039
+            },
+            {
+              "brand_id": "bigin",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0079
+            },
+            {
+              "brand_id": "bitrix24",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "streak-crm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0.0039
+            },
+            {
+              "brand_id": "folk-crm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
         }
       ]
     },
@@ -2265,56 +2561,56 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 1,
+        "weeks_used": 2,
         "first_week": "2026-12-21",
-        "last_week": "2026-12-21"
+        "last_week": "2026-12-28"
       },
-      "valid_answers": 32,
+      "valid_answers": 64,
       "brands": [
         {
           "brand_id": "hubspot",
           "name": "HubSpot CRM",
           "homepage": "https://www.hubspot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/hubspot",
-          "mention_rate": 0.9688,
-          "mention_count": 31,
-          "avg_position": 1.52,
-          "position_n": 31,
-          "citation_share": 0.2809,
-          "owned_citations": 25,
-          "total_citations": 89,
+          "mention_rate": 0.9844,
+          "mention_count": 63,
+          "avg_position": 1.46,
+          "position_n": 63,
+          "citation_share": 0.2963,
+          "owned_citations": 56,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             }
           }
         },
@@ -2323,45 +2619,45 @@
           "name": "Salesforce",
           "homepage": "https://www.salesforce.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/salesforce",
-          "mention_rate": 0.4688,
-          "mention_count": 15,
-          "avg_position": 3.93,
-          "position_n": 15,
-          "citation_share": 0.0562,
-          "owned_citations": 5,
-          "total_citations": 89,
+          "mention_rate": 0.3906,
+          "mention_count": 25,
+          "avg_position": 3.68,
+          "position_n": 25,
+          "citation_share": 0.0476,
+          "owned_citations": 9,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 3,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             }
           }
         },
@@ -2370,45 +2666,45 @@
           "name": "Pipedrive",
           "homepage": "https://www.pipedrive.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/pipedrive",
-          "mention_rate": 0.7812,
-          "mention_count": 25,
-          "avg_position": 2.04,
-          "position_n": 25,
-          "citation_share": 0.1461,
-          "owned_citations": 13,
-          "total_citations": 89,
+          "mention_rate": 0.8594,
+          "mention_count": 55,
+          "avg_position": 2.13,
+          "position_n": 55,
+          "citation_share": 0.1481,
+          "owned_citations": 28,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 6,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             }
           }
         },
@@ -2417,45 +2713,45 @@
           "name": "Zoho CRM",
           "homepage": "https://www.zoho.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/zoho-crm",
-          "mention_rate": 0.8125,
-          "mention_count": 26,
-          "avg_position": 2.77,
-          "position_n": 26,
-          "citation_share": 0.1236,
-          "owned_citations": 11,
-          "total_citations": 89,
+          "mention_rate": 0.8438,
+          "mention_count": 54,
+          "avg_position": 2.87,
+          "position_n": 54,
+          "citation_share": 0.1111,
+          "owned_citations": 21,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 7,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 4,
-              "valid_answers": 4
+              "mention_count": 8,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 3,
-              "valid_answers": 4
+              "mention_count": 5,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             }
           }
         },
@@ -2464,45 +2760,45 @@
           "name": "Freshsales",
           "homepage": "https://www.freshworks.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/freshsales",
-          "mention_rate": 0.25,
-          "mention_count": 8,
-          "avg_position": null,
-          "position_n": 8,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 89,
+          "mention_rate": 0.2344,
+          "mention_count": 15,
+          "avg_position": 4.13,
+          "position_n": 15,
+          "citation_share": 0.0106,
+          "owned_citations": 2,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "integrations": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 4,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             }
           }
         },
@@ -2511,45 +2807,45 @@
           "name": "monday CRM",
           "homepage": "https://www.monday.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/monday-crm",
-          "mention_rate": 0.1875,
-          "mention_count": 6,
-          "avg_position": null,
-          "position_n": 6,
+          "mention_rate": 0.2031,
+          "mention_count": 13,
+          "avg_position": 3.31,
+          "position_n": 13,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 2,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 2,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2559,44 +2855,44 @@
           "homepage": "https://www.insightly.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/insightly",
           "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_count": 2,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 89,
+          "position_n": 2,
+          "citation_share": 0.0053,
+          "owned_citations": 1,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             }
           }
         },
@@ -2605,45 +2901,45 @@
           "name": "Keap",
           "homepage": "https://www.keap.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/keap",
-          "mention_rate": 0,
-          "mention_count": 0,
+          "mention_rate": 0.0156,
+          "mention_count": 1,
           "avg_position": null,
-          "position_n": 0,
+          "position_n": 1,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2652,45 +2948,45 @@
           "name": "Close",
           "homepage": "https://www.close.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/close-crm",
-          "mention_rate": 0.125,
-          "mention_count": 4,
+          "mention_rate": 0.1094,
+          "mention_count": 7,
           "avg_position": null,
-          "position_n": 4,
-          "citation_share": 0.0449,
-          "owned_citations": 4,
-          "total_citations": 89,
+          "position_n": 7,
+          "citation_share": 0.037,
+          "owned_citations": 7,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
-              "mention_count": 1,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             }
           }
         },
@@ -2703,41 +2999,41 @@
           "mention_count": 0,
           "avg_position": null,
           "position_n": 0,
-          "citation_share": 0.0112,
+          "citation_share": 0.0053,
           "owned_citations": 1,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2752,39 +3048,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2793,45 +3089,45 @@
           "name": "Less Annoying CRM",
           "homepage": "https://www.lessannoyingcrm.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/less-annoying-crm",
-          "mention_rate": 0.0938,
-          "mention_count": 3,
+          "mention_rate": 0.0781,
+          "mention_count": 5,
           "avg_position": null,
-          "position_n": 3,
+          "position_n": 5,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 2,
-              "valid_answers": 4
+              "mention_count": 3,
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2846,39 +3142,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2888,44 +3184,44 @@
           "homepage": "https://www.attio.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/attio",
           "mention_rate": 0.0312,
-          "mention_count": 1,
+          "mention_count": 2,
           "avg_position": null,
-          "position_n": 1,
+          "position_n": 2,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2940,39 +3236,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -2987,39 +3283,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -3028,45 +3324,45 @@
           "name": "Bigin by Zoho",
           "homepage": "https://www.bigin.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/bigin",
-          "mention_rate": 0.0938,
-          "mention_count": 3,
+          "mention_rate": 0.1094,
+          "mention_count": 7,
           "avg_position": null,
-          "position_n": 3,
+          "position_n": 7,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 2,
+              "valid_answers": 8
             },
             "sales-process": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 2,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
-              "mention_count": 0,
-              "valid_answers": 4
+              "mention_count": 1,
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -3075,45 +3371,45 @@
           "name": "Bitrix24",
           "homepage": "https://www.bitrix24.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s03/bitrix24",
-          "mention_rate": 0.0312,
+          "mention_rate": 0.0156,
           "mention_count": 1,
           "avg_position": null,
           "position_n": 1,
-          "citation_share": 0.0112,
+          "citation_share": 0.0053,
           "owned_citations": 1,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 1,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -3128,39 +3424,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         },
@@ -3175,39 +3471,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 89,
+          "total_citations": 189,
           "by_topic": {
             "buyer-profile": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "sales-process": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "setup-and-adoption": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "integrations": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "automation-and-ai": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "reporting-and-forecasting": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "pricing-and-plans": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             },
             "security-support-and-migration": {
               "mention_count": 0,
-              "valid_answers": 4
+              "valid_answers": 8
             }
           }
         }
@@ -3344,6 +3640,154 @@
               "avg_position": null,
               "position_n": 1,
               "citation_share": 0.0112
+            },
+            {
+              "brand_id": "streak-crm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "folk-crm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-30",
+          "collected_to": "2026-12-30",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "hubspot",
+              "mention_rate": 1,
+              "avg_position": 1.41,
+              "position_n": 32,
+              "citation_share": 0.31
+            },
+            {
+              "brand_id": "salesforce",
+              "mention_rate": 0.3125,
+              "avg_position": 3.3,
+              "position_n": 10,
+              "citation_share": 0.04
+            },
+            {
+              "brand_id": "pipedrive",
+              "mention_rate": 0.9375,
+              "avg_position": 2.2,
+              "position_n": 30,
+              "citation_share": 0.15
+            },
+            {
+              "brand_id": "zoho-crm",
+              "mention_rate": 0.875,
+              "avg_position": 2.96,
+              "position_n": 28,
+              "citation_share": 0.1
+            },
+            {
+              "brand_id": "freshsales",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0.02
+            },
+            {
+              "brand_id": "monday-crm",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "insightly",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.01
+            },
+            {
+              "brand_id": "keap",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "close-crm",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.03
+            },
+            {
+              "brand_id": "copper-crm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "nutshell-crm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "less-annoying-crm",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "capsule-crm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "attio",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "onepagecrm",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "salesflare",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "bigin",
+              "mention_rate": 0.125,
+              "avg_position": null,
+              "position_n": 4,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "bitrix24",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
             },
             {
               "brand_id": "streak-crm",
