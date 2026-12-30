@@ -1,7 +1,7 @@
 {
   "schema": "wavewise.ai-answer-benchmark.open.v1",
-  "stamp": "20261222T030002Z",
-  "generated_at": "2026-12-22T08:37:41Z",
+  "stamp": "20261229T030001Z",
+  "generated_at": "2026-12-29T14:47:44Z",
   "question_set": "geo12-us-en-purchase-v1.0",
   "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
   "industry": {
@@ -60,8 +60,8 @@
       "window": {
         "weeks_requested": 4,
         "weeks_used": 4,
-        "first_week": "2026-11-30",
-        "last_week": "2026-12-21"
+        "first_week": "2026-12-07",
+        "last_week": "2026-12-28"
       },
       "valid_answers": 128,
       "brands": [
@@ -72,11 +72,11 @@
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/roborock",
           "mention_rate": 1,
           "mention_count": 128,
-          "avg_position": 1.52,
+          "avg_position": 1.55,
           "position_n": 128,
-          "citation_share": 0.0467,
+          "citation_share": 0.0442,
           "owned_citations": 35,
-          "total_citations": 750,
+          "total_citations": 791,
           "by_topic": {
             "category-choice": {
               "mention_count": 16,
@@ -117,13 +117,13 @@
           "name": "Dreame",
           "homepage": "https://www.dreametech.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/dreame",
-          "mention_rate": 0.9375,
-          "mention_count": 120,
-          "avg_position": 2.93,
-          "position_n": 120,
-          "citation_share": 0.0427,
-          "owned_citations": 32,
-          "total_citations": 750,
+          "mention_rate": 0.9219,
+          "mention_count": 118,
+          "avg_position": 2.94,
+          "position_n": 118,
+          "citation_share": 0.0442,
+          "owned_citations": 35,
+          "total_citations": 791,
           "by_topic": {
             "category-choice": {
               "mention_count": 16,
@@ -150,11 +150,11 @@
               "valid_answers": 16
             },
             "navigation-and-controls": {
-              "mention_count": 12,
+              "mention_count": 11,
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 14,
+              "mention_count": 13,
               "valid_answers": 16
             }
           }
@@ -164,20 +164,20 @@
           "name": "ECOVACS",
           "homepage": "https://www.ecovacs.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/ecovacs",
-          "mention_rate": 0.8203,
-          "mention_count": 105,
+          "mention_rate": 0.8047,
+          "mention_count": 103,
           "avg_position": 4.64,
-          "position_n": 105,
-          "citation_share": 0.0253,
-          "owned_citations": 19,
-          "total_citations": 750,
+          "position_n": 103,
+          "citation_share": 0.0265,
+          "owned_citations": 21,
+          "total_citations": 791,
           "by_topic": {
             "category-choice": {
               "mention_count": 15,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 15,
+              "mention_count": 14,
               "valid_answers": 16
             },
             "home-layout": {
@@ -185,7 +185,7 @@
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 14,
+              "mention_count": 15,
               "valid_answers": 16
             },
             "mopping": {
@@ -193,7 +193,7 @@
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 14,
+              "mention_count": 12,
               "valid_answers": 16
             },
             "navigation-and-controls": {
@@ -211,13 +211,13 @@
           "name": "eufy",
           "homepage": "https://www.eufy.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/eufy",
-          "mention_rate": 0.9688,
-          "mention_count": 124,
-          "avg_position": 3.3,
-          "position_n": 124,
-          "citation_share": 0.0293,
-          "owned_citations": 22,
-          "total_citations": 750,
+          "mention_rate": 0.9609,
+          "mention_count": 123,
+          "avg_position": 3.33,
+          "position_n": 123,
+          "citation_share": 0.0379,
+          "owned_citations": 30,
+          "total_citations": 791,
           "by_topic": {
             "category-choice": {
               "mention_count": 16,
@@ -236,7 +236,7 @@
               "valid_answers": 16
             },
             "mopping": {
-              "mention_count": 14,
+              "mention_count": 13,
               "valid_answers": 16
             },
             "maintenance": {
@@ -258,20 +258,20 @@
           "name": "Narwal",
           "homepage": "https://www.narwal.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/narwal",
-          "mention_rate": 0.4766,
-          "mention_count": 61,
-          "avg_position": 5.13,
-          "position_n": 61,
-          "citation_share": 0.012,
-          "owned_citations": 9,
-          "total_citations": 750,
+          "mention_rate": 0.4375,
+          "mention_count": 56,
+          "avg_position": 5.18,
+          "position_n": 56,
+          "citation_share": 0.0088,
+          "owned_citations": 7,
+          "total_citations": 791,
           "by_topic": {
             "category-choice": {
               "mention_count": 7,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 9,
+              "mention_count": 8,
               "valid_answers": 16
             },
             "home-layout": {
@@ -283,19 +283,19 @@
               "valid_answers": 16
             },
             "mopping": {
-              "mention_count": 16,
+              "mention_count": 15,
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 7,
+              "mention_count": 6,
               "valid_answers": 16
             },
             "navigation-and-controls": {
-              "mention_count": 5,
+              "mention_count": 6,
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 7,
+              "mention_count": 4,
               "valid_answers": 16
             }
           }
@@ -311,7 +311,7 @@
           "position_n": 1,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 750,
+          "total_citations": 791,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
@@ -352,20 +352,20 @@
           "name": "Shark",
           "homepage": "https://www.sharkninja.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/shark",
-          "mention_rate": 0.6562,
-          "mention_count": 84,
-          "avg_position": 4.94,
-          "position_n": 84,
-          "citation_share": 0.008,
-          "owned_citations": 6,
-          "total_citations": 750,
+          "mention_rate": 0.6484,
+          "mention_count": 83,
+          "avg_position": 4.77,
+          "position_n": 83,
+          "citation_share": 0.0126,
+          "owned_citations": 10,
+          "total_citations": 791,
           "by_topic": {
             "category-choice": {
               "mention_count": 15,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 11,
+              "mention_count": 10,
               "valid_answers": 16
             },
             "home-layout": {
@@ -381,7 +381,7 @@
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 14,
+              "mention_count": 15,
               "valid_answers": 16
             },
             "navigation-and-controls": {
@@ -389,7 +389,7 @@
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 8,
+              "mention_count": 7,
               "valid_answers": 16
             }
           }
@@ -401,11 +401,11 @@
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/irobot",
           "mention_rate": 0.9219,
           "mention_count": 118,
-          "avg_position": 4.28,
+          "avg_position": 4.12,
           "position_n": 118,
-          "citation_share": 0.0307,
-          "owned_citations": 23,
-          "total_citations": 750,
+          "citation_share": 0.0354,
+          "owned_citations": 28,
+          "total_citations": 791,
           "by_topic": {
             "category-choice": {
               "mention_count": 15,
@@ -416,11 +416,11 @@
               "valid_answers": 16
             },
             "home-layout": {
-              "mention_count": 14,
+              "mention_count": 13,
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 14,
+              "mention_count": 15,
               "valid_answers": 16
             },
             "mopping": {
@@ -762,6 +762,70 @@
               "citation_share": 0.031
             }
           ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-29",
+          "collected_to": "2026-12-29",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "roborock",
+              "mention_rate": 1,
+              "avg_position": 1.72,
+              "position_n": 32,
+              "citation_share": 0.0578
+            },
+            {
+              "brand_id": "dreame",
+              "mention_rate": 0.8438,
+              "avg_position": 2.67,
+              "position_n": 27,
+              "citation_share": 0.0622
+            },
+            {
+              "brand_id": "ecovacs",
+              "mention_rate": 0.6562,
+              "avg_position": 4.29,
+              "position_n": 21,
+              "citation_share": 0.0311
+            },
+            {
+              "brand_id": "eufy",
+              "mention_rate": 0.9688,
+              "avg_position": 3.32,
+              "position_n": 31,
+              "citation_share": 0.0622
+            },
+            {
+              "brand_id": "narwal",
+              "mention_rate": 0.3438,
+              "avg_position": 4.82,
+              "position_n": 11,
+              "citation_share": 0.0089
+            },
+            {
+              "brand_id": "yeedi",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "shark",
+              "mention_rate": 0.5938,
+              "avg_position": 4.42,
+              "position_n": 19,
+              "citation_share": 0.0222
+            },
+            {
+              "brand_id": "irobot",
+              "mention_rate": 0.9688,
+              "avg_position": 4,
+              "position_n": 31,
+              "citation_share": 0.0489
+            }
+          ]
         }
       ]
     },
@@ -771,8 +835,8 @@
       "window": {
         "weeks_requested": 4,
         "weeks_used": 4,
-        "first_week": "2026-11-30",
-        "last_week": "2026-12-21"
+        "first_week": "2026-12-07",
+        "last_week": "2026-12-28"
       },
       "valid_answers": 128,
       "brands": [
@@ -783,11 +847,11 @@
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/roborock",
           "mention_rate": 0.9844,
           "mention_count": 126,
-          "avg_position": 1.71,
+          "avg_position": 1.65,
           "position_n": 126,
-          "citation_share": 0.0109,
-          "owned_citations": 7,
-          "total_citations": 640,
+          "citation_share": 0.0057,
+          "owned_citations": 4,
+          "total_citations": 706,
           "by_topic": {
             "category-choice": {
               "mention_count": 16,
@@ -828,13 +892,13 @@
           "name": "Dreame",
           "homepage": "https://www.dreametech.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/dreame",
-          "mention_rate": 0.9141,
-          "mention_count": 117,
-          "avg_position": 2.59,
-          "position_n": 117,
-          "citation_share": 0.0156,
-          "owned_citations": 10,
-          "total_citations": 640,
+          "mention_rate": 0.9062,
+          "mention_count": 116,
+          "avg_position": 2.72,
+          "position_n": 116,
+          "citation_share": 0.0198,
+          "owned_citations": 14,
+          "total_citations": 706,
           "by_topic": {
             "category-choice": {
               "mention_count": 15,
@@ -865,7 +929,7 @@
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 10,
+              "mention_count": 9,
               "valid_answers": 16
             }
           }
@@ -875,13 +939,13 @@
           "name": "ECOVACS",
           "homepage": "https://www.ecovacs.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/ecovacs",
-          "mention_rate": 0.6094,
-          "mention_count": 78,
-          "avg_position": 4.85,
-          "position_n": 78,
-          "citation_share": 0.0078,
-          "owned_citations": 5,
-          "total_citations": 640,
+          "mention_rate": 0.6172,
+          "mention_count": 79,
+          "avg_position": 4.66,
+          "position_n": 79,
+          "citation_share": 0.0099,
+          "owned_citations": 7,
+          "total_citations": 706,
           "by_topic": {
             "category-choice": {
               "mention_count": 7,
@@ -896,7 +960,7 @@
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 7,
+              "mention_count": 8,
               "valid_answers": 16
             },
             "mopping": {
@@ -904,11 +968,11 @@
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 15,
+              "mention_count": 16,
               "valid_answers": 16
             },
             "navigation-and-controls": {
-              "mention_count": 12,
+              "mention_count": 11,
               "valid_answers": 16
             },
             "household-constraints": {
@@ -922,16 +986,16 @@
           "name": "eufy",
           "homepage": "https://www.eufy.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/eufy",
-          "mention_rate": 0.9141,
-          "mention_count": 117,
-          "avg_position": 3.46,
-          "position_n": 117,
-          "citation_share": 0.0234,
-          "owned_citations": 15,
-          "total_citations": 640,
+          "mention_rate": 0.9531,
+          "mention_count": 122,
+          "avg_position": 3.51,
+          "position_n": 122,
+          "citation_share": 0.0198,
+          "owned_citations": 14,
+          "total_citations": 706,
           "by_topic": {
             "category-choice": {
-              "mention_count": 15,
+              "mention_count": 16,
               "valid_answers": 16
             },
             "budget": {
@@ -943,7 +1007,7 @@
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 11,
+              "mention_count": 14,
               "valid_answers": 16
             },
             "mopping": {
@@ -951,7 +1015,7 @@
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 13,
+              "mention_count": 14,
               "valid_answers": 16
             },
             "navigation-and-controls": {
@@ -969,13 +1033,13 @@
           "name": "Narwal",
           "homepage": "https://www.narwal.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/narwal",
-          "mention_rate": 0.5469,
-          "mention_count": 70,
-          "avg_position": 3.91,
-          "position_n": 70,
-          "citation_share": 0.0187,
-          "owned_citations": 12,
-          "total_citations": 640,
+          "mention_rate": 0.5391,
+          "mention_count": 69,
+          "avg_position": 4.12,
+          "position_n": 69,
+          "citation_share": 0.0113,
+          "owned_citations": 8,
+          "total_citations": 706,
           "by_topic": {
             "category-choice": {
               "mention_count": 7,
@@ -986,7 +1050,7 @@
               "valid_answers": 16
             },
             "home-layout": {
-              "mention_count": 8,
+              "mention_count": 9,
               "valid_answers": 16
             },
             "pets": {
@@ -994,19 +1058,19 @@
               "valid_answers": 16
             },
             "mopping": {
-              "mention_count": 15,
+              "mention_count": 14,
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 5,
+              "mention_count": 6,
               "valid_answers": 16
             },
             "navigation-and-controls": {
-              "mention_count": 8,
+              "mention_count": 7,
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 6,
+              "mention_count": 5,
               "valid_answers": 16
             }
           }
@@ -1022,7 +1086,7 @@
           "position_n": 4,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 640,
+          "total_citations": 706,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
@@ -1063,28 +1127,28 @@
           "name": "Shark",
           "homepage": "https://www.sharkninja.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/shark",
-          "mention_rate": 0.7344,
-          "mention_count": 94,
-          "avg_position": 4.87,
-          "position_n": 94,
-          "citation_share": 0.0047,
+          "mention_rate": 0.7266,
+          "mention_count": 93,
+          "avg_position": 4.77,
+          "position_n": 93,
+          "citation_share": 0.0042,
           "owned_citations": 3,
-          "total_citations": 640,
+          "total_citations": 706,
           "by_topic": {
             "category-choice": {
-              "mention_count": 15,
+              "mention_count": 14,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 11,
+              "mention_count": 10,
               "valid_answers": 16
             },
             "home-layout": {
-              "mention_count": 12,
+              "mention_count": 13,
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 13,
+              "mention_count": 12,
               "valid_answers": 16
             },
             "mopping": {
@@ -1100,7 +1164,7 @@
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 6,
+              "mention_count": 7,
               "valid_answers": 16
             }
           }
@@ -1110,20 +1174,20 @@
           "name": "iRobot",
           "homepage": "https://www.irobot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/irobot",
-          "mention_rate": 0.8281,
-          "mention_count": 106,
-          "avg_position": 4.68,
-          "position_n": 106,
-          "citation_share": 0.0125,
-          "owned_citations": 8,
-          "total_citations": 640,
+          "mention_rate": 0.8047,
+          "mention_count": 103,
+          "avg_position": 4.73,
+          "position_n": 103,
+          "citation_share": 0.0156,
+          "owned_citations": 11,
+          "total_citations": 706,
           "by_topic": {
             "category-choice": {
-              "mention_count": 16,
+              "mention_count": 15,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 13,
+              "mention_count": 12,
               "valid_answers": 16
             },
             "home-layout": {
@@ -1147,7 +1211,7 @@
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 12,
+              "mention_count": 11,
               "valid_answers": 16
             }
           }
@@ -1473,6 +1537,70 @@
               "citation_share": 0.0254
             }
           ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-29",
+          "collected_to": "2026-12-29",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "roborock",
+              "mention_rate": 1,
+              "avg_position": 1.69,
+              "position_n": 32,
+              "citation_share": 0.005
+            },
+            {
+              "brand_id": "dreame",
+              "mention_rate": 0.9062,
+              "avg_position": 2.86,
+              "position_n": 29,
+              "citation_share": 0.0248
+            },
+            {
+              "brand_id": "ecovacs",
+              "mention_rate": 0.5,
+              "avg_position": 3.88,
+              "position_n": 16,
+              "citation_share": 0.0099
+            },
+            {
+              "brand_id": "eufy",
+              "mention_rate": 0.9688,
+              "avg_position": 3.68,
+              "position_n": 31,
+              "citation_share": 0.0099
+            },
+            {
+              "brand_id": "narwal",
+              "mention_rate": 0.5,
+              "avg_position": 4.88,
+              "position_n": 16,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "yeedi",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "shark",
+              "mention_rate": 0.6875,
+              "avg_position": 4.68,
+              "position_n": 22,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "irobot",
+              "mention_rate": 0.875,
+              "avg_position": 4.46,
+              "position_n": 28,
+              "citation_share": 0.0149
+            }
+          ]
         }
       ]
     },
@@ -1482,8 +1610,8 @@
       "window": {
         "weeks_requested": 4,
         "weeks_used": 4,
-        "first_week": "2026-11-30",
-        "last_week": "2026-12-21"
+        "first_week": "2026-12-07",
+        "last_week": "2026-12-28"
       },
       "valid_answers": 128,
       "brands": [
@@ -1492,13 +1620,13 @@
           "name": "Roborock",
           "homepage": "https://www.roborock.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/roborock",
-          "mention_rate": 0.9297,
-          "mention_count": 119,
-          "avg_position": 1.68,
-          "position_n": 119,
-          "citation_share": 0.0288,
-          "owned_citations": 8,
-          "total_citations": 278,
+          "mention_rate": 0.9219,
+          "mention_count": 118,
+          "avg_position": 1.61,
+          "position_n": 118,
+          "citation_share": 0.0383,
+          "owned_citations": 10,
+          "total_citations": 261,
           "by_topic": {
             "category-choice": {
               "mention_count": 16,
@@ -1513,7 +1641,7 @@
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 11,
+              "mention_count": 10,
               "valid_answers": 16
             },
             "mopping": {
@@ -1539,16 +1667,16 @@
           "name": "Dreame",
           "homepage": "https://www.dreametech.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/dreame",
-          "mention_rate": 0.8125,
-          "mention_count": 104,
-          "avg_position": 2.64,
-          "position_n": 104,
-          "citation_share": 0.018,
+          "mention_rate": 0.8516,
+          "mention_count": 109,
+          "avg_position": 2.56,
+          "position_n": 109,
+          "citation_share": 0.0192,
           "owned_citations": 5,
-          "total_citations": 278,
+          "total_citations": 261,
           "by_topic": {
             "category-choice": {
-              "mention_count": 14,
+              "mention_count": 15,
               "valid_answers": 16
             },
             "budget": {
@@ -1556,27 +1684,27 @@
               "valid_answers": 16
             },
             "home-layout": {
-              "mention_count": 14,
+              "mention_count": 16,
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 15,
+              "mention_count": 16,
               "valid_answers": 16
             },
             "mopping": {
-              "mention_count": 14,
-              "valid_answers": 16
-            },
-            "maintenance": {
-              "mention_count": 13,
-              "valid_answers": 16
-            },
-            "navigation-and-controls": {
               "mention_count": 12,
               "valid_answers": 16
             },
+            "maintenance": {
+              "mention_count": 14,
+              "valid_answers": 16
+            },
+            "navigation-and-controls": {
+              "mention_count": 13,
+              "valid_answers": 16
+            },
             "household-constraints": {
-              "mention_count": 7,
+              "mention_count": 8,
               "valid_answers": 16
             }
           }
@@ -1586,28 +1714,28 @@
           "name": "ECOVACS",
           "homepage": "https://www.ecovacs.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/ecovacs",
-          "mention_rate": 0.5469,
-          "mention_count": 70,
-          "avg_position": 3.24,
-          "position_n": 70,
-          "citation_share": 0.0108,
-          "owned_citations": 3,
-          "total_citations": 278,
+          "mention_rate": 0.5781,
+          "mention_count": 74,
+          "avg_position": 3.45,
+          "position_n": 74,
+          "citation_share": 0.0077,
+          "owned_citations": 2,
+          "total_citations": 261,
           "by_topic": {
             "category-choice": {
               "mention_count": 13,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 7,
+              "mention_count": 8,
               "valid_answers": 16
             },
             "home-layout": {
-              "mention_count": 11,
+              "mention_count": 12,
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 6,
+              "mention_count": 8,
               "valid_answers": 16
             },
             "mopping": {
@@ -1615,7 +1743,7 @@
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 7,
+              "mention_count": 6,
               "valid_answers": 16
             },
             "navigation-and-controls": {
@@ -1623,7 +1751,7 @@
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 5,
+              "mention_count": 6,
               "valid_answers": 16
             }
           }
@@ -1633,13 +1761,13 @@
           "name": "eufy",
           "homepage": "https://www.eufy.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/eufy",
-          "mention_rate": 0.6484,
-          "mention_count": 83,
-          "avg_position": 3.11,
-          "position_n": 83,
-          "citation_share": 0.0288,
-          "owned_citations": 8,
-          "total_citations": 278,
+          "mention_rate": 0.6562,
+          "mention_count": 84,
+          "avg_position": 3.12,
+          "position_n": 84,
+          "citation_share": 0.0115,
+          "owned_citations": 3,
+          "total_citations": 261,
           "by_topic": {
             "category-choice": {
               "mention_count": 11,
@@ -1650,7 +1778,7 @@
               "valid_answers": 16
             },
             "home-layout": {
-              "mention_count": 7,
+              "mention_count": 8,
               "valid_answers": 16
             },
             "pets": {
@@ -1662,11 +1790,11 @@
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 10,
+              "mention_count": 11,
               "valid_answers": 16
             },
             "navigation-and-controls": {
-              "mention_count": 15,
+              "mention_count": 14,
               "valid_answers": 16
             },
             "household-constraints": {
@@ -1680,13 +1808,13 @@
           "name": "Narwal",
           "homepage": "https://www.narwal.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/narwal",
-          "mention_rate": 0.2578,
-          "mention_count": 33,
-          "avg_position": 3.61,
-          "position_n": 33,
-          "citation_share": 0.0036,
+          "mention_rate": 0.2734,
+          "mention_count": 35,
+          "avg_position": 3.57,
+          "position_n": 35,
+          "citation_share": 0.0038,
           "owned_citations": 1,
-          "total_citations": 278,
+          "total_citations": 261,
           "by_topic": {
             "category-choice": {
               "mention_count": 5,
@@ -1701,15 +1829,15 @@
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 5,
+              "mention_count": 7,
               "valid_answers": 16
             },
             "mopping": {
-              "mention_count": 8,
+              "mention_count": 9,
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 3,
+              "mention_count": 2,
               "valid_answers": 16
             },
             "navigation-and-controls": {
@@ -1733,7 +1861,7 @@
           "position_n": 3,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 278,
+          "total_citations": 261,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
@@ -1774,16 +1902,16 @@
           "name": "Shark",
           "homepage": "https://www.sharkninja.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/shark",
-          "mention_rate": 0.2734,
-          "mention_count": 35,
-          "avg_position": 3.43,
-          "position_n": 35,
-          "citation_share": 0.0072,
+          "mention_rate": 0.2891,
+          "mention_count": 37,
+          "avg_position": 3.35,
+          "position_n": 37,
+          "citation_share": 0.0077,
           "owned_citations": 2,
-          "total_citations": 278,
+          "total_citations": 261,
           "by_topic": {
             "category-choice": {
-              "mention_count": 3,
+              "mention_count": 2,
               "valid_answers": 16
             },
             "budget": {
@@ -1791,11 +1919,11 @@
               "valid_answers": 16
             },
             "home-layout": {
-              "mention_count": 2,
+              "mention_count": 3,
               "valid_answers": 16
             },
             "pets": {
-              "mention_count": 5,
+              "mention_count": 6,
               "valid_answers": 16
             },
             "mopping": {
@@ -1803,15 +1931,15 @@
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 8,
+              "mention_count": 7,
               "valid_answers": 16
             },
             "navigation-and-controls": {
-              "mention_count": 6,
+              "mention_count": 7,
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 2,
+              "mention_count": 3,
               "valid_answers": 16
             }
           }
@@ -1821,36 +1949,36 @@
           "name": "iRobot",
           "homepage": "https://www.irobot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c01/irobot",
-          "mention_rate": 0.5234,
-          "mention_count": 67,
-          "avg_position": 3.03,
-          "position_n": 67,
-          "citation_share": 0.0504,
-          "owned_citations": 14,
-          "total_citations": 278,
+          "mention_rate": 0.4922,
+          "mention_count": 63,
+          "avg_position": 3.17,
+          "position_n": 63,
+          "citation_share": 0.0613,
+          "owned_citations": 16,
+          "total_citations": 261,
           "by_topic": {
             "category-choice": {
-              "mention_count": 5,
+              "mention_count": 6,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 10,
-              "valid_answers": 16
-            },
-            "home-layout": {
               "mention_count": 9,
               "valid_answers": 16
             },
+            "home-layout": {
+              "mention_count": 7,
+              "valid_answers": 16
+            },
             "pets": {
-              "mention_count": 10,
+              "mention_count": 8,
               "valid_answers": 16
             },
             "mopping": {
-              "mention_count": 4,
+              "mention_count": 2,
               "valid_answers": 16
             },
             "maintenance": {
-              "mention_count": 13,
+              "mention_count": 14,
               "valid_answers": 16
             },
             "navigation-and-controls": {
@@ -1858,7 +1986,7 @@
               "valid_answers": 16
             },
             "household-constraints": {
-              "mention_count": 7,
+              "mention_count": 8,
               "valid_answers": 16
             }
           }
@@ -2182,6 +2310,70 @@
               "avg_position": 3.13,
               "position_n": 15,
               "citation_share": 0.0656
+            }
+          ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-29",
+          "collected_to": "2026-12-29",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "roborock",
+              "mention_rate": 0.9375,
+              "avg_position": 1.63,
+              "position_n": 30,
+              "citation_share": 0.0476
+            },
+            {
+              "brand_id": "dreame",
+              "mention_rate": 0.8125,
+              "avg_position": 2.46,
+              "position_n": 26,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "ecovacs",
+              "mention_rate": 0.5,
+              "avg_position": 3.94,
+              "position_n": 16,
+              "citation_share": 0.0159
+            },
+            {
+              "brand_id": "eufy",
+              "mention_rate": 0.6875,
+              "avg_position": 3.14,
+              "position_n": 22,
+              "citation_share": 0.0159
+            },
+            {
+              "brand_id": "narwal",
+              "mention_rate": 0.2812,
+              "avg_position": null,
+              "position_n": 9,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "yeedi",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "shark",
+              "mention_rate": 0.375,
+              "avg_position": 2.92,
+              "position_n": 12,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "irobot",
+              "mention_rate": 0.5312,
+              "avg_position": 3.29,
+              "position_n": 17,
+              "citation_share": 0.0794
             }
           ]
         }

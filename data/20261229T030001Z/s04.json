@@ -1,0 +1,3367 @@
+{
+  "schema": "wavewise.ai-answer-benchmark.open.v1",
+  "stamp": "20261229T030001Z",
+  "generated_at": "2026-12-25T15:09:32Z",
+  "question_set": "geo-saas2-us-en-purchase-v1.1",
+  "question_set_sha256": "7b0ebd713e9fe6ac6e994ce403c9c1b7e6e0c6bfdfe312efb15f84e8d46abe19",
+  "industry": {
+    "id": "S04",
+    "name_en": "Customer support help desk software",
+    "name_zh": "客服工单（Help Desk）软件"
+  },
+  "page_url": "https://wavewiseintelligence.com/benchmarks/s04",
+  "notice": "Fixed question set observation; not market share. Brand names and trademarks belong to their owners. Source: WaveWise AI answer benchmark (wavewiseintelligence.com/benchmarks), CC BY 4.0.",
+  "topics": [
+    {
+      "id": "buyer-profile",
+      "name_en": "Buyer profile",
+      "question_count": 4
+    },
+    {
+      "id": "channels",
+      "name_en": "Channels",
+      "question_count": 4
+    },
+    {
+      "id": "ticket-workflow",
+      "name_en": "Ticket workflow",
+      "question_count": 4
+    },
+    {
+      "id": "ai-and-self-service",
+      "name_en": "Ai and self service",
+      "question_count": 4
+    },
+    {
+      "id": "integrations",
+      "name_en": "Integrations",
+      "question_count": 4
+    },
+    {
+      "id": "reporting-and-quality",
+      "name_en": "Reporting and quality",
+      "question_count": 4
+    },
+    {
+      "id": "pricing-and-scale",
+      "name_en": "Pricing and scale",
+      "question_count": 4
+    },
+    {
+      "id": "security-and-support",
+      "name_en": "Security and support",
+      "question_count": 4
+    }
+  ],
+  "surfaces": [
+    {
+      "surface": "chatgpt",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 1,
+        "first_week": "2026-12-21",
+        "last_week": "2026-12-21"
+      },
+      "valid_answers": 32,
+      "brands": [
+        {
+          "brand_id": "zendesk",
+          "name": "Zendesk",
+          "homepage": "https://www.zendesk.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/zendesk",
+          "mention_rate": 0.9688,
+          "mention_count": 31,
+          "avg_position": 2.35,
+          "position_n": 31,
+          "citation_share": 0.1678,
+          "owned_citations": 77,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 4,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "freshdesk",
+          "name": "Freshdesk",
+          "homepage": "https://www.freshdesk.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/freshdesk",
+          "mention_rate": 0.9688,
+          "mention_count": 31,
+          "avg_position": 2.16,
+          "position_n": 31,
+          "citation_share": 0.1612,
+          "owned_citations": 74,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 4,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "intercom",
+          "name": "Intercom",
+          "homepage": "https://www.intercom.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/intercom",
+          "mention_rate": 0.7188,
+          "mention_count": 23,
+          "avg_position": 3.7,
+          "position_n": 23,
+          "citation_share": 0.0937,
+          "owned_citations": 43,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 2,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "help-scout",
+          "name": "Help Scout",
+          "homepage": "https://www.helpscout.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/help-scout",
+          "mention_rate": 0.8438,
+          "mention_count": 27,
+          "avg_position": 3.63,
+          "position_n": 27,
+          "citation_share": 0.1155,
+          "owned_citations": 53,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 4,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "zoho-desk",
+          "name": "Zoho Desk",
+          "homepage": "https://www.zoho.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/zoho-desk",
+          "mention_rate": 0.9062,
+          "mention_count": 29,
+          "avg_position": 3.72,
+          "position_n": 29,
+          "citation_share": 0.1503,
+          "owned_citations": 69,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 3,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "gorgias",
+          "name": "Gorgias",
+          "homepage": "https://www.gorgias.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/gorgias",
+          "mention_rate": 0.375,
+          "mention_count": 12,
+          "avg_position": 6,
+          "position_n": 12,
+          "citation_share": 0.0218,
+          "owned_citations": 10,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "hubspot-service-hub",
+          "name": "HubSpot Service Hub",
+          "homepage": "https://www.hubspot.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/hubspot-service-hub",
+          "mention_rate": 0.5312,
+          "mention_count": 17,
+          "avg_position": 5.71,
+          "position_n": 17,
+          "citation_share": 0.0436,
+          "owned_citations": 20,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "happyfox",
+          "name": "HappyFox",
+          "homepage": "https://www.happyfox.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/happyfox",
+          "mention_rate": 0.0938,
+          "mention_count": 3,
+          "avg_position": null,
+          "position_n": 3,
+          "citation_share": 0.0109,
+          "owned_citations": 5,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "liveagent",
+          "name": "LiveAgent",
+          "homepage": "https://www.liveagent.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/liveagent",
+          "mention_rate": 0.25,
+          "mention_count": 8,
+          "avg_position": null,
+          "position_n": 8,
+          "citation_share": 0.024,
+          "owned_citations": 11,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "hiver",
+          "name": "Hiver",
+          "homepage": "https://www.hiverhq.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/hiver",
+          "mention_rate": 0.0938,
+          "mention_count": 3,
+          "avg_position": null,
+          "position_n": 3,
+          "citation_share": 0.0087,
+          "owned_citations": 4,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "kayako",
+          "name": "Kayako",
+          "homepage": "https://www.kayako.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/kayako",
+          "mention_rate": 0.0312,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "re-amaze",
+          "name": "Re:amaze",
+          "homepage": "https://www.reamaze.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/re-amaze",
+          "mention_rate": 0.0625,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0.0044,
+          "owned_citations": 2,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "richpanel",
+          "name": "Richpanel",
+          "homepage": "https://www.richpanel.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/richpanel",
+          "mention_rate": 0.0625,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0.0065,
+          "owned_citations": 3,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "deskpro",
+          "name": "Deskpro",
+          "homepage": "https://www.deskpro.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/deskpro",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "helpcrunch",
+          "name": "HelpCrunch",
+          "homepage": "https://www.helpcrunch.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/helpcrunch",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "tidio",
+          "name": "Tidio",
+          "homepage": "https://www.tidio.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/tidio",
+          "mention_rate": 0.0312,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0.0044,
+          "owned_citations": 2,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "proprofs-help-desk",
+          "name": "ProProfs Help Desk",
+          "homepage": "https://www.proprofsdesk.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/proprofs-help-desk",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "supportbee",
+          "name": "SupportBee",
+          "homepage": "https://www.supportbee.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/supportbee",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "crisp-chat",
+          "name": "Crisp",
+          "homepage": "https://www.crisp.chat",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/crisp-chat",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "frontapp",
+          "name": "Front",
+          "homepage": "https://www.front.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/frontapp",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0.0153,
+          "owned_citations": 7,
+          "total_citations": 459,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-12-21",
+          "collected_from": "2026-12-25",
+          "collected_to": "2026-12-25",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "zendesk",
+              "mention_rate": 0.9688,
+              "avg_position": 2.35,
+              "position_n": 31,
+              "citation_share": 0.1678
+            },
+            {
+              "brand_id": "freshdesk",
+              "mention_rate": 0.9688,
+              "avg_position": 2.16,
+              "position_n": 31,
+              "citation_share": 0.1612
+            },
+            {
+              "brand_id": "intercom",
+              "mention_rate": 0.7188,
+              "avg_position": 3.7,
+              "position_n": 23,
+              "citation_share": 0.0937
+            },
+            {
+              "brand_id": "help-scout",
+              "mention_rate": 0.8438,
+              "avg_position": 3.63,
+              "position_n": 27,
+              "citation_share": 0.1155
+            },
+            {
+              "brand_id": "zoho-desk",
+              "mention_rate": 0.9062,
+              "avg_position": 3.72,
+              "position_n": 29,
+              "citation_share": 0.1503
+            },
+            {
+              "brand_id": "gorgias",
+              "mention_rate": 0.375,
+              "avg_position": 6,
+              "position_n": 12,
+              "citation_share": 0.0218
+            },
+            {
+              "brand_id": "hubspot-service-hub",
+              "mention_rate": 0.5312,
+              "avg_position": 5.71,
+              "position_n": 17,
+              "citation_share": 0.0436
+            },
+            {
+              "brand_id": "happyfox",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.0109
+            },
+            {
+              "brand_id": "liveagent",
+              "mention_rate": 0.25,
+              "avg_position": null,
+              "position_n": 8,
+              "citation_share": 0.024
+            },
+            {
+              "brand_id": "hiver",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.0087
+            },
+            {
+              "brand_id": "kayako",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "re-amaze",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0044
+            },
+            {
+              "brand_id": "richpanel",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0065
+            },
+            {
+              "brand_id": "deskpro",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "helpcrunch",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "tidio",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0044
+            },
+            {
+              "brand_id": "proprofs-help-desk",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "supportbee",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "crisp-chat",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "frontapp",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0.0153
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "gemini",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 1,
+        "first_week": "2026-12-21",
+        "last_week": "2026-12-21"
+      },
+      "valid_answers": 32,
+      "brands": [
+        {
+          "brand_id": "zendesk",
+          "name": "Zendesk",
+          "homepage": "https://www.zendesk.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/zendesk",
+          "mention_rate": 0.8438,
+          "mention_count": 27,
+          "avg_position": 3.52,
+          "position_n": 27,
+          "citation_share": 0.021,
+          "owned_citations": 7,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 4,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "freshdesk",
+          "name": "Freshdesk",
+          "homepage": "https://www.freshdesk.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/freshdesk",
+          "mention_rate": 1,
+          "mention_count": 32,
+          "avg_position": 2.69,
+          "position_n": 32,
+          "citation_share": 0.0691,
+          "owned_citations": 23,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 4,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "intercom",
+          "name": "Intercom",
+          "homepage": "https://www.intercom.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/intercom",
+          "mention_rate": 0.375,
+          "mention_count": 12,
+          "avg_position": 3.75,
+          "position_n": 12,
+          "citation_share": 0.021,
+          "owned_citations": 7,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "help-scout",
+          "name": "Help Scout",
+          "homepage": "https://www.helpscout.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/help-scout",
+          "mention_rate": 0.9375,
+          "mention_count": 30,
+          "avg_position": 3,
+          "position_n": 30,
+          "citation_share": 0.0511,
+          "owned_citations": 17,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 4,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "zoho-desk",
+          "name": "Zoho Desk",
+          "homepage": "https://www.zoho.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/zoho-desk",
+          "mention_rate": 0.8125,
+          "mention_count": 26,
+          "avg_position": 3.04,
+          "position_n": 26,
+          "citation_share": 0.027,
+          "owned_citations": 9,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 3,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "gorgias",
+          "name": "Gorgias",
+          "homepage": "https://www.gorgias.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/gorgias",
+          "mention_rate": 0.3438,
+          "mention_count": 11,
+          "avg_position": 4,
+          "position_n": 11,
+          "citation_share": 0.015,
+          "owned_citations": 5,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "hubspot-service-hub",
+          "name": "HubSpot Service Hub",
+          "homepage": "https://www.hubspot.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/hubspot-service-hub",
+          "mention_rate": 0.4688,
+          "mention_count": 15,
+          "avg_position": 4.4,
+          "position_n": 15,
+          "citation_share": 0.003,
+          "owned_citations": 1,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "happyfox",
+          "name": "HappyFox",
+          "homepage": "https://www.happyfox.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/happyfox",
+          "mention_rate": 0.1562,
+          "mention_count": 5,
+          "avg_position": null,
+          "position_n": 5,
+          "citation_share": 0.015,
+          "owned_citations": 5,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "liveagent",
+          "name": "LiveAgent",
+          "homepage": "https://www.liveagent.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/liveagent",
+          "mention_rate": 0.0625,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "hiver",
+          "name": "Hiver",
+          "homepage": "https://www.hiverhq.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/hiver",
+          "mention_rate": 0.0938,
+          "mention_count": 3,
+          "avg_position": null,
+          "position_n": 3,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "kayako",
+          "name": "Kayako",
+          "homepage": "https://www.kayako.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/kayako",
+          "mention_rate": 0.0312,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "re-amaze",
+          "name": "Re:amaze",
+          "homepage": "https://www.reamaze.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/re-amaze",
+          "mention_rate": 0.0312,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "richpanel",
+          "name": "Richpanel",
+          "homepage": "https://www.richpanel.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/richpanel",
+          "mention_rate": 0.0938,
+          "mention_count": 3,
+          "avg_position": null,
+          "position_n": 3,
+          "citation_share": 0.006,
+          "owned_citations": 2,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "deskpro",
+          "name": "Deskpro",
+          "homepage": "https://www.deskpro.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/deskpro",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "helpcrunch",
+          "name": "HelpCrunch",
+          "homepage": "https://www.helpcrunch.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/helpcrunch",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "tidio",
+          "name": "Tidio",
+          "homepage": "https://www.tidio.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/tidio",
+          "mention_rate": 0.1562,
+          "mention_count": 5,
+          "avg_position": null,
+          "position_n": 5,
+          "citation_share": 0.006,
+          "owned_citations": 2,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "proprofs-help-desk",
+          "name": "ProProfs Help Desk",
+          "homepage": "https://www.proprofsdesk.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/proprofs-help-desk",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "supportbee",
+          "name": "SupportBee",
+          "homepage": "https://www.supportbee.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/supportbee",
+          "mention_rate": 0.0625,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0.009,
+          "owned_citations": 3,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "crisp-chat",
+          "name": "Crisp",
+          "homepage": "https://www.crisp.chat",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/crisp-chat",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0.006,
+          "owned_citations": 2,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "frontapp",
+          "name": "Front",
+          "homepage": "https://www.front.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/frontapp",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0.033,
+          "owned_citations": 11,
+          "total_citations": 333,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-12-21",
+          "collected_from": "2026-12-25",
+          "collected_to": "2026-12-25",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "zendesk",
+              "mention_rate": 0.8438,
+              "avg_position": 3.52,
+              "position_n": 27,
+              "citation_share": 0.021
+            },
+            {
+              "brand_id": "freshdesk",
+              "mention_rate": 1,
+              "avg_position": 2.69,
+              "position_n": 32,
+              "citation_share": 0.0691
+            },
+            {
+              "brand_id": "intercom",
+              "mention_rate": 0.375,
+              "avg_position": 3.75,
+              "position_n": 12,
+              "citation_share": 0.021
+            },
+            {
+              "brand_id": "help-scout",
+              "mention_rate": 0.9375,
+              "avg_position": 3,
+              "position_n": 30,
+              "citation_share": 0.0511
+            },
+            {
+              "brand_id": "zoho-desk",
+              "mention_rate": 0.8125,
+              "avg_position": 3.04,
+              "position_n": 26,
+              "citation_share": 0.027
+            },
+            {
+              "brand_id": "gorgias",
+              "mention_rate": 0.3438,
+              "avg_position": 4,
+              "position_n": 11,
+              "citation_share": 0.015
+            },
+            {
+              "brand_id": "hubspot-service-hub",
+              "mention_rate": 0.4688,
+              "avg_position": 4.4,
+              "position_n": 15,
+              "citation_share": 0.003
+            },
+            {
+              "brand_id": "happyfox",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0.015
+            },
+            {
+              "brand_id": "liveagent",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hiver",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "kayako",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "re-amaze",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "richpanel",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.006
+            },
+            {
+              "brand_id": "deskpro",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "helpcrunch",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "tidio",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0.006
+            },
+            {
+              "brand_id": "proprofs-help-desk",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "supportbee",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.009
+            },
+            {
+              "brand_id": "crisp-chat",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0.006
+            },
+            {
+              "brand_id": "frontapp",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0.033
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "surface": "google_ai_mode",
+      "status": "ok",
+      "window": {
+        "weeks_requested": 4,
+        "weeks_used": 1,
+        "first_week": "2026-12-21",
+        "last_week": "2026-12-21"
+      },
+      "valid_answers": 32,
+      "brands": [
+        {
+          "brand_id": "zendesk",
+          "name": "Zendesk",
+          "homepage": "https://www.zendesk.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/zendesk",
+          "mention_rate": 0.875,
+          "mention_count": 28,
+          "avg_position": 2.11,
+          "position_n": 28,
+          "citation_share": 0.2396,
+          "owned_citations": 23,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 4,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "freshdesk",
+          "name": "Freshdesk",
+          "homepage": "https://www.freshdesk.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/freshdesk",
+          "mention_rate": 0.9375,
+          "mention_count": 30,
+          "avg_position": 2.43,
+          "position_n": 30,
+          "citation_share": 0.1979,
+          "owned_citations": 19,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 3,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "intercom",
+          "name": "Intercom",
+          "homepage": "https://www.intercom.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/intercom",
+          "mention_rate": 0.3125,
+          "mention_count": 10,
+          "avg_position": 3.2,
+          "position_n": 10,
+          "citation_share": 0.0521,
+          "owned_citations": 5,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 1,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "help-scout",
+          "name": "Help Scout",
+          "homepage": "https://www.helpscout.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/help-scout",
+          "mention_rate": 0.625,
+          "mention_count": 20,
+          "avg_position": 2.65,
+          "position_n": 20,
+          "citation_share": 0.1146,
+          "owned_citations": 11,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 4,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 3,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "zoho-desk",
+          "name": "Zoho Desk",
+          "homepage": "https://www.zoho.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/zoho-desk",
+          "mention_rate": 0.5,
+          "mention_count": 16,
+          "avg_position": 3,
+          "position_n": 16,
+          "citation_share": 0.0729,
+          "owned_citations": 7,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 2,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "gorgias",
+          "name": "Gorgias",
+          "homepage": "https://www.gorgias.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/gorgias",
+          "mention_rate": 0.0938,
+          "mention_count": 3,
+          "avg_position": null,
+          "position_n": 3,
+          "citation_share": 0.0104,
+          "owned_citations": 1,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "hubspot-service-hub",
+          "name": "HubSpot Service Hub",
+          "homepage": "https://www.hubspot.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/hubspot-service-hub",
+          "mention_rate": 0.25,
+          "mention_count": 8,
+          "avg_position": null,
+          "position_n": 8,
+          "citation_share": 0.0521,
+          "owned_citations": 5,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 3,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "happyfox",
+          "name": "HappyFox",
+          "homepage": "https://www.happyfox.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/happyfox",
+          "mention_rate": 0.0625,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 2,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "liveagent",
+          "name": "LiveAgent",
+          "homepage": "https://www.liveagent.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/liveagent",
+          "mention_rate": 0.0625,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "hiver",
+          "name": "Hiver",
+          "homepage": "https://www.hiverhq.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/hiver",
+          "mention_rate": 0.0312,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "kayako",
+          "name": "Kayako",
+          "homepage": "https://www.kayako.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/kayako",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "re-amaze",
+          "name": "Re:amaze",
+          "homepage": "https://www.reamaze.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/re-amaze",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "richpanel",
+          "name": "Richpanel",
+          "homepage": "https://www.richpanel.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/richpanel",
+          "mention_rate": 0.0312,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "deskpro",
+          "name": "Deskpro",
+          "homepage": "https://www.deskpro.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/deskpro",
+          "mention_rate": 0.0312,
+          "mention_count": 1,
+          "avg_position": null,
+          "position_n": 1,
+          "citation_share": 0.0104,
+          "owned_citations": 1,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "helpcrunch",
+          "name": "HelpCrunch",
+          "homepage": "https://www.helpcrunch.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/helpcrunch",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "tidio",
+          "name": "Tidio",
+          "homepage": "https://www.tidio.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/tidio",
+          "mention_rate": 0.0625,
+          "mention_count": 2,
+          "avg_position": null,
+          "position_n": 2,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 1,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "proprofs-help-desk",
+          "name": "ProProfs Help Desk",
+          "homepage": "https://www.proprofsdesk.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/proprofs-help-desk",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "supportbee",
+          "name": "SupportBee",
+          "homepage": "https://www.supportbee.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/supportbee",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "crisp-chat",
+          "name": "Crisp",
+          "homepage": "https://www.crisp.chat",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/crisp-chat",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        },
+        {
+          "brand_id": "frontapp",
+          "name": "Front",
+          "homepage": "https://www.front.com",
+          "page_url": "https://wavewiseintelligence.com/benchmarks/s04/frontapp",
+          "mention_rate": 0,
+          "mention_count": 0,
+          "avg_position": null,
+          "position_n": 0,
+          "citation_share": 0,
+          "owned_citations": 0,
+          "total_citations": 96,
+          "by_topic": {
+            "buyer-profile": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "channels": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ticket-workflow": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "ai-and-self-service": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "integrations": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "reporting-and-quality": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "pricing-and-scale": {
+              "mention_count": 0,
+              "valid_answers": 4
+            },
+            "security-and-support": {
+              "mention_count": 0,
+              "valid_answers": 4
+            }
+          }
+        }
+      ],
+      "series": [
+        {
+          "week": "2026-12-21",
+          "collected_from": "2026-12-25",
+          "collected_to": "2026-12-25",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "zendesk",
+              "mention_rate": 0.875,
+              "avg_position": 2.11,
+              "position_n": 28,
+              "citation_share": 0.2396
+            },
+            {
+              "brand_id": "freshdesk",
+              "mention_rate": 0.9375,
+              "avg_position": 2.43,
+              "position_n": 30,
+              "citation_share": 0.1979
+            },
+            {
+              "brand_id": "intercom",
+              "mention_rate": 0.3125,
+              "avg_position": 3.2,
+              "position_n": 10,
+              "citation_share": 0.0521
+            },
+            {
+              "brand_id": "help-scout",
+              "mention_rate": 0.625,
+              "avg_position": 2.65,
+              "position_n": 20,
+              "citation_share": 0.1146
+            },
+            {
+              "brand_id": "zoho-desk",
+              "mention_rate": 0.5,
+              "avg_position": 3,
+              "position_n": 16,
+              "citation_share": 0.0729
+            },
+            {
+              "brand_id": "gorgias",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.0104
+            },
+            {
+              "brand_id": "hubspot-service-hub",
+              "mention_rate": 0.25,
+              "avg_position": null,
+              "position_n": 8,
+              "citation_share": 0.0521
+            },
+            {
+              "brand_id": "happyfox",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "liveagent",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hiver",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "kayako",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "re-amaze",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "richpanel",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "deskpro",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0104
+            },
+            {
+              "brand_id": "helpcrunch",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "tidio",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "proprofs-help-desk",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "supportbee",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "crisp-chat",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "frontapp",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

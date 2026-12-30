@@ -1,7 +1,7 @@
 {
   "schema": "wavewise.ai-answer-benchmark.open.v1",
-  "stamp": "20261222T030002Z",
-  "generated_at": "2026-12-22T08:37:41Z",
+  "stamp": "20261229T030001Z",
+  "generated_at": "2026-12-29T14:47:44Z",
   "question_set": "geo12-us-en-purchase-v1.0",
   "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
   "industry": {
@@ -59,11 +59,11 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 4,
-        "first_week": "2026-11-23",
-        "last_week": "2026-12-14"
+        "weeks_used": 3,
+        "first_week": "2026-12-07",
+        "last_week": "2026-12-28"
       },
-      "valid_answers": 128,
+      "valid_answers": 96,
       "brands": [
         {
           "brand_id": "goodcang",
@@ -76,39 +76,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 2328,
+          "total_citations": 1583,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -123,39 +123,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 2328,
+          "total_citations": 1583,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -164,45 +164,45 @@
           "name": "4PX",
           "homepage": "https://www.4px.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/4px",
-          "mention_rate": 0.0078,
-          "mention_count": 1,
+          "mention_rate": 0,
+          "mention_count": 0,
           "avg_position": null,
-          "position_n": 1,
+          "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 2328,
+          "total_citations": 1583,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
-              "mention_count": 1,
-              "valid_answers": 16
+              "mention_count": 0,
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -217,39 +217,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 2328,
+          "total_citations": 1583,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -258,45 +258,45 @@
           "name": "ShipBob",
           "homepage": "https://www.shipbob.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/shipbob",
-          "mention_rate": 0.9375,
-          "mention_count": 120,
-          "avg_position": 1.26,
-          "position_n": 120,
-          "citation_share": 0.1413,
-          "owned_citations": 329,
-          "total_citations": 2328,
+          "mention_rate": 0.9271,
+          "mention_count": 89,
+          "avg_position": 1.2,
+          "position_n": 89,
+          "citation_share": 0.1415,
+          "owned_citations": 224,
+          "total_citations": 1583,
           "by_topic": {
             "merchant-profile": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "volume-and-growth": {
-              "mention_count": 13,
-              "valid_answers": 16
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "sales-channels": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "handling-and-packaging": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "delivery-and-returns": {
-              "mention_count": 14,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "inventory-and-support": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "contracts-and-migration": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             }
           }
         },
@@ -305,45 +305,45 @@
           "name": "ShipMonk",
           "homepage": "https://www.shipmonk.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/shipmonk",
-          "mention_rate": 0.7969,
-          "mention_count": 102,
-          "avg_position": 1.79,
-          "position_n": 102,
-          "citation_share": 0.0954,
-          "owned_citations": 222,
-          "total_citations": 2328,
+          "mention_rate": 0.7292,
+          "mention_count": 70,
+          "avg_position": 1.81,
+          "position_n": 70,
+          "citation_share": 0.0872,
+          "owned_citations": 138,
+          "total_citations": 1583,
           "by_topic": {
             "merchant-profile": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "volume-and-growth": {
-              "mention_count": 11,
-              "valid_answers": 16
+              "mention_count": 8,
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 10,
-              "valid_answers": 16
+              "mention_count": 8,
+              "valid_answers": 12
             },
             "sales-channels": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 10,
+              "valid_answers": 12
             },
             "handling-and-packaging": {
-              "mention_count": 14,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "delivery-and-returns": {
-              "mention_count": 10,
-              "valid_answers": 16
+              "mention_count": 7,
+              "valid_answers": 12
             },
             "inventory-and-support": {
-              "mention_count": 14,
-              "valid_answers": 16
+              "mention_count": 9,
+              "valid_answers": 12
             },
             "contracts-and-migration": {
-              "mention_count": 13,
-              "valid_answers": 16
+              "mention_count": 6,
+              "valid_answers": 12
             }
           }
         },
@@ -352,45 +352,45 @@
           "name": "ShipNetwork",
           "homepage": "https://www.shipnetwork.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/shipnetwork",
-          "mention_rate": 0.3047,
-          "mention_count": 39,
-          "avg_position": 2.67,
-          "position_n": 39,
-          "citation_share": 0.0391,
-          "owned_citations": 91,
-          "total_citations": 2328,
+          "mention_rate": 0.2604,
+          "mention_count": 25,
+          "avg_position": 2.68,
+          "position_n": 25,
+          "citation_share": 0.0341,
+          "owned_citations": 54,
+          "total_citations": 1583,
           "by_topic": {
             "merchant-profile": {
-              "mention_count": 9,
-              "valid_answers": 16
+              "mention_count": 6,
+              "valid_answers": 12
             },
             "volume-and-growth": {
-              "mention_count": 8,
-              "valid_answers": 16
+              "mention_count": 5,
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 5,
-              "valid_answers": 16
+              "mention_count": 3,
+              "valid_answers": 12
             },
             "sales-channels": {
-              "mention_count": 3,
-              "valid_answers": 16
+              "mention_count": 2,
+              "valid_answers": 12
             },
             "handling-and-packaging": {
-              "mention_count": 7,
-              "valid_answers": 16
+              "mention_count": 2,
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 3,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 3,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 1,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -399,45 +399,45 @@
           "name": "DHL Supply Chain",
           "homepage": "https://www.dhl.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/dhl-supply-chain",
-          "mention_rate": 0.0547,
-          "mention_count": 7,
+          "mention_rate": 0.0521,
+          "mention_count": 5,
           "avg_position": null,
-          "position_n": 7,
-          "citation_share": 0.0056,
-          "owned_citations": 13,
-          "total_citations": 2328,
+          "position_n": 5,
+          "citation_share": 0.0038,
+          "owned_citations": 6,
+          "total_citations": 1583,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 1,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 3,
-              "valid_answers": 16
+              "mention_count": 2,
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 2,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
-              "mention_count": 1,
-              "valid_answers": 16
+              "mention_count": 0,
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         }
@@ -698,6 +698,70 @@
               "citation_share": 0.0033
             }
           ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-29",
+          "collected_to": "2026-12-29",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "goodcang",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "cainiao",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "4px",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "winit",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "shipbob",
+              "mention_rate": 0.9375,
+              "avg_position": 1.17,
+              "position_n": 30,
+              "citation_share": 0.1326
+            },
+            {
+              "brand_id": "shipmonk",
+              "mention_rate": 0.625,
+              "avg_position": 1.75,
+              "position_n": 20,
+              "citation_share": 0.0698
+            },
+            {
+              "brand_id": "shipnetwork",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0.0186
+            },
+            {
+              "brand_id": "dhl-supply-chain",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
         }
       ]
     },
@@ -706,11 +770,11 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 4,
-        "first_week": "2026-11-23",
-        "last_week": "2026-12-14"
+        "weeks_used": 3,
+        "first_week": "2026-12-07",
+        "last_week": "2026-12-28"
       },
-      "valid_answers": 128,
+      "valid_answers": 96,
       "brands": [
         {
           "brand_id": "goodcang",
@@ -723,39 +787,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 454,
+          "total_citations": 482,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -770,39 +834,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 454,
+          "total_citations": 482,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -817,39 +881,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 454,
+          "total_citations": 482,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -864,39 +928,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 454,
+          "total_citations": 482,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -905,45 +969,45 @@
           "name": "ShipBob",
           "homepage": "https://www.shipbob.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/shipbob",
-          "mention_rate": 0.9531,
-          "mention_count": 122,
-          "avg_position": 1.2,
-          "position_n": 122,
-          "citation_share": 0.1013,
-          "owned_citations": 46,
-          "total_citations": 454,
+          "mention_rate": 0.9792,
+          "mention_count": 94,
+          "avg_position": 1.18,
+          "position_n": 94,
+          "citation_share": 0.0643,
+          "owned_citations": 31,
+          "total_citations": 482,
           "by_topic": {
             "merchant-profile": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "volume-and-growth": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "sales-channels": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "handling-and-packaging": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "delivery-and-returns": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "inventory-and-support": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "contracts-and-migration": {
-              "mention_count": 11,
-              "valid_answers": 16
+              "mention_count": 10,
+              "valid_answers": 12
             }
           }
         },
@@ -952,45 +1016,45 @@
           "name": "ShipMonk",
           "homepage": "https://www.shipmonk.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/shipmonk",
-          "mention_rate": 0.9141,
-          "mention_count": 117,
-          "avg_position": 1.81,
-          "position_n": 117,
-          "citation_share": 0.0419,
-          "owned_citations": 19,
-          "total_citations": 454,
+          "mention_rate": 0.9167,
+          "mention_count": 88,
+          "avg_position": 1.83,
+          "position_n": 88,
+          "citation_share": 0.0415,
+          "owned_citations": 20,
+          "total_citations": 482,
           "by_topic": {
             "merchant-profile": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "volume-and-growth": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 14,
-              "valid_answers": 16
+              "mention_count": 10,
+              "valid_answers": 12
             },
             "sales-channels": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "handling-and-packaging": {
-              "mention_count": 14,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "delivery-and-returns": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "inventory-and-support": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "contracts-and-migration": {
-              "mention_count": 12,
-              "valid_answers": 16
+              "mention_count": 10,
+              "valid_answers": 12
             }
           }
         },
@@ -999,45 +1063,45 @@
           "name": "ShipNetwork",
           "homepage": "https://www.shipnetwork.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/shipnetwork",
-          "mention_rate": 0.1719,
-          "mention_count": 22,
-          "avg_position": 2.86,
-          "position_n": 22,
-          "citation_share": 0.0022,
+          "mention_rate": 0.125,
+          "mention_count": 12,
+          "avg_position": 2.75,
+          "position_n": 12,
+          "citation_share": 0.0021,
           "owned_citations": 1,
-          "total_citations": 454,
+          "total_citations": 482,
           "by_topic": {
             "merchant-profile": {
-              "mention_count": 3,
-              "valid_answers": 16
+              "mention_count": 1,
+              "valid_answers": 12
             },
             "volume-and-growth": {
-              "mention_count": 2,
-              "valid_answers": 16
+              "mention_count": 1,
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 4,
-              "valid_answers": 16
+              "mention_count": 1,
+              "valid_answers": 12
             },
             "sales-channels": {
-              "mention_count": 4,
-              "valid_answers": 16
+              "mention_count": 2,
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
-              "mention_count": 5,
-              "valid_answers": 16
+              "mention_count": 3,
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 3,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 1,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -1046,45 +1110,45 @@
           "name": "DHL Supply Chain",
           "homepage": "https://www.dhl.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/dhl-supply-chain",
-          "mention_rate": 0.0547,
-          "mention_count": 7,
+          "mention_rate": 0.0312,
+          "mention_count": 3,
           "avg_position": null,
-          "position_n": 7,
+          "position_n": 3,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 454,
+          "total_citations": 482,
           "by_topic": {
             "merchant-profile": {
-              "mention_count": 2,
-              "valid_answers": 16
+              "mention_count": 1,
+              "valid_answers": 12
             },
             "volume-and-growth": {
-              "mention_count": 1,
-              "valid_answers": 16
+              "mention_count": 0,
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 2,
-              "valid_answers": 16
+              "mention_count": 1,
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 1,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
-              "mention_count": 1,
-              "valid_answers": 16
+              "mention_count": 0,
+              "valid_answers": 12
             }
           }
         }
@@ -1345,6 +1409,70 @@
               "citation_share": 0
             }
           ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-29",
+          "collected_to": "2026-12-29",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "goodcang",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "cainiao",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "4px",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "winit",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "shipbob",
+              "mention_rate": 1,
+              "avg_position": 1.16,
+              "position_n": 32,
+              "citation_share": 0.0318
+            },
+            {
+              "brand_id": "shipmonk",
+              "mention_rate": 0.9062,
+              "avg_position": 1.83,
+              "position_n": 29,
+              "citation_share": 0.0364
+            },
+            {
+              "brand_id": "shipnetwork",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "dhl-supply-chain",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
         }
       ]
     },
@@ -1353,11 +1481,11 @@
       "status": "ok",
       "window": {
         "weeks_requested": 4,
-        "weeks_used": 4,
-        "first_week": "2026-11-23",
-        "last_week": "2026-12-14"
+        "weeks_used": 3,
+        "first_week": "2026-12-07",
+        "last_week": "2026-12-28"
       },
-      "valid_answers": 128,
+      "valid_answers": 96,
       "brands": [
         {
           "brand_id": "goodcang",
@@ -1370,39 +1498,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 377,
+          "total_citations": 293,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -1417,39 +1545,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 377,
+          "total_citations": 293,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -1464,39 +1592,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 377,
+          "total_citations": 293,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -1511,39 +1639,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 377,
+          "total_citations": 293,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         },
@@ -1552,45 +1680,45 @@
           "name": "ShipBob",
           "homepage": "https://www.shipbob.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/shipbob",
-          "mention_rate": 0.9531,
-          "mention_count": 122,
-          "avg_position": 1.25,
-          "position_n": 122,
-          "citation_share": 0.1592,
-          "owned_citations": 60,
-          "total_citations": 377,
+          "mention_rate": 0.9375,
+          "mention_count": 90,
+          "avg_position": 1.2,
+          "position_n": 90,
+          "citation_share": 0.1877,
+          "owned_citations": 55,
+          "total_citations": 293,
           "by_topic": {
             "merchant-profile": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "volume-and-growth": {
-              "mention_count": 13,
-              "valid_answers": 16
+              "mention_count": 10,
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "sales-channels": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "handling-and-packaging": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "delivery-and-returns": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "inventory-and-support": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "contracts-and-migration": {
-              "mention_count": 15,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             }
           }
         },
@@ -1599,45 +1727,45 @@
           "name": "ShipMonk",
           "homepage": "https://www.shipmonk.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/shipmonk",
-          "mention_rate": 0.8125,
-          "mention_count": 104,
-          "avg_position": 1.7,
-          "position_n": 104,
-          "citation_share": 0.1088,
-          "owned_citations": 41,
-          "total_citations": 377,
+          "mention_rate": 0.7708,
+          "mention_count": 74,
+          "avg_position": 1.74,
+          "position_n": 74,
+          "citation_share": 0.1365,
+          "owned_citations": 40,
+          "total_citations": 293,
           "by_topic": {
             "merchant-profile": {
-              "mention_count": 13,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "volume-and-growth": {
-              "mention_count": 13,
-              "valid_answers": 16
+              "mention_count": 8,
+              "valid_answers": 12
             },
             "network": {
-              "mention_count": 11,
-              "valid_answers": 16
+              "mention_count": 7,
+              "valid_answers": 12
             },
             "sales-channels": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 12,
+              "valid_answers": 12
             },
             "handling-and-packaging": {
-              "mention_count": 16,
-              "valid_answers": 16
+              "mention_count": 10,
+              "valid_answers": 12
             },
             "delivery-and-returns": {
-              "mention_count": 13,
-              "valid_answers": 16
+              "mention_count": 8,
+              "valid_answers": 12
             },
             "inventory-and-support": {
-              "mention_count": 13,
-              "valid_answers": 16
+              "mention_count": 11,
+              "valid_answers": 12
             },
             "contracts-and-migration": {
-              "mention_count": 9,
-              "valid_answers": 16
+              "mention_count": 7,
+              "valid_answers": 12
             }
           }
         },
@@ -1646,45 +1774,45 @@
           "name": "ShipNetwork",
           "homepage": "https://www.shipnetwork.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/s01/shipnetwork",
-          "mention_rate": 0.0312,
-          "mention_count": 4,
+          "mention_rate": 0.0208,
+          "mention_count": 2,
           "avg_position": null,
-          "position_n": 4,
+          "position_n": 2,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 377,
+          "total_citations": 293,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
-              "mention_count": 2,
-              "valid_answers": 16
+              "mention_count": 1,
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
-              "mention_count": 2,
-              "valid_answers": 16
+              "mention_count": 1,
+              "valid_answers": 12
             }
           }
         },
@@ -1699,39 +1827,39 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 377,
+          "total_citations": 293,
           "by_topic": {
             "merchant-profile": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "volume-and-growth": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "network": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "sales-channels": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "handling-and-packaging": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "delivery-and-returns": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "inventory-and-support": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             },
             "contracts-and-migration": {
               "mention_count": 0,
-              "valid_answers": 16
+              "valid_answers": 12
             }
           }
         }
@@ -1982,6 +2110,70 @@
               "mention_rate": 0.0312,
               "avg_position": null,
               "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "dhl-supply-chain",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            }
+          ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-29",
+          "collected_to": "2026-12-29",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "goodcang",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "cainiao",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "4px",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "winit",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "shipbob",
+              "mention_rate": 0.9062,
+              "avg_position": 1.1,
+              "position_n": 29,
+              "citation_share": 0.202
+            },
+            {
+              "brand_id": "shipmonk",
+              "mention_rate": 0.7188,
+              "avg_position": 1.83,
+              "position_n": 23,
+              "citation_share": 0.1515
+            },
+            {
+              "brand_id": "shipnetwork",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
               "citation_share": 0
             },
             {

@@ -1,7 +1,7 @@
 {
   "schema": "wavewise.ai-answer-benchmark.open.v1",
-  "stamp": "20261222T030002Z",
-  "generated_at": "2026-12-22T08:37:41Z",
+  "stamp": "20261229T030001Z",
+  "generated_at": "2026-12-29T14:47:44Z",
   "question_set": "geo12-us-en-purchase-v1.0",
   "question_set_sha256": "2ff860490e748905f7d27ec7eb6e199e5df635f28b189f0b001b28bed2233d5a",
   "industry": {
@@ -60,8 +60,8 @@
       "window": {
         "weeks_requested": 4,
         "weeks_used": 4,
-        "first_week": "2026-11-30",
-        "last_week": "2026-12-21"
+        "first_week": "2026-12-07",
+        "last_week": "2026-12-28"
       },
       "valid_answers": 128,
       "brands": [
@@ -70,16 +70,16 @@
           "name": "SIHOO",
           "homepage": "https://www.sihoo.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/sihoo",
-          "mention_rate": 0.2422,
-          "mention_count": 31,
-          "avg_position": 3.19,
-          "position_n": 31,
-          "citation_share": 0.0082,
+          "mention_rate": 0.2266,
+          "mention_count": 29,
+          "avg_position": 3.14,
+          "position_n": 29,
+          "citation_share": 0.008,
           "owned_citations": 9,
-          "total_citations": 1091,
+          "total_citations": 1127,
           "by_topic": {
             "category-choice": {
-              "mention_count": 4,
+              "mention_count": 3,
               "valid_answers": 16
             },
             "budget": {
@@ -87,23 +87,23 @@
               "valid_answers": 16
             },
             "body-fit": {
-              "mention_count": 4,
+              "mention_count": 3,
               "valid_answers": 16
             },
             "adjustment": {
-              "mention_count": 6,
+              "mention_count": 7,
               "valid_answers": 16
             },
             "materials": {
-              "mention_count": 3,
+              "mention_count": 2,
               "valid_answers": 16
             },
             "workspace": {
-              "mention_count": 3,
+              "mention_count": 2,
               "valid_answers": 16
             },
             "delivery-and-trial": {
-              "mention_count": 1,
+              "mention_count": 2,
               "valid_answers": 16
             },
             "ownership": {
@@ -121,16 +121,16 @@
           "mention_count": 3,
           "avg_position": null,
           "position_n": 3,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 1091,
+          "citation_share": 0.0018,
+          "owned_citations": 2,
+          "total_citations": 1127,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 2,
+              "mention_count": 1,
               "valid_answers": 16
             },
             "body-fit": {
@@ -138,7 +138,7 @@
               "valid_answers": 16
             },
             "adjustment": {
-              "mention_count": 0,
+              "mention_count": 1,
               "valid_answers": 16
             },
             "materials": {
@@ -164,13 +164,13 @@
           "name": "FlexiSpot",
           "homepage": "https://www.flexispot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/flexispot",
-          "mention_rate": 0.1562,
-          "mention_count": 20,
-          "avg_position": 3.55,
-          "position_n": 20,
-          "citation_share": 0.0009,
-          "owned_citations": 1,
-          "total_citations": 1091,
+          "mention_rate": 0.1484,
+          "mention_count": 19,
+          "avg_position": 3.47,
+          "position_n": 19,
+          "citation_share": 0.0027,
+          "owned_citations": 3,
+          "total_citations": 1127,
           "by_topic": {
             "category-choice": {
               "mention_count": 3,
@@ -189,7 +189,7 @@
               "valid_answers": 16
             },
             "materials": {
-              "mention_count": 2,
+              "mention_count": 1,
               "valid_answers": 16
             },
             "workspace": {
@@ -197,11 +197,11 @@
               "valid_answers": 16
             },
             "delivery-and-trial": {
-              "mention_count": 0,
+              "mention_count": 1,
               "valid_answers": 16
             },
             "ownership": {
-              "mention_count": 2,
+              "mention_count": 1,
               "valid_answers": 16
             }
           }
@@ -217,7 +217,7 @@
           "position_n": 0,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 1091,
+          "total_citations": 1127,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
@@ -258,20 +258,20 @@
           "name": "NOUHAUS",
           "homepage": "https://www.nouhaus.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/nouhaus",
-          "mention_rate": 0.0234,
-          "mention_count": 3,
+          "mention_rate": 0.0391,
+          "mention_count": 5,
           "avg_position": null,
-          "position_n": 3,
-          "citation_share": 0,
-          "owned_citations": 0,
-          "total_citations": 1091,
+          "position_n": 5,
+          "citation_share": 0.0018,
+          "owned_citations": 2,
+          "total_citations": 1127,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 2,
+              "mention_count": 3,
               "valid_answers": 16
             },
             "body-fit": {
@@ -279,7 +279,7 @@
               "valid_answers": 16
             },
             "adjustment": {
-              "mention_count": 1,
+              "mention_count": 2,
               "valid_answers": 16
             },
             "materials": {
@@ -309,9 +309,9 @@
           "mention_count": 113,
           "avg_position": 1.83,
           "position_n": 113,
-          "citation_share": 0.088,
-          "owned_citations": 96,
-          "total_citations": 1091,
+          "citation_share": 0.0896,
+          "owned_citations": 101,
+          "total_citations": 1127,
           "by_topic": {
             "category-choice": {
               "mention_count": 15,
@@ -354,11 +354,11 @@
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/steelcase",
           "mention_rate": 0.9297,
           "mention_count": 119,
-          "avg_position": 1.51,
+          "avg_position": 1.5,
           "position_n": 119,
-          "citation_share": 0.1127,
-          "owned_citations": 123,
-          "total_citations": 1091,
+          "citation_share": 0.1162,
+          "owned_citations": 131,
+          "total_citations": 1127,
           "by_topic": {
             "category-choice": {
               "mention_count": 16,
@@ -399,13 +399,13 @@
           "name": "Branch",
           "homepage": "https://www.branchfurniture.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/branch",
-          "mention_rate": 0.8203,
-          "mention_count": 105,
-          "avg_position": 2.57,
-          "position_n": 105,
-          "citation_share": 0.0733,
-          "owned_citations": 80,
-          "total_citations": 1091,
+          "mention_rate": 0.8047,
+          "mention_count": 103,
+          "avg_position": 2.55,
+          "position_n": 103,
+          "citation_share": 0.0665,
+          "owned_citations": 75,
+          "total_citations": 1127,
           "by_topic": {
             "category-choice": {
               "mention_count": 15,
@@ -416,11 +416,11 @@
               "valid_answers": 16
             },
             "body-fit": {
-              "mention_count": 12,
+              "mention_count": 9,
               "valid_answers": 16
             },
             "adjustment": {
-              "mention_count": 15,
+              "mention_count": 16,
               "valid_answers": 16
             },
             "materials": {
@@ -762,6 +762,70 @@
               "citation_share": 0.0694
             }
           ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-29",
+          "collected_to": "2026-12-29",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "sihoo",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0.0103
+            },
+            {
+              "brand_id": "hbada",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0069
+            },
+            {
+              "brand_id": "flexispot",
+              "mention_rate": 0.1875,
+              "avg_position": null,
+              "position_n": 6,
+              "citation_share": 0.0069
+            },
+            {
+              "brand_id": "hinomi",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "nouhaus",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0.0069
+            },
+            {
+              "brand_id": "herman-miller",
+              "mention_rate": 0.875,
+              "avg_position": 1.86,
+              "position_n": 28,
+              "citation_share": 0.0825
+            },
+            {
+              "brand_id": "steelcase",
+              "mention_rate": 0.9375,
+              "avg_position": 1.47,
+              "position_n": 30,
+              "citation_share": 0.11
+            },
+            {
+              "brand_id": "branch",
+              "mention_rate": 0.8125,
+              "avg_position": 2.46,
+              "position_n": 26,
+              "citation_share": 0.0584
+            }
+          ]
         }
       ]
     },
@@ -771,8 +835,8 @@
       "window": {
         "weeks_requested": 4,
         "weeks_used": 3,
-        "first_week": "2026-11-30",
-        "last_week": "2026-12-21"
+        "first_week": "2026-12-14",
+        "last_week": "2026-12-28"
       },
       "valid_answers": 96,
       "brands": [
@@ -783,30 +847,30 @@
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/sihoo",
           "mention_rate": 0.1875,
           "mention_count": 18,
-          "avg_position": 3.39,
+          "avg_position": 2.89,
           "position_n": 18,
-          "citation_share": 0.0018,
-          "owned_citations": 1,
-          "total_citations": 555,
+          "citation_share": 0.0045,
+          "owned_citations": 3,
+          "total_citations": 674,
           "by_topic": {
             "category-choice": {
               "mention_count": 2,
               "valid_answers": 12
             },
             "budget": {
-              "mention_count": 6,
+              "mention_count": 7,
               "valid_answers": 12
             },
             "body-fit": {
-              "mention_count": 1,
+              "mention_count": 0,
               "valid_answers": 12
             },
             "adjustment": {
-              "mention_count": 5,
+              "mention_count": 4,
               "valid_answers": 12
             },
             "materials": {
-              "mention_count": 2,
+              "mention_count": 3,
               "valid_answers": 12
             },
             "workspace": {
@@ -828,20 +892,20 @@
           "name": "HBADA",
           "homepage": "https://www.hbada.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/hbada",
-          "mention_rate": 0.0833,
-          "mention_count": 8,
+          "mention_rate": 0.0938,
+          "mention_count": 9,
           "avg_position": null,
-          "position_n": 8,
-          "citation_share": 0.009,
-          "owned_citations": 5,
-          "total_citations": 555,
+          "position_n": 9,
+          "citation_share": 0.0134,
+          "owned_citations": 9,
+          "total_citations": 674,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
               "valid_answers": 12
             },
             "budget": {
-              "mention_count": 2,
+              "mention_count": 1,
               "valid_answers": 12
             },
             "body-fit": {
@@ -857,7 +921,7 @@
               "valid_answers": 12
             },
             "workspace": {
-              "mention_count": 2,
+              "mention_count": 3,
               "valid_answers": 12
             },
             "delivery-and-trial": {
@@ -865,7 +929,7 @@
               "valid_answers": 12
             },
             "ownership": {
-              "mention_count": 1,
+              "mention_count": 2,
               "valid_answers": 12
             }
           }
@@ -875,20 +939,20 @@
           "name": "FlexiSpot",
           "homepage": "https://www.flexispot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/flexispot",
-          "mention_rate": 0.4583,
-          "mention_count": 44,
-          "avg_position": 3.41,
-          "position_n": 44,
-          "citation_share": 0.0144,
-          "owned_citations": 8,
-          "total_citations": 555,
+          "mention_rate": 0.4896,
+          "mention_count": 47,
+          "avg_position": 3.4,
+          "position_n": 47,
+          "citation_share": 0.0223,
+          "owned_citations": 15,
+          "total_citations": 674,
           "by_topic": {
             "category-choice": {
-              "mention_count": 3,
+              "mention_count": 4,
               "valid_answers": 12
             },
             "budget": {
-              "mention_count": 8,
+              "mention_count": 9,
               "valid_answers": 12
             },
             "body-fit": {
@@ -896,7 +960,7 @@
               "valid_answers": 12
             },
             "adjustment": {
-              "mention_count": 7,
+              "mention_count": 8,
               "valid_answers": 12
             },
             "materials": {
@@ -904,15 +968,15 @@
               "valid_answers": 12
             },
             "workspace": {
-              "mention_count": 5,
+              "mention_count": 3,
               "valid_answers": 12
             },
             "delivery-and-trial": {
-              "mention_count": 6,
+              "mention_count": 7,
               "valid_answers": 12
             },
             "ownership": {
-              "mention_count": 0,
+              "mention_count": 1,
               "valid_answers": 12
             }
           }
@@ -926,9 +990,9 @@
           "mention_count": 6,
           "avg_position": null,
           "position_n": 6,
-          "citation_share": 0.0036,
-          "owned_citations": 2,
-          "total_citations": 555,
+          "citation_share": 0.0059,
+          "owned_citations": 4,
+          "total_citations": 674,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
@@ -975,7 +1039,7 @@
           "position_n": 5,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 555,
+          "total_citations": 674,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
@@ -1018,14 +1082,14 @@
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/herman-miller",
           "mention_rate": 0.9271,
           "mention_count": 89,
-          "avg_position": 1.76,
+          "avg_position": 1.79,
           "position_n": 89,
-          "citation_share": 0.0613,
-          "owned_citations": 34,
-          "total_citations": 555,
+          "citation_share": 0.0608,
+          "owned_citations": 41,
+          "total_citations": 674,
           "by_topic": {
             "category-choice": {
-              "mention_count": 12,
+              "mention_count": 11,
               "valid_answers": 12
             },
             "budget": {
@@ -1049,7 +1113,7 @@
               "valid_answers": 12
             },
             "delivery-and-trial": {
-              "mention_count": 11,
+              "mention_count": 12,
               "valid_answers": 12
             },
             "ownership": {
@@ -1063,20 +1127,20 @@
           "name": "Steelcase",
           "homepage": "https://www.steelcase.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/steelcase",
-          "mention_rate": 0.9375,
-          "mention_count": 90,
-          "avg_position": 1.73,
-          "position_n": 90,
-          "citation_share": 0.0342,
-          "owned_citations": 19,
-          "total_citations": 555,
+          "mention_rate": 0.9062,
+          "mention_count": 87,
+          "avg_position": 1.7,
+          "position_n": 87,
+          "citation_share": 0.0371,
+          "owned_citations": 25,
+          "total_citations": 674,
           "by_topic": {
             "category-choice": {
-              "mention_count": 11,
+              "mention_count": 10,
               "valid_answers": 12
             },
             "budget": {
-              "mention_count": 9,
+              "mention_count": 7,
               "valid_answers": 12
             },
             "body-fit": {
@@ -1088,7 +1152,7 @@
               "valid_answers": 12
             },
             "materials": {
-              "mention_count": 11,
+              "mention_count": 10,
               "valid_answers": 12
             },
             "workspace": {
@@ -1096,7 +1160,7 @@
               "valid_answers": 12
             },
             "delivery-and-trial": {
-              "mention_count": 11,
+              "mention_count": 12,
               "valid_answers": 12
             },
             "ownership": {
@@ -1110,13 +1174,13 @@
           "name": "Branch",
           "homepage": "https://www.branchfurniture.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/branch",
-          "mention_rate": 0.75,
-          "mention_count": 72,
-          "avg_position": 2.78,
-          "position_n": 72,
-          "citation_share": 0.0234,
-          "owned_citations": 13,
-          "total_citations": 555,
+          "mention_rate": 0.7292,
+          "mention_count": 70,
+          "avg_position": 2.81,
+          "position_n": 70,
+          "citation_share": 0.0223,
+          "owned_citations": 15,
+          "total_citations": 674,
           "by_topic": {
             "category-choice": {
               "mention_count": 11,
@@ -1127,15 +1191,15 @@
               "valid_answers": 12
             },
             "body-fit": {
-              "mention_count": 5,
+              "mention_count": 4,
               "valid_answers": 12
             },
             "adjustment": {
-              "mention_count": 11,
+              "mention_count": 10,
               "valid_answers": 12
             },
             "materials": {
-              "mention_count": 10,
+              "mention_count": 9,
               "valid_answers": 12
             },
             "workspace": {
@@ -1143,11 +1207,11 @@
               "valid_answers": 12
             },
             "delivery-and-trial": {
-              "mention_count": 10,
+              "mention_count": 12,
               "valid_answers": 12
             },
             "ownership": {
-              "mention_count": 7,
+              "mention_count": 6,
               "valid_answers": 12
             }
           }
@@ -1409,6 +1473,70 @@
               "citation_share": 0.0316
             }
           ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-29",
+          "collected_to": "2026-12-29",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "sihoo",
+              "mention_rate": 0.2188,
+              "avg_position": null,
+              "position_n": 7,
+              "citation_share": 0.0094
+            },
+            {
+              "brand_id": "hbada",
+              "mention_rate": 0.0938,
+              "avg_position": null,
+              "position_n": 3,
+              "citation_share": 0.0189
+            },
+            {
+              "brand_id": "flexispot",
+              "mention_rate": 0.5,
+              "avg_position": 3.5,
+              "position_n": 16,
+              "citation_share": 0.033
+            },
+            {
+              "brand_id": "hinomi",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0.0094
+            },
+            {
+              "brand_id": "nouhaus",
+              "mention_rate": 0.0625,
+              "avg_position": null,
+              "position_n": 2,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "herman-miller",
+              "mention_rate": 0.9062,
+              "avg_position": 1.83,
+              "position_n": 29,
+              "citation_share": 0.0425
+            },
+            {
+              "brand_id": "steelcase",
+              "mention_rate": 0.875,
+              "avg_position": 1.64,
+              "position_n": 28,
+              "citation_share": 0.033
+            },
+            {
+              "brand_id": "branch",
+              "mention_rate": 0.6875,
+              "avg_position": 2.82,
+              "position_n": 22,
+              "citation_share": 0.0142
+            }
+          ]
         }
       ]
     },
@@ -1418,8 +1546,8 @@
       "window": {
         "weeks_requested": 4,
         "weeks_used": 4,
-        "first_week": "2026-11-30",
-        "last_week": "2026-12-21"
+        "first_week": "2026-12-07",
+        "last_week": "2026-12-28"
       },
       "valid_answers": 128,
       "brands": [
@@ -1428,13 +1556,13 @@
           "name": "SIHOO",
           "homepage": "https://www.sihoo.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/sihoo",
-          "mention_rate": 0.1406,
-          "mention_count": 18,
-          "avg_position": 2.44,
-          "position_n": 18,
-          "citation_share": 0.0053,
+          "mention_rate": 0.1484,
+          "mention_count": 19,
+          "avg_position": 2.42,
+          "position_n": 19,
+          "citation_share": 0.0056,
           "owned_citations": 2,
-          "total_citations": 380,
+          "total_citations": 354,
           "by_topic": {
             "category-choice": {
               "mention_count": 1,
@@ -1445,19 +1573,19 @@
               "valid_answers": 16
             },
             "body-fit": {
-              "mention_count": 1,
-              "valid_answers": 16
-            },
-            "adjustment": {
-              "mention_count": 2,
-              "valid_answers": 16
-            },
-            "materials": {
               "mention_count": 3,
               "valid_answers": 16
             },
-            "workspace": {
+            "adjustment": {
+              "mention_count": 3,
+              "valid_answers": 16
+            },
+            "materials": {
               "mention_count": 2,
+              "valid_answers": 16
+            },
+            "workspace": {
+              "mention_count": 1,
               "valid_answers": 16
             },
             "delivery-and-trial": {
@@ -1475,20 +1603,20 @@
           "name": "HBADA",
           "homepage": "https://www.hbada.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/hbada",
-          "mention_rate": 0.0078,
-          "mention_count": 1,
+          "mention_rate": 0.0156,
+          "mention_count": 2,
           "avg_position": null,
-          "position_n": 1,
-          "citation_share": 0.0026,
+          "position_n": 2,
+          "citation_share": 0.0028,
           "owned_citations": 1,
-          "total_citations": 380,
+          "total_citations": 354,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 0,
+              "mention_count": 1,
               "valid_answers": 16
             },
             "body-fit": {
@@ -1522,28 +1650,28 @@
           "name": "FlexiSpot",
           "homepage": "https://www.flexispot.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/flexispot",
-          "mention_rate": 0.1328,
-          "mention_count": 17,
-          "avg_position": 3.12,
-          "position_n": 17,
-          "citation_share": 0.0053,
-          "owned_citations": 2,
-          "total_citations": 380,
+          "mention_rate": 0.1094,
+          "mention_count": 14,
+          "avg_position": 3.21,
+          "position_n": 14,
+          "citation_share": 0.0028,
+          "owned_citations": 1,
+          "total_citations": 354,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 3,
+              "mention_count": 4,
               "valid_answers": 16
             },
             "body-fit": {
-              "mention_count": 3,
+              "mention_count": 2,
               "valid_answers": 16
             },
             "adjustment": {
-              "mention_count": 6,
+              "mention_count": 4,
               "valid_answers": 16
             },
             "materials": {
@@ -1551,7 +1679,7 @@
               "valid_answers": 16
             },
             "workspace": {
-              "mention_count": 2,
+              "mention_count": 1,
               "valid_answers": 16
             },
             "delivery-and-trial": {
@@ -1575,7 +1703,7 @@
           "position_n": 1,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 380,
+          "total_citations": 354,
           "by_topic": {
             "category-choice": {
               "mention_count": 1,
@@ -1622,7 +1750,7 @@
           "position_n": 1,
           "citation_share": 0,
           "owned_citations": 0,
-          "total_citations": 380,
+          "total_citations": 354,
           "by_topic": {
             "category-choice": {
               "mention_count": 0,
@@ -1663,20 +1791,20 @@
           "name": "Herman Miller",
           "homepage": "https://www.hermanmiller.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/herman-miller",
-          "mention_rate": 0.9297,
-          "mention_count": 119,
-          "avg_position": 1.6,
-          "position_n": 119,
-          "citation_share": 0.1395,
-          "owned_citations": 53,
-          "total_citations": 380,
+          "mention_rate": 0.9219,
+          "mention_count": 118,
+          "avg_position": 1.59,
+          "position_n": 118,
+          "citation_share": 0.161,
+          "owned_citations": 57,
+          "total_citations": 354,
           "by_topic": {
             "category-choice": {
               "mention_count": 15,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 10,
+              "mention_count": 9,
               "valid_answers": 16
             },
             "body-fit": {
@@ -1712,11 +1840,11 @@
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/steelcase",
           "mention_rate": 0.9297,
           "mention_count": 119,
-          "avg_position": 1.64,
+          "avg_position": 1.69,
           "position_n": 119,
-          "citation_share": 0.1289,
-          "owned_citations": 49,
-          "total_citations": 380,
+          "citation_share": 0.1356,
+          "owned_citations": 48,
+          "total_citations": 354,
           "by_topic": {
             "category-choice": {
               "mention_count": 14,
@@ -1757,36 +1885,36 @@
           "name": "Branch",
           "homepage": "https://www.branchfurniture.com",
           "page_url": "https://wavewiseintelligence.com/benchmarks/c06/branch",
-          "mention_rate": 0.5859,
-          "mention_count": 75,
-          "avg_position": 2.76,
-          "position_n": 75,
-          "citation_share": 0.0447,
-          "owned_citations": 17,
-          "total_citations": 380,
+          "mention_rate": 0.6094,
+          "mention_count": 78,
+          "avg_position": 2.71,
+          "position_n": 78,
+          "citation_share": 0.0565,
+          "owned_citations": 20,
+          "total_citations": 354,
           "by_topic": {
             "category-choice": {
-              "mention_count": 11,
+              "mention_count": 12,
               "valid_answers": 16
             },
             "budget": {
-              "mention_count": 8,
-              "valid_answers": 16
-            },
-            "body-fit": {
-              "mention_count": 4,
-              "valid_answers": 16
-            },
-            "adjustment": {
               "mention_count": 9,
               "valid_answers": 16
             },
+            "body-fit": {
+              "mention_count": 3,
+              "valid_answers": 16
+            },
+            "adjustment": {
+              "mention_count": 11,
+              "valid_answers": 16
+            },
             "materials": {
-              "mention_count": 14,
+              "mention_count": 12,
               "valid_answers": 16
             },
             "workspace": {
-              "mention_count": 10,
+              "mention_count": 11,
               "valid_answers": 16
             },
             "delivery-and-trial": {
@@ -1794,7 +1922,7 @@
               "valid_answers": 16
             },
             "ownership": {
-              "mention_count": 8,
+              "mention_count": 9,
               "valid_answers": 16
             }
           }
@@ -2118,6 +2246,70 @@
               "avg_position": 2.81,
               "position_n": 21,
               "citation_share": 0.0568
+            }
+          ]
+        },
+        {
+          "week": "2026-12-28",
+          "collected_from": "2026-12-29",
+          "collected_to": "2026-12-29",
+          "valid_answers": 32,
+          "brands": [
+            {
+              "brand_id": "sihoo",
+              "mention_rate": 0.1562,
+              "avg_position": null,
+              "position_n": 5,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hbada",
+              "mention_rate": 0.0312,
+              "avg_position": null,
+              "position_n": 1,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "flexispot",
+              "mention_rate": 0.125,
+              "avg_position": null,
+              "position_n": 4,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "hinomi",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "nouhaus",
+              "mention_rate": 0,
+              "avg_position": null,
+              "position_n": 0,
+              "citation_share": 0
+            },
+            {
+              "brand_id": "herman-miller",
+              "mention_rate": 0.9375,
+              "avg_position": 1.63,
+              "position_n": 30,
+              "citation_share": 0.1807
+            },
+            {
+              "brand_id": "steelcase",
+              "mention_rate": 0.9375,
+              "avg_position": 1.67,
+              "position_n": 30,
+              "citation_share": 0.1446
+            },
+            {
+              "brand_id": "branch",
+              "mention_rate": 0.625,
+              "avg_position": 2.7,
+              "position_n": 20,
+              "citation_share": 0.0723
             }
           ]
         }
